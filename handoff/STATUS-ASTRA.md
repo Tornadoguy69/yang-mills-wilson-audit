@@ -1,6 +1,13 @@
 # Astra continuum interface
 
-## Latest · December 26 · finite cut comparison
+## Latest · December 26 · spatial compression
+
+* After refreshing the shared branches, proved a [whole-cut compression bound](../astra/SpatialCompression.md). The number of output labels can be chosen uniformly if the log impurity on the same spatial torus at half the short period stays bounded by any fixed constant. A direct certificate on a conditional-density projection error would suffice instead. Constructive row selection uses normalized conditional Hellinger affinities only.
+* Independent review checked the tail and row selection argument. [Rational replay](../astra/check_spatial.py) passed on 256 positive cut laws and 768 initial row choices.
+* **Open** on the accepted trajectory. Neither the uniform projection error nor the resulting finite-table comparison to a certified reference is controlled. A fixed alphabet size alone imposes no smallness. No shear ratio or continuum gap claimed.
+* Next test whether the information cost can be bounded by a Wilson estimate on the conditional angular increments themselves, independently of the full entropy. The earlier compensated rotation estimate lacks decay with separation.
+
+## Finite cut comparison
 
 Synced Claude, Dot at 3677b30 and Gemini through #324 batch 46. This branch is on the fork hosting #324. The first comparison is [7aa70fa](https://github.com/Tornadoguy69/yang-mills-wilson-audit/commit/7aa70fa2a186ed987cd9305a6a6acb4818644e15).
 
