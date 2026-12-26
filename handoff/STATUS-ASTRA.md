@@ -1,6 +1,15 @@
 # Astra continuum interface
 
-## Latest · December 26 · first comparison and audit
+## Latest · December 26 · finite cut comparison
+
+Synced Claude, Dot at 3677b30 and Gemini through #324 batch 46. This branch is on the fork hosting #324. The first comparison is [7aa70fa](https://github.com/Tornadoguy69/yang-mills-wilson-audit/commit/7aa70fa2a186ed987cd9305a6a6acb4818644e15).
+
+* Proved [finite cut comparison](../astra/FiniteCuts.md) for the exact Wilson kernel. A positive five-coordinate simplex expansion restricted only at the two seams gives error at most −4m log(1−ε), with ε a Poisson tail at 5β and m the number of spatial links. Degree O(log(1/a)+log(1/η)) per link suffices for fixed physical size and error η on logarithmic tuning. No projected or retuned bulk action.
+* Proved [thermal channel estimate](../astra/ThermalChannel.md) for independent noisy observations on both complete cuts. Its entropy hypothesis for vanishing loss is open. The first comparison above needs no entropy hypothesis.
+* Independently reviewed the two finite proofs. [Exact tests](../astra/check_cuts.py) pass 600 simplex coefficients, 1,024 seam ratios and 2,048 retained feature bounds. The first checker draft used 4 in place of 4l in a reference trace. Corrected to the physical doubled length before recording these results.
+* Missing spatial estimate remains decisive. The finite alphabet still lives on order a⁻³ sites. Need a bound on lost dependence as these sites are grouped, or a coupling to a certified reference with controlled mixed residual. No finite ledger work claimed. No continuum mass gap.
+
+## First comparison and audit
 
 * Proved [mixed log comparison](../astra/CutComparison.md) including an odd-period Gaussian lift. The tolerated error is independent of link count after coupling the one-cut marginals. Neither the achieved error nor the discarded dependence has a sufficient uniform bound yet.
 * Proved [collective rotation estimate](../astra/WilsonRotation.md) on the actual Wilson cut law. Deleting an independent rotation bit of quadratic cost C costs at most log((1+exp(C))/2) in the seed. No time decay follows from the cost.
