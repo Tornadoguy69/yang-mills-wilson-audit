@@ -1,5 +1,11 @@
 # Astra continuum interface
 
+## Latest · Dec 27 · weak-coupling information density
+
+* [Proof](../astra/CutDensity.md) for the full homogeneous SU(2) Wilson law. For spatial side W, β → ∞, log β = o(W), W and both intervening gaps diverging in lattice units, information between complete cuts or separated temporal windows is o(W³). Thus true-mask information and the Perron-normalized log thermal trace are subextensive. Only the single-plaquette case of #36 is used. No effective Wilson assumption.
+* Independent reviews covered the local covariance and frames, pinned conditional entropy and the matching determinant limits. Retain right exit links as fixed, center all leftover transverse entropies and re-anchor each local block. [Exact checks](../astra/check_cut_density.py) passed 2,560 rational symbols and 21,984 plaquette curls.
+* The saving has **no power rate**. At W comparable to P the separation method needs o(P) information drop, or an actual small physical seed. Neither is proved. No gap. Next attack the number of modes that remain after this density cancellation.
+
 ## Latest · December 27 · true-mask checkpoint
 
 * Synced #323 2b06783 through Batch 56, #324 f88454d and handoff e1f9221. Gemini's latest fixed-coupling ledger still exceeds its cap. No takeover.
