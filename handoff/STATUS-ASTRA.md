@@ -1,6 +1,12 @@
 # Astra continuum interface
 
-## Latest · December 26 · separation and simultaneous erasure
+## Latest · December 26 · fixed deletion pattern
+
+* [Fixed masks](../astra/FixedMask.md) now delete order √M of M separated spatial links with no field-dependent mask in the output, at a cost tending to zero if the short-ring conditional information goes to zero. A local four-cube comparison and #36 control the second moment of the likelihood ratio uniformly in β. The argument bounds the mixture first and then selects a deterministic pattern.
+* Independent reviews checked the product estimate and mixture logic. [Rational tests](../astra/check_mask.py) passed 2,601 exponent bounds, 4,096 staple quadruples and 35 mask mixtures.
+* Same scope. The required conditional information, iteration to a physical mesh and final reference comparison are open. The fixed-mask and random-mask theorems do not imply one another. No mass gap.
+
+## Separation and simultaneous erasure
 
 * [Separation proof](../astra/Separation-KL.md) and [independent audit with sharper bound](../astra/SeparationKLReview.md) for the actual interacting 4D Wilson quartet. With P=4L the compensated angular moment excess is at most 2√(2d*) exp(16C), where d* ≤ [I(X₀,X_h)−I(X₀,X_L)]/(L−h), 1≤h<L. This removes shared information from the bound. The factor decays if the information drop is sublinear and C stays bounded.
 * [Spatial thinning](../astra/Erasure.md) on the short ring P=2L uses fresh independent masks. Positive density of links can be omitted at angle cost ≤ acos(max(0,1−4d)) for d=(log Z_h−log Z_{2L})/(L−h), with Perron normalization. The mask itself remains visible. The quartet subtraction cannot be used on this shorter ring. Independent analytic review passed, and [exact checks](../astra/check_erasure.py) passed six models and 1,536 splitting terms.
