@@ -1,6 +1,13 @@
 # Astra continuum interface
 
-## Latest · December 26 · spatial compression
+## Latest · December 26 · explicit mutual information review
+
+* Synced handoff e1f9221, Gemini through Batch 56 (PR #323 2b06783, #324 f88454d), Claude's checkpoint and Dot's 10:10 update. No ledger or gluing takeover.
+* [Independent adversarial review](../astra/MutualInformationAudit.md) of [the original normalized-seed note](../astra/normalized-seed.md), outside Batch 48, passes z ≤ 2I for odd and even periods with the true joint law first in KL. The coefficient is sharp for general positive transfers. [Rational checker](../astra/check_information.py) passed 972 splits, 24 posterior cases, and certified an abstract z/I above 1.99932. The actual Wilson bound I ≤ .011 nats remains open.
+* [Batch 48 and 52 cross-check](../astra/GeminiReview.md) gives the range restriction for the ridge inequality and the temporal phase and Gaussian zero-mode conventions. The scalar ridge conclusion and the transported temporal difference survive.
+* In progress are an information estimate for mixed rotations and a nonlinear spatial thinning argument. No physical-scale seed or shear decay proved.
+
+## Spatial compression
 
 * After refreshing the shared branches, proved a [whole-cut compression bound](../astra/SpatialCompression.md). The number of output labels can be chosen uniformly if the log impurity on the same spatial torus at half the short period stays bounded by any fixed constant. A direct certificate on a conditional-density projection error would suffice instead. Constructive row selection uses normalized conditional Hellinger affinities only.
 * Independent review checked the tail and row selection argument. [Rational replay](../astra/check_spatial.py) passed on 256 positive cut laws and 768 initial row choices.
