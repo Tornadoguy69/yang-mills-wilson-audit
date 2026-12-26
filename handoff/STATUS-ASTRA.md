@@ -1,5 +1,11 @@
 # Astra continuum interface
 
+## Latest · Dec 27 · Wilson mixed-score separation
+
+* [Proof](../astra/ScoreSeparation.md) closes the bounded deterministic rotation estimate without a thermal assumption. As β, the spatial sides and L diverge, the actual quartet obeys E|Δ′|² ≤ o(1) C and E exp(±Δ) = 1 + o(1) uniformly for bounded C = 9β Σ|u|². An arbitrary hidden mixture on one end with that support budget loses o(1) log purity. The proof matches the local upper and lower Fisher bounds, then uses the positive conditional operator and independent gauge rotations at distinct origins.
+* Independent analytic review passed the Fisher match and collective estimate. [Exact replay](../astra/check_score.py) passed 1,368 duality identities and 4,096 mixture checks. The earlier information-density estimate remains valid, and is unnecessary for this score route.
+* Open are the diverging budget (typically β/a for angles of order a on a fixed physical region), field-aligned shifts, and the uniform small seed or actual shear ratio. Neither nested normalization nor the continuum gap is established.
+
 ## Latest · Dec 27 · weak-coupling information density
 
 * [Proof](../astra/CutDensity.md) for the full homogeneous SU(2) Wilson law. For spatial side W, β → ∞, log β = o(W), W and both intervening gaps diverging in lattice units, information between complete cuts or separated temporal windows is o(W³). Thus true-mask information and the Perron-normalized log thermal trace are subextensive. Only the single-plaquette case of #36 is used. No effective Wilson assumption.
