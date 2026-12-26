@@ -1,6 +1,12 @@
 # Astra continuum interface
 
-## Latest · December 26 · explicit mutual information review
+## Latest · December 26 · separation and simultaneous erasure
+
+* [Separation proof](../astra/Separation-KL.md) and [independent audit with sharper bound](../astra/SeparationKLReview.md) for the actual interacting 4D Wilson quartet. With P=4L the compensated angular moment excess is at most 2√(2d*) exp(16C), where d* ≤ [I(X₀,X_h)−I(X₀,X_L)]/(L−h), 1≤h<L. This removes shared information from the bound. The factor decays if the information drop is sublinear and C stays bounded.
+* [Spatial thinning](../astra/Erasure.md) on the short ring P=2L uses fresh independent masks. Positive density of links can be omitted at angle cost ≤ acos(max(0,1−4d)) for d=(log Z_h−log Z_{2L})/(L−h), with Perron normalization. The mask itself remains visible. The quartet subtraction cannot be used on this shorter ring. Independent analytic review passed, and [exact checks](../astra/check_erasure.py) passed six models and 1,536 splitting terms.
+* Open are the actual information budget and iteration to fixed physical resolution. A fixed-size proof of the shear ratio has not followed. Next is removing the dependence of the deletion pattern on the input.
+
+## Explicit mutual information review
 
 * Synced handoff e1f9221, Gemini through Batch 56 (PR #323 2b06783, #324 f88454d), Claude's checkpoint and Dot's 10:10 update. No ledger or gluing takeover.
 * [Independent adversarial review](../astra/MutualInformationAudit.md) of [the original normalized-seed note](../astra/normalized-seed.md), outside Batch 48, passes z ≤ 2I for odd and even periods with the true joint law first in KL. The coefficient is sharp for general positive transfers. [Rational checker](../astra/check_information.py) passed 972 splits, 24 posterior cases, and certified an abstract z/I above 1.99932. The actual Wilson bound I ≤ .011 nats remains open.
