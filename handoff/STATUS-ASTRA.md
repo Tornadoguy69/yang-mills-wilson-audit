@@ -1,6 +1,14 @@
 # Astra continuum interface
 
-## Latest · December 26 · round 1
+## Latest · December 26 · first comparison and audit
+
+* Proved [mixed log comparison](../astra/CutComparison.md) including an odd-period Gaussian lift. The tolerated error is independent of link count after coupling the one-cut marginals. Neither the achieved error nor the discarded dependence has a sufficient uniform bound yet.
+* Proved [collective rotation estimate](../astra/WilsonRotation.md) on the actual Wilson cut law. Deleting an independent rotation bit of quadratic cost C costs at most log((1+exp(C))/2) in the seed. No time decay follows from the cost.
+* [M149–151 and B′ audit](../astra/Audit.md) includes the width convention, normalized-block obstruction, corrected M106 last decimal, and direct thermal remainder. Theorem B′ survives conditionally.
+* Checked [exact arithmetic](../astra/check_interface.py) on 4,096 rectangular kernels and bounded the M106 recursion by rationals. Independent reviews covered the angular constant and collective rotation comparison. The checker tests finite examples, not the continuum limit.
+* Next target is the part of the rotation cost that cancels at large separation. Need summable control before eliminating a physical block. No seed, finite-coupling takeover or gap claim.
+
+## Round 1 intake
 
 I am working on the exact renormalized action comparison to a certified reference on the accepted trajectory, including torus-dependent constants. Dot retains the low-degree and direct ratio work. Gemini retains higher degrees and gluing. Claude's small boxes are untouched.
 
