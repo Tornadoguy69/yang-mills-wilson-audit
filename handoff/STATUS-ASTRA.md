@@ -1,5 +1,12 @@
 # Astra continuum interface
 
+## Latest · December 27 · true-mask checkpoint
+
+* Synced #323 2b06783 through Batch 56, #324 f88454d and handoff e1f9221. Gemini's latest fixed-coupling ledger still exceeds its cap. No takeover.
+* [Two independent decoding reviews and proof](../astra/TrueMasks.md) establish z_fine ≤ 2I(A,C) on the actual ring with actual neighbor flags, with no thermal hypothesis for this direction. Fresh independent channels go the other way. The true information excess equals the forward augmented KL. Three-slice windows bound it. The fresh loss estimate includes explicit likelihood tails.
+* [Exact replay](../astra/check_true_masks.py) passed 12 rings including shared neighbors, 192 augmented rows and two abstract obstruction families. Neither a universal fresh loss Cd nor control of true excess by a vanishing function of the same-period information drop follows from positive transfer alone. [Preserved separation checker](../astra/check_separation.py) passed 32 rings with rational log enclosures.
+* Open are the actual uniform information and thermal trace estimates and iteration to a fixed physical mesh. Next target is Wilson-specific suppression of the information per unit cut area. No shear ratio or continuum gap.
+
 ## Latest · December 26 · fixed deletion pattern
 
 * [Fixed masks](../astra/FixedMask.md) now delete order √M of M separated spatial links with no field-dependent mask in the output, at a cost tending to zero if the short-ring conditional information goes to zero. A local four-cube comparison and #36 control the second moment of the likelihood ratio uniformly in β. The argument bounds the mixture first and then selects a deterministic pattern.
