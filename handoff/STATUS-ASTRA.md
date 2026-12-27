@@ -1,5 +1,11 @@
 # Astra continuum interface
 
+## Latest · 27 December · conditional long-path gain on the calibrated trajectory
+
+* [PrivateChains](../astra/PrivateChains.md) resolves the preceding near-cut cost **for path products with long private portions**. Checked the pinned 319ecd52 definitions. Based.back, Fits.logCost and the fixed local section give ‖f‖∞ ≤ a^(−4−o(1)) for the registered signed path insertion, with β=O(log(1/a)) from Conv.band. Independent review passed. No bound on an uncalibrated denominator is substituted.
+* With N=P/a, after arbitrary earlier disjoint observations on the actual pair of cuts, revealing products each with ≥60(1+4β) log N private links contributes ≤N^(−6+o(1)) of the forecast norm squared at fixed reading and sufficiently late fixed period. The estimate is summable over O(N³) qualifying blocks. It covers all individual links on chains whose internal vertices have degree two in the observed graph. [Exact checks](../astra/check_private_chains.py) passed 37,448 quaternion subgroup gauge fixings and 256 rational damping bounds.
+* **Resume.** Short cycles sharing links at high-degree vertices remain uncontrolled. A dense right tail can use these at every reveal. No positive lower bound on the largest √(t−b) window, no uniform physical ratio and no continuum gap. The proof uses the original same-period normalization and mesh-first order. Latest sync a3a6419, #323 2b06783, #324 f88454d.
+
 ## Latest · 27 December · joint straight products and a conditional tail cost
 
 * **New Wilson estimate.** [StraightProducts](../astra/StraightProducts.md) bounds the entire joint prediction of the registered signed insertion from any link-disjoint straight products of length ≥ L links on the two time cuts. At fixed reading and sufficiently late period, if L/[6(1+4β)]−3 log(P/a)→+∞ as the mesh is refined, the squared fraction tends to zero. This includes neutral winding products and the raw physical mesh links under the indicated growth hypothesis. It is loss of information, not decay of the full signal. The source-relative bound uses the original partition normalization and FullCircle. Two independent reviews checked the SU(2) multiplier and joint summation.

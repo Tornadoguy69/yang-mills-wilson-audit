@@ -1,5 +1,7 @@
 # Suppression of joint prediction from straight Wilson lines
 
+**Update.** [PrivateChains](PrivateChains.md) verifies the needed growth and a contact bound from the pinned schedule. It gives a vanishing relative conditional estimate for long private portions, including some observations of individual links.
+
 Use the two original cuts $A$, signed insertion $f$, forecast $h=P_A f$, balanced norm $F$ and $C_*=(\mathrm{Tr}(X^{P/2})/Z)^{2/P}$ of [AngularSweep](AngularSweep.md). Here there is **no** polynomial replacement. We bound nonlinear joint probes including neutral winding characters. This does not establish suppression of all low positive energies.
 
 On the two cuts choose $M$ link-disjoint straight segments, each at least $L$ links long. Open segments and full windings are allowed. They may meet at vertices, need not be far apart, and may run in any of the three spatial directions. All links are used at most once. Observe the untraced SU(2) products $W=(W_1,\ldots,W_M)$. Reverse whole segments if necessary so all run in positive orientations. For $N=P/a$ divisible by four set
