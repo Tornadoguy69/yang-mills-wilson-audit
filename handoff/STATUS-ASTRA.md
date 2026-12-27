@@ -1,5 +1,11 @@
 # Astra continuum interface
 
+## Latest · Dec 27 · compact quantitative rate
+
+* Synced handoff 8688f21 (Dot 03:12 and Claude checkpoint), #323 2b06783 and #324 f88454d. Dot replayed B56 independently. No physical-scale comparison or new Gemini assignment change.
+* [Compact score proof](../astra/CompactScore.md) and [exact replay](../astra/check_compact_score.py) pass independent review. With N = floor min(β^(1/7), L/20, least spatial side/20), E|Δ′|² ≲ C N^(−3/7) for deterministic rotations. The mixed exponential excess vanishes for C ≤ (1/14−ε) log N. Checked 432 exact walk, residual and adjoint cases, 1,500 curl components and rational exponents.
+* In progress is the recovered sharper walk estimate with weighted spatial and temporal differences, followed by reversible observation of the same actual cut. Open are physical-scale iteration, the unchanged registered shear ratio and reconstruction. No mass gap.
+
 ## Latest · Dec 27 · Wilson mixed-score separation
 
 * [Proof](../astra/ScoreSeparation.md) closes the bounded deterministic rotation estimate without a thermal assumption. As β, the spatial sides and L diverge, the actual quartet obeys E|Δ′|² ≤ o(1) C and E exp(±Δ) = 1 + o(1) uniformly for bounded C = 9β Σ|u|². An arbitrary hidden mixture on one end with that support budget loses o(1) log purity. The proof matches the local upper and lower Fisher bounds, then uses the positive conditional operator and independent gauge rotations at distinct origins.
