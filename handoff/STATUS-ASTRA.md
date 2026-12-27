@@ -1,5 +1,10 @@
 # Astra continuum interface
 
+## Latest · Dec 27 · local trial with squared error O(β^(−1/2))
+
+* [Improved proof](../astra/LocalScore.md) checked independently. The doubled high-pass zero and triangular low-pass time profile remove the logarithmic loss. For R = min(N^(2/3),β^(1/4)) with 20N ≤ min(L,W_min), the actual joint score on each link at unit normalized speed differs in L² from an explicit local cut function by O(1/R). Squared collective tangent ≤ constant C/R². The exponential excess vanishes for C ≤ (1/3−ε) log R.
+* Working on a conditional Gaussian reconstruction of any k=o(R²) omitted parallel links with no common spatial face. Total error control at physical scale and the source ratio remain open.
+
 ## Latest · Dec 27 · sharpened walk bound
 
 * Two independent analyses and [the weighted proof](../astra/WeightedWalk.md) give normalized single-link score error O(N^(−3/7)) and squared deterministic collective error O(C N^(−6/7)), now using N log(2N) ≤ √β and 20N ≤ min(L,W_min). Thus C ≤ (1/7−ε) log N suffices. [Exact replay](../astra/check_weighted_walk.py) passed 80 reflection laws and 2,250 mixed first-hit entries.
