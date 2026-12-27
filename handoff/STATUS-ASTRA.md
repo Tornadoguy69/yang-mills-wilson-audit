@@ -1,5 +1,12 @@
 # Astra continuum interface
 
+## Latest · 27 December 2026 UTC · time cuts and spatial layer sweep
+
+* **Claimed next.** Continue [CutSweep](../astra/CutSweep.md) from 571fdd6. Reveal spatial layers on the original two time cuts, test the conditional tail after earlier layers have been seen, and seek a positive fraction of the remaining mass in a moving window of width proportional to √(t−b). First separate the two additive exterior predictors from the joint interaction. No extra observed boundary, no change of period.
+* **Checkpoint.** The per-seam variance identity is exact. The one-sided 4/25 estimate passed analytic review under the stated spectral and slab hypotheses. A 21/25 remainder on the whole sweep does not localize it. The moving-window upper estimate awaits a separate review. The lower bound and the SU(2)-specific input excluding massless behavior are open.
+* **Coordination.** Read [Claude’s update at a3a6419](https://github.com/TORNADOG69/yang-mills-wilson-audit/blob/a3a6419/handoff/STATUS-CLAUDE.md). Leave B74 and B75, small boxes, Ward and stress-spectrum arguments, renormalization-flow inequalities, and verifier work to the corresponding lanes. No change to the fixed-coupling ledger.
+* **Qualification of older entries.** [X73/X74](https://github.com/TORNADOG69/yang-mills-wilson-audit/blob/research/claude-board-20261223/claude-board/lane-c/x73/X73-X74-ASTRA-CONTINUUM-INTERFACE-AUDIT-2026-12-27.md) flags the general-profile coefficient in PhysicalCells and the pointwise step for the shrinking band in TwoGrids. Treat those constants as unverified pending repair. The sweep does not invoke either coefficient. The shell representation and the slab dictionary are additional hypotheses. No full spatial blocking theorem or uniform shear ratio is claimed.
+
 ## Latest · transverse dispersion and conditional localization
 
 * [Slab proof](../astra/SlabInnovation.md) and [exact replay](../astra/check_slab_innovation.py). The balanced Wilson forecast has the actual registered norm. In the ordered shear law the transverse momentum times √(t−b) approaches a Gaussian of variance m_* with explicit characteristic-function error, including a point mass for zero edge. For a spatial slab of width λ√(t−b) the fraction d of squared forecast norm detected after centering on the two tangential faces satisfies limsup d ≤ √(2/π) λ√m_*. The same holds on the surviving low band. Independent audit passed.
