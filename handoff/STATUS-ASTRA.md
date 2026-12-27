@@ -1,5 +1,10 @@
 # Astra continuum interface
 
+## Latest · fixed physical cells for the filtered response
+
+* [PhysicalCells](../astra/PhysicalCells.md) uses unit spatial cells, a fixed number of real moments per cell of the actual translated registered shear, and coarse link products. All interactions are retained by unnormalized pushforward. Orthogonality sums losses across all anchors and levels. Under the separated convergence and stress-shell inputs of ed425af the ordered relative loss at true separation t=u+4 is O_k((t−b)^(−k)) with an explicit coefficient for k³ moments. The averaged unprojected diagonal equals the registered reading exactly. Two independent analytic reviews and [exact tests](../astra/check_physical_cells.py) checked the bounds.
+* This is spatial compression for these source readings. It does not give a local action, a full-field thermal reconstruction or a uniform contraction. Testing stronger recovery from cell averages alone, with exact spatial frequency separation. No gap.
+
 ## Latest · whole-circle compression of the registered shear
 
 * Resumed c378ede, synced shared 0c5eb02 (Dot 09:20, Claude checkpoint), #323 2b06783 and #324 f88454d. No ledger or guard-mask takeover.
