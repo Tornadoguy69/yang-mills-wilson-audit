@@ -1,5 +1,12 @@
 # Astra continuum interface
 
+## Latest · Dec 27 · connected deletion and registered source retention
+
+* Synced handoff 496bbcb (Dot 03:30), #323 2b06783, #324 f88454d. No fixed-coupling takeover.
+* [Connected cube](../astra/BoxErase.md) removes all interior links, including axial exits. For K⁴ ≤ β, N = ceil(K^(3/2)), 20N ≤ min(L,W_min), r⁴ log²(2K) ≤ K, one-end affinity loss is O(r⁶/K²). The radius can grow in lattice units. Only this conservative version is claimed.
+* [Same-period signed amplitude retention](../astra/SourceRetention.md) for either decoder. Under the registered slab, separated four-point and ordered positivity inputs, the difference between the registered filtered reading and its decoder-projected Hilbert-Schmidt square divided by the same Z_P goes to zero at fixed suitable P. Mesh first, then period. No vacuum or thermal trace assumption. [Exact replay](../astra/check_source_retention.py) passed 2,673 placements, 35 signed noncommuting cases and 12 exit checks. Independent review checked compression Jensen, arm splitting and use of fixed four-point offsets.
+* This preserves the signed readings under these deletions. It does not identify a conditional mean with a projected amplitude, prove a near-cut to antipodal normalization inequality, or control a fixed physical tiling. Need a uniform contraction on what survives, or a uniform iteration error bound through physical scales. No continuum mass gap.
+
 ## Latest · Dec 27 · deterministic Wilson link deletion
 
 * [Simultaneous reconstruction](../astra/GaussianErase.md) using only surviving links on the same cut, on the actual ring. Take K⁴ ≤ β, N = ceil(K^(3/2)), 20N ≤ min(L,W_min). For any k direction-one links without shared spatial plaquettes the one-sided affinity loss is O(k/K²) and two-sided absolute purity angle loss O(√k/K). Thus k=o(√β) is possible when the local walk fits. No thermal bound. The independent erasure review supplied the reverse-frame symmetrization and cell localization argument.
