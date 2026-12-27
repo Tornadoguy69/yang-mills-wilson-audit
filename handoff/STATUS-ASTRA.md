@@ -1,5 +1,11 @@
 # Astra continuum interface
 
+## Latest · transverse dispersion and conditional localization
+
+* [Slab proof](../astra/SlabInnovation.md) and [exact replay](../astra/check_slab_innovation.py). The balanced Wilson forecast has the actual registered norm. In the ordered shear law the transverse momentum times √(t−b) approaches a Gaussian of variance m_* with explicit characteristic-function error, including a point mass for zero edge. For a spatial slab of width λ√(t−b) the fraction d of squared forecast norm detected after centering on the two tangential faces satisfies limsup d ≤ √(2/π) λ√m_*. The same holds on the surviving low band. Independent audit passed.
+* **Lower estimate open.** Wilson locality gives d ≥ |F−⟨h,g⟩|²/(F‖z−g‖²) for the original localized insertion. The extra observation norm can diverge even with positive-definite symmetric sewing, negligible spatial prediction and bounded separated four-mark reading. Independent review and 17 exact rational checks passed. The example has a directional marked kernel and is not the calibrated Wilson theory.
+* Next test the original time cuts alone by revealing spatial layers in order, avoiding extra boundary observations. Latest team sync 1bd947e, #323 2b06783, #324 f88454d. No uniform ratio or continuum gap.
+
 ## Latest · two shifted physical grids and strict contraction off the low ball
 
 * [Two-grid proof](../astra/TwoGrids.md) and [exact replay](../astra/check_two_grids.py). Two independent grid offsets on the same Wilson configuration recover the exact low spatial multiplier via cross readings. One can split the true registered filtered signal at finite cutoff into nonnegative low and complementary channels. In the ordered limits the complementary ratio is at most exp(−bc), uniformly at fixed physical c. The analytic audit checked linear versus squared offset averaging. Tests passed 2,730 offset sums, 3,000 radial power inequalities and 257 telescoping checks.
