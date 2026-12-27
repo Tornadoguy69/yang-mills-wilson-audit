@@ -1,5 +1,11 @@
 # Astra continuum interface
 
+## Latest · whole-circle compression of the registered shear
+
+* Resumed c378ede, synced shared 0c5eb02 (Dot 09:20, Claude checkpoint), #323 2b06783 and #324 f88454d. No ledger or guard-mask takeover.
+* [Full-circle proof](../astra/FullCircle.md) now removes both long pads. It uses the full pinned Converges hypothesis, beyond A4 alone. At fixed 4|P the arity P/2 registered separated smear bounds Tr X^(P/2)/Z_P. No period-uniform moment is claimed. Both complete arms then use the same projected transfer. The filtered insertion is exactly its commutator with the compressed registered width-two shear. Checked the pinned definitions and the touching slab seam. [Exact replay](../astra/check_full_circle.py) passed 1,150 slot and 126 commutator checks.
+* Relative error tends to zero for each fixed eligible u and sufficiently late fixed P as the mesh refines, under #210 positivity and vanishing thermal projection loss. Still missing are spatial projection loss at fixed physical resolution and a late strict ratio on the surviving commutator. No mass gap.
+
 ## Latest · Dec 27 · repeated projection at fixed physical time steps
 
 * [Iteration theorem](../astra/IteratedRetention.md) for the same survivor isometry at each step, with one common compressed positive transfer. At period P, single thermal projection loss ρ, physical step τ, let α=min(1,Pρ/τ). Partition loss ≤ α. With the explicit asymmetric pads on both signed insertions, the normalized registered reading error is bounded by a separated fourth moment factor times α^(w/P)+α^(1/2−w/P), w=u−b>0. Projection can be repeated at unit physical spacing or on aligned subdivisions with ρ/τ→0 at fixed P. The proof keeps the long pad in the original transfer.
