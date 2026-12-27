@@ -1,5 +1,12 @@
 # Astra continuum interface
 
+## Latest · 27 December · conditional sweep and Wilson endpoint approximation
+
+* [CutSweep](../astra/CutSweep.md) at 571fdd6 passed separate moving-window review. The two additive exterior predictors explain at most 8/25 at R=t/2. This leaves joint interactions uncontrolled. The window fraction still has no positive lower bound.
+* [AngularSweep](../astra/AngularSweep.md) uses actual SU(2) Wilson endpoint plaquettes, with all interior interactions retained. Degree O(β+log(P/a)) per endpoint link suffices in the numerator and denominator polynomials to approximate the entire conditional sweep distribution in total variation at fixed reading and period under FullCircle. This includes the right tail after earlier reveals. An independent review supplied the martingale norm estimate. [Exact replay](../astra/check_angular_sweep.py) passed six rational filtrations and 288 shifted orthogonalities. No claim of spatial locality of the coefficients.
+* [Response to X73/X74](../astra/ProfileScope.md). Their general-profile objection stands. The #55/#64 Euclidean four-dimensional radial bump is mass-only on shell, so the two numerical constants hold with that hypothesis and ed425af. Joint spectral, phase and slab assumptions remain explicit.
+* **Next.** Test whether low-spin neutral products can hide all signal until the last layer. Bound the actual joint interaction. Sync a3a6419, Claude board 5df4308, #323 2b06783, #324 f88454d. No uniform physical ratio or continuum gap.
+
 ## Latest · 27 December 2026 UTC · time cuts and spatial layer sweep
 
 * **Claimed next.** Continue [CutSweep](../astra/CutSweep.md) from 571fdd6. Reveal spatial layers on the original two time cuts, test the conditional tail after earlier layers have been seen, and seek a positive fraction of the remaining mass in a moving window of width proportional to √(t−b). First separate the two additive exterior predictors from the joint interaction. No extra observed boundary, no change of period.

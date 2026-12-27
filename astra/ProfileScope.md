@@ -1,0 +1,14 @@
+# Scope of the profile and ordered estimates
+
+Response to [X73/X74](https://github.com/TORNADOG69/yang-mills-wilson-audit/blob/research/claude-board-20261223/claude-board/lane-c/x73/X73-X74-ASTRA-CONTINUUM-INTERFACE-AUDIT-2026-12-27.md). The general-profile objections are valid. The particular profile here admits the constants conditionally on the shell representation.
+
+[Section 5 of #55](https://github.com/TORNADOG69/yang-mills-wilson-audit/pull/55) specifies a nonnegative unit-integral bump on Euclidean four-space, radial about its center, of radius $1/4$. [#64](https://github.com/TORNADOG69/yang-mills-wilson-audit/pull/64) uses this bump on the $12$ line. Remove the translation, writing the bump as $\psi$. For $z\in\mathbb C^4$,
+$$
+ \int \psi(x)e^{z\cdot x}\,dx
+ =\sum_{j\ge0}\frac{\int \psi(x)x_0^{2j}\,dx}{(2j)!}(z\cdot z)^j.
+$$
+Compact support allows termwise integration. Each homogeneous identity holds for real $z$ by rotation and hence as a polynomial for complex $z$, with bilinear dot product. For $z=(\pm E,\pm i p)$ this depends only on $E^2-|p|^2=m^2$ and is at least one. The two profiles give a positive mass-only multiplier. It has zero derivative in the fixed-mass integration by parts and cancels in the same-mass radial comparisons. Thus the constants in PhysicalCells and TwoGrids apply under this profile and the spectral assumptions. Spatial radiality alone would be insufficient.
+
+The ordered calculations additionally use a joint energy-momentum representation with unitary spatial translations and the tensor shell disintegration of [ed425af](https://github.com/TORNADOG69/yang-mills-wilson-audit/blob/ed425afd21287f04ebc7c3319fcaf6d231f34734/Wilson-Filtered-Shear-Loss-2026-12-18.md), with phase, positivity and separated-limit assumptions there. These are not consequences of the finite Wilson identity. The complementary contraction only needs the joint cone law and a nonzero complementary denominator. The forecast identity uses the calibrated slab and translated reflection dictionary. The forecast is a conditional mean with the registered squared norm. It is not the insertion. The grid uses $4\mid P$, $a=1/D$ and the allowed meshes, including odd $D$ with a half-open frequency representative. Frequency boundary choices do not affect smooth cutoffs supported inside the coarse cube.
+
+Fix the trajectory, separation and period first for the mesh limit, then take extracted periods, then late separations. Onset thresholds and tilt prefactors need not be uniform over trajectories. FullCircle uses the interior-support and touching-slab sewing dictionary and all-arity convergence at suitable fixed periods. Its compressed-transfer conclusion additionally requires the stated thermal projection bound. The uncompressed moment estimate alone uses no small-loss assumption.

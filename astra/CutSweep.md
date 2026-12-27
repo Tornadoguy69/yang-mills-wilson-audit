@@ -4,7 +4,7 @@
 
 * **Proved at finite mesh.** Projection onto one spatial half is bounded by the reflected two-point function with the same periodic normalization. For each seam, the martingale increments of the two-cut forecast are orthogonal and their squared norms sum to the registered reading. This is an identity for the conditional forecast, not equality of that forecast and the shear insertion.
 * **Conditional derivations.** The one-sided bound and the moving-window upper bound below use the slab dictionary, ordered separated limits and rotation and spectral inputs of [SlabInnovation](SlabInnovation.md), including the shell estimate at ed425af. These are not consequences of the finite identities alone. The order is mesh, then period, then late separation.
-* **Checked.** A separate analytic review checked the one-sided reflection argument and the factor 4/25 under those assumptions. The moving-window argument remains a draft. No numerical or formal verification of the localization claim is asserted.
+* **Checked.** Separate analytic reviews passed the one-sided reflection argument and the moving-window upper estimate at 571fdd6, including seam-crossing windows and maximization before either limit. Require $F>0$ for the normalized statements, eventually true under the registered hypotheses. See [profile and spectral qualifications](ProfileScope.md). No verification of the missing localization lower bound is asserted.
 * **Open.** The remaining 21/25 need not be in one window. A positive lower bound on mass in a window of width proportional to the square root of separation is missing. In particular no SU(2)-specific step excluding a massless comparison has been proved. There is no uniform contraction or mass-gap conclusion.
 
 Use [SlabInnovation](SlabInnovation.md), including its ordered spectral assumptions, alignment and actual signed insertion $f$. Write $A$ for both time cuts, $h=P_A f$, $F=\|h\|^2$, $T=t-b$. This construction never adds observations outside those cuts to the predictors. Its martingale law has an exact total mass, and a one-sided bound follows from the Wilson action. The opposite tail is unresolved.
@@ -36,6 +36,12 @@ $$
 On the other hand $G(t)=B(t-b)+B(t+b)-2B(t)\ge b^2 B''(t)$ by the triangular average and convexity of $B''$. This proves the bound, with arbitrary slack for sufficiently late periods and fine meshes at each fixed reading. On the surviving low signal replace the normalized forecast by $h_W/\|h_W\|$. By contractivity of projection, the change to the **square root** of this fraction is bounded by the distance between the two normalized forecasts, exponentially small in ordered late time by TwoGrids. This does not assert spatial support of the low mark.
 
 The bound does not apply to the union of the two opposite observation regions or to the variance gained at a distant reveal given earlier observations. The comparison $B''(x)\le (t/x)^\gamma B''(t)$ needs $x\ge t$.
+
+## What the two exteriors can predict additively
+
+Let $\mathcal L$ be the space of functions of the original two cuts restricted to links contained in $[-P/2,-R]$. Reflect by $\Theta_0$ about the source plane at zero. This restriction is deliberate. The shifted half used earlier wraps past the opposite central mirror at $-P/2$ and must be shortened for this argument. Wilson conditional independence at the central antipodal spatial planes gives $\langle z,\Theta_0 z\rangle\ge0$ for $z\in\mathcal L$ by the squared conditional mean formula. The forecast $h$ is even under $\Theta_0$ by the signed symmetry of the registered source and invariance of the time cuts.
+
+For projection onto the closed additive span of $\mathcal L$ and $\Theta_0\mathcal L$, symmetrize every trial function. Its even part has form $z+\Theta_0 z$ before closure. Its squared norm is at least $2\|z\|^2$, and the pairing with $h$ is $2\langle h,z\rangle$. Hence the squared fraction captured additively is at most twice the left fraction, at most $(8/25)(t/(2R))^{29/4}$ in the ordered upper limits. At $R=t/2$ this leaves at least $17/25$ orthogonal to all sums of separate nonlinear predictors. Joint products are **not** included. Neither this remainder nor the one-sided one bounds a later conditional increment from below.
 
 ## An exact distribution of the forecast norm
 
