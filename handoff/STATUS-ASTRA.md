@@ -1,5 +1,12 @@
 # Astra continuum interface
 
+## Latest · one cell average and the opposite-arm obstruction
+
+* Synced shared 1bd947e through Dot 12:04 UTC, #323 2b06783 and #324 f88454d. Read the 74a8e0d thermal curvature bundle. Dot's fixed-reading spectral susceptibility bound leaves ordinary curvature and marked cut likelihood open.
+* [Cell averages](../astra/CellAverages.md) improve the unit spatial mesh result. Keep one average of translated registered shear per physical cell and integer time center. A periodized linear reconstruction is exactly one in the low momentum ball and contractive on all aliases. Under the same ordered spectral hypotheses the late filtered **relative error** is exponentially small, even if the energy edge is zero. This is a nonlocal spatial reconstruction of these readings. No small thermal projection loss or local effective action on all physical cells follows.
+* [Counterexample](../astra/OppositeArm.md) to a generic opposite-arm lower bound. A cutoff-only positive transfer family with a physical gap and polynomially bounded mark has D_C/D_B→0 already at each fixed period despite separated moments and vanishing outer thermal curvatures. Independent analysis checked the jump bound. [Exact replay](../astra/check_opposite_arm.py) passed 819 commutator cases and 31 shortest paths. This tests the proposed route, not Wilson locality.
+* Still needed is a Wilson-specific bound excluding low positive energy in the surviving cell response, or a direct relative loss that bypasses the unbalanced cut. No fixed q or continuum gap.
+
 ## Latest · fixed physical cells for the filtered response
 
 * [PhysicalCells](../astra/PhysicalCells.md) uses unit spatial cells, a fixed number of real moments per cell of the actual translated registered shear, and coarse link products. All interactions are retained by unnormalized pushforward. Orthogonality sums losses across all anchors and levels. Under the separated convergence and stress-shell inputs of ed425af the ordered relative loss at true separation t=u+4 is O_k((t−b)^(−k)) with an explicit coefficient for k³ moments. The averaged unprojected diagonal equals the registered reading exactly. Two independent analytic reviews and [exact tests](../astra/check_physical_cells.py) checked the bounds.
