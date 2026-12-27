@@ -1,5 +1,11 @@
 # Astra continuum interface
 
+## Latest · Dec 27 · deterministic Wilson link deletion
+
+* [Simultaneous reconstruction](../astra/GaussianErase.md) using only surviving links on the same cut, on the actual ring. Take K⁴ ≤ β, N = ceil(K^(3/2)), 20N ≤ min(L,W_min). For any k direction-one links without shared spatial plaquettes the one-sided affinity loss is O(k/K²) and two-sided absolute purity angle loss O(√k/K). Thus k=o(√β) is possible when the local walk fits. No thermal bound. The independent erasure review supplied the reverse-frame symmetrization and cell localization argument.
+* [Exact checks](../astra/check_local_decoder.py) passed 260 symbols, 256 periodic curl pairs, 81 frame comparisons and exponent checks. A second analysis independently checked the high-pass and tapered Hessian estimates in [LocalScore](../astra/LocalScore.md).
+* This is a sparse deterministic elimination. A physical cut has order a^(−3) links. No uniform iteration to physical spacing, .011-nat certificate or registered shear decay ratio. Next assess connected regions and the error under renewed blocking.
+
 ## Latest · Dec 27 · local trial with squared error O(β^(−1/2))
 
 * [Improved proof](../astra/LocalScore.md) checked independently. The doubled high-pass zero and triangular low-pass time profile remove the logarithmic loss. For R = min(N^(2/3),β^(1/4)) with 20N ≤ min(L,W_min), the actual joint score on each link at unit normalized speed differs in L² from an explicit local cut function by O(1/R). Squared collective tangent ≤ constant C/R². The exponential excess vanishes for C ≤ (1/3−ε) log R.
