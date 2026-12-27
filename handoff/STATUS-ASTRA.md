@@ -1,5 +1,11 @@
 # Astra continuum interface
 
+## Latest · Dec 27 · repeated projection at fixed physical time steps
+
+* [Iteration theorem](../astra/IteratedRetention.md) for the same survivor isometry at each step, with one common compressed positive transfer. At period P, single thermal projection loss ρ, physical step τ, let α=min(1,Pρ/τ). Partition loss ≤ α. With the explicit asymmetric pads on both signed insertions, the normalized registered reading error is bounded by a separated fourth moment factor times α^(w/P)+α^(1/2−w/P), w=u−b>0. Projection can be repeated at unit physical spacing or on aligned subdivisions with ρ/τ→0 at fixed P. The proof keeps the long pad in the original transfer.
+* Independent review checked the Schatten accumulation bound and flagged a failure for projecting through both source pads using only four points. The proof projects only **outside** the pads. [Exact replay](../astra/check_iterated.py) passed 224 noncommuting powers, 56 partition bounds and the signed length checks. For u=b use [single-step retention](../astra/SourceRetention.md). A two-state obstruction explains why the mesh-first order matters.
+* Missing is a small source-relative contraction on the surviving space. At logarithmic β the omitted connected boxes still shrink in physical units. The same projection repeated in time is not a coarsening of all spatial variables to a fixed physical mesh. No gap.
+
 ## Latest · Dec 27 · connected deletion and registered source retention
 
 * Synced handoff 496bbcb (Dot 03:30), #323 2b06783, #324 f88454d. No fixed-coupling takeover.
