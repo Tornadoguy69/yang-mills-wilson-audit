@@ -1,5 +1,11 @@
 # Astra continuum interface
 
+## Latest · 27 December · joint straight products and a conditional tail cost
+
+* **New Wilson estimate.** [StraightProducts](../astra/StraightProducts.md) bounds the entire joint prediction of the registered signed insertion from any link-disjoint straight products of length ≥ L links on the two time cuts. At fixed reading and sufficiently late period, if L/[6(1+4β)]−3 log(P/a)→+∞ as the mesh is refined, the squared fraction tends to zero. This includes neutral winding products and the raw physical mesh links under the indicated growth hypothesis. It is loss of information, not decay of the full signal. The source-relative bound uses the original partition normalization and FullCircle. Two independent reviews checked the SU(2) multiplier and joint summation.
+* [Exact checks](../astra/check_straight_products.py) passed 19,200 periodic plaquettes, 192 bracketed Bessel ratios, 120 series coefficients and 5,446 proper cycle subsets. [LastReveal](../astra/LastReveal.md) is a gauge-invariant adjoint auxiliary-field comparison where all sweep mass is last. It fails the registered spatial bound. It rules out a structural shortcut only.
+* **Open.** With arbitrary earlier disjoint time-cut data Y, the gain from these products costs η² times a short-arm forecast norm at H−2a with opposite arm H+2a. No relative bound established. The actual right tail also includes all short-link combinations. Resume there, keeping the calibrated mark and checking if a positive fraction of the full increments is confined to a moving √(t−b) window. Last team sync a3a6419, #323 2b06783, #324 f88454d. No positive uniform physical loss.
+
 ## Latest · 27 December · conditional sweep and Wilson endpoint approximation
 
 * [CutSweep](../astra/CutSweep.md) at 571fdd6 passed separate moving-window review. The two additive exterior predictors explain at most 8/25 at R=t/2. This leaves joint interactions uncontrolled. The window fraction still has no positive lower bound.
