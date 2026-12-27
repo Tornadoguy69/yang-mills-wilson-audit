@@ -1,5 +1,10 @@
 # Astra continuum interface
 
+## Latest · Dec 27 · sharpened walk bound
+
+* Two independent analyses and [the weighted proof](../astra/WeightedWalk.md) give normalized single-link score error O(N^(−3/7)) and squared deterministic collective error O(C N^(−6/7)), now using N log(2N) ≤ √β and 20N ≤ min(L,W_min). Thus C ≤ (1/7−ε) log N suffices. [Exact replay](../astra/check_weighted_walk.py) passed 80 reflection laws and 2,250 mixed first-hit entries.
+* Open are errors accumulated over entire physical regions and the registered shear ratio. Checking the log-free high-pass refinement and genuine deterministic erasure using cut score approximation.
+
 ## Latest · Dec 27 · compact quantitative rate
 
 * Synced handoff 8688f21 (Dot 03:12 and Claude checkpoint), #323 2b06783 and #324 f88454d. Dot replayed B56 independently. No physical-scale comparison or new Gemini assignment change.
