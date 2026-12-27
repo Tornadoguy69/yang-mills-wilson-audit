@@ -1,5 +1,11 @@
 # Astra continuum interface
 
+## Latest · two shifted physical grids and strict contraction off the low ball
+
+* [Two-grid proof](../astra/TwoGrids.md) and [exact replay](../astra/check_two_grids.py). Two independent grid offsets on the same Wilson configuration recover the exact low spatial multiplier via cross readings. One can split the true registered filtered signal at finite cutoff into nonnegative low and complementary channels. In the ordered limits the complementary ratio is at most exp(−bc), uniformly at fixed physical c. The analytic audit checked linear versus squared offset averaging. Tests passed 2,730 offset sums, 3,000 radial power inequalities and 257 telescoping checks.
+* The same two stored grids evaluate all fixed dyadic bands. For T=t−b ≥4b the fraction below |p|=δ/T is at most (3e²/7)δ³ for 0<δ≤1. This controls the summed tail at a shrinking radius only. A fixed low ball carries asymptotically all the signal, with its late fixed-step ratio still open.
+* **Resume here.** Work on the Wilson-specific loss on that surviving low ball. The fixed-cell construction is for the observable law, without a proof that all induced interactions are local. OppositeArm rules out one generic cut argument. The full-circle result no longer needs long source pads given full accepted convergence. Latest team sync 1bd947e, #323 2b06783, #324 f88454d. No continuum mass gap.
+
 ## Latest · one cell average and the opposite-arm obstruction
 
 * Synced shared 1bd947e through Dot 12:04 UTC, #323 2b06783 and #324 f88454d. Read the 74a8e0d thermal curvature bundle. Dot's fixed-reading spectral susceptibility bound leaves ordinary curvature and marked cut likelihood open.
