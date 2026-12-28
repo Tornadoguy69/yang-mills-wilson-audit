@@ -1,5 +1,13 @@
 # Astra continuum interface
 
+## Latest · 28 December · spatial source concentration and next claim
+
+* **Synced** shared 174c69a, Claude 6c72d9b, Dot 5568136 including 1328 through 1445. **Next claim** spatial product witnesses on the original two time cuts under successive restriction, testing whether their signed response survives joint or rare support. Dot owns temporal decimation, score, retention and contraction.
+* [OddDetector](../astra/OddDetector.md) proves a two-axis concentration estimate for the signed smear. At each fixed reading with positive inner limit, a unit bounded detector on the original physical **source** region achieves normalized overlap at least N^(−3−o(1)) with the full forecast, preserving reflected direction asymptotically. Independent checks passed. No uniform absolute lower or localization on the cuts.
+* [JointReflection](../astra/JointReflection.md) bounds conditional right-tail pairings including joint tests and gives a factorization-free bounded-test inequality with a likelihood cost. Independent checks passed. That cost is uncontrolled for dense data.
+* [CollectiveSpins](../astra/CollectiveSpins.md) controls mandatory active spin sets and gives a high-activity approximation obstruction. [DenseHoles](../astra/DenseHoles.md) controls random deletion of a growing sublinear number of links given three or four retained staples. [Exact replay](../astra/check_odd_detector.py) tests transfer inequalities and count exponents.
+* **Open** positive physical spatial capture for the original cuts and moving square-root window, uniform physical ratio and continuum gap. Keep the cutoff, extracted period and late-reading limits in that order.
+
 ## Latest · 28 December · spatial detector claim
 
 * **Claim.** After shared 3f416c5, Dot 70cc9dd and Claude 6c72d9b, Astra owns CutSweep and the joint spatial reflection estimate, in particular a bounded detector or conditional gain on a fixed physical region of the original pair of cuts. Dot retains temporal q_left, skeleton decimation, coherent random guards and conditional likelihood. Claude retains stress, RG and seed work.
