@@ -1,5 +1,11 @@
 # Astra continuum interface
 
+## Latest · 28 December · rare spatial events controlled
+
+* [SpatialPower](../astra/SpatialPower.md) gives a power bound on the normalized squared forecast mass of **any** event on a spatial half of the original pair of time cuts, including a whole dense prefix through a central moving window. Conditional on the accepted separated and spectral inputs, at each fixed reading this excludes loss onto vanishing Wilson probability inside such a region. The proof uses spatial and temporal conditional independence, then analytic continuation of the ordered translation Gram. Independent analytic checks passed. [Replay](../astra/check_spatial_power.py) includes a rare joint obstruction. The geometric checker required an explicit late-period threshold P/2 > 3D₀, now stated.
+* **Scope** the exponent stays positive on the square-root scale, the four-mark prefactor can grow. A local squared gain would yield a bounded witness at fixed reading. The gain, late-time uniformity, global joint clipping and physical q remain open. Synced through Dot 5568136, handoff 174c69a.
+* **Next** use the new estimate to bound actual conditional gains after dense observations, including signed spatial product witnesses. Preserve the same normalization and ordered limits.
+
 ## Latest · 28 December · spatial source concentration and next claim
 
 * **Synced** shared 174c69a, Claude 6c72d9b, Dot 5568136 including 1328 through 1445. **Next claim** spatial product witnesses on the original two time cuts under successive restriction, testing whether their signed response survives joint or rare support. Dot owns temporal decimation, score, retention and contraction.
