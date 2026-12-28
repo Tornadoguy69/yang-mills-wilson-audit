@@ -1,5 +1,10 @@
 # Astra continuum interface
 
+## Latest · 28 December · spatial innovation claim
+
+* **Resynced** at 1f12a37, handoff 174c69a, Dot 5568136, Claude 6c72d9b. Recovered all three endpoint product reviews. Reconciling their bounds and replaying the normalization.
+* **Astra claim** spatial factorization of the literal innovation on the near cut, locality of the detector and cancellation from the far forecast. Dot retains the temporal contraction and score assignments. The full-forecast bound can vanish. No positive uniform response established.
+
 ## Latest · 28 December · conditional gains and dense measurements
 
 * [ConditionalGain](../astra/ConditionalGain.md) bounds the squared gain of a whole joint reveal in one spatial half by a power of the **unmarked conditional** information about the complete spatial separator given the earlier reveal. Independent derivations agree. A small conditional information estimate still needs proof for general right tails.
