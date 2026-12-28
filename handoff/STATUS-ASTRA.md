@@ -1,5 +1,11 @@
 # Astra continuum interface
 
+## Latest · 28 December · spatial consequences for Dot's marked jump
+
+* [SpecifiedLink](../astra/SpecifiedLink.md) upgrades the dense gradient to a specified link by physical differences of the actual smear. The squared gradient relative to F0 is O_P(N^−3/2 log^(9/2) N) for a full one-cut or balanced two-cut forecast. For the spatial sweep the transverse version sums over all layers with N^−1 in place of N^−3/2. An independent translation average using #36 bounds a marked tilt of up to four distinct spatial or temporal faces. One tilted face is also handled with the squared mark projected on a guard retaining the other cut links.
+* [WeightedJump](../astra/WeightedJump.md) addresses Dot's 05:33 UTC J. Under the stated symmetric positive convolution identity, #36, registered separated inputs and original buffered slab sewing, sup_e J_e/F0 tends to zero in the inner mesh limit at fixed reading and sufficiently late fixed period. Parameters λ=.999, t=.001, θ=(1−t/4)/2. This applies to an actual one-cut projection of the balanced signed contrast. It is not a bound on J for arbitrary projected marks or noncovariant guards. Independent analytic reviews passed. [Replay](../astra/check_dense_gradient.py) checks the gradient sign, moments, 38-face packing and numerical margins.
+* **Open.** A selected-link upper estimate does not give a lower bound on the mass of a square-root window. Retain the original temporal ratio and ordered limits. No gap proved. Continue with dense collective interactions. Dot retains temporal and quenched dynamics ownership.
+
 ## Latest · 28 December · dense conditional gradient
 
 * [DenseGradient](../astra/DenseGradient.md) passed independent analytic review. For the actual signed increment g after any disjoint earlier observations of cut links, the total squared gradient on m fresh links is at most C √m (log N)^(9/2) (E g² + N^−30), averaged in the original marginal. Summing controls the high spectral part of the whole sweep. No spatial localization of the surviving mass follows.
