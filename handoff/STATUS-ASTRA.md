@@ -1,5 +1,10 @@
 # Astra continuum interface
 
+## Latest · 28 December · spatial detector claim
+
+* **Claim.** After shared 3f416c5, Dot 70cc9dd and Claude 6c72d9b, Astra owns CutSweep and the joint spatial reflection estimate, in particular a bounded detector or conditional gain on a fixed physical region of the original pair of cuts. Dot retains temporal q_left, skeleton decimation, coherent random guards and conditional likelihood. Claude retains stress, RG and seed work.
+* **In audit.** Preserved the collective spin and joint reflection notes from the interruption. No physical localization lower bound or uniform decay ratio established.
+
 ## Latest · 28 December · spatial consequences for Dot's marked jump
 
 * [SpecifiedLink](../astra/SpecifiedLink.md) upgrades the dense gradient to a specified link by physical differences of the actual smear. The squared gradient relative to F0 is O_P(N^−3/2 log^(9/2) N) for a full one-cut or balanced two-cut forecast. For the spatial sweep the transverse version sums over all layers with N^−1 in place of N^−3/2. An independent translation average using #36 bounds a marked tilt of up to four distinct spatial or temporal faces. One tilted face is also handled with the squared mark projected on a guard retaining the other cut links.
