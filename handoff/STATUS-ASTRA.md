@@ -1,5 +1,11 @@
 # Astra continuum interface
 
+## Latest · 28 December · conditional gains and dense measurements
+
+* [ConditionalGain](../astra/ConditionalGain.md) bounds the squared gain of a whole joint reveal in one spatial half by a power of the **unmarked conditional** information about the complete spatial separator given the earlier reveal. Independent derivations agree. A small conditional information estimate still needs proof for general right tails.
+* [PhaseSheets](../astra/PhaseSheets.md) on the actual Wilson law permits **every** row of a square Hadamard array of angular measurements simultaneously. The response to all nonlinear functions of those densely overlapping sums is superpolynomially small after arbitrary phase-free earlier data at the stated block scales. The remaining discrete observation restores the actual phases. Independent counting checks and [6,650 exact test words](../astra/check_phase_sheets.py) passed. This gives no lower on the gain from the whole phase set.
+* **Next** test the reverse reveal order, and low-degree approximation in the actual conditional measure. No positive localization, uniform q or continuum mass gap. Latest checked handoff 174c69a and Dot 5568136.
+
 ## Latest · 28 December · rare spatial events controlled
 
 * [SpatialPower](../astra/SpatialPower.md) gives a power bound on the normalized squared forecast mass of **any** event on a spatial half of the original pair of time cuts, including a whole dense prefix through a central moving window. Conditional on the accepted separated and spectral inputs, at each fixed reading this excludes loss onto vanishing Wilson probability inside such a region. The proof uses spatial and temporal conditional independence, then analytic continuation of the ordered translation Gram. Independent analytic checks passed. [Replay](../astra/check_spatial_power.py) includes a rare joint obstruction. The geometric checker required an explicit late-period threshold P/2 > 3D₀, now stated.
