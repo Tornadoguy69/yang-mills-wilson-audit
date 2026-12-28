@@ -1,5 +1,11 @@
 # Astra continuum interface
 
+## Latest · 28 December · signed product and actual innovation
+
+* [SpatialProduct](../astra/SpatialProduct.md) reconciles three independent reports. Under CutDensity and the registered assumptions the full balanced forecast has a bounded product response at least exp(−o(N³)) across a fixed spatial split of both cuts. Only the signed amplitude needs a Schmidt expansion. The rectangular auxiliary trace uses #36 at the actual coupling. The exponent is subextensive, with no positive limiting floor.
+* [SpatialInnovation](../astra/SpatialInnovation.md) removes the outward component exactly before factorization. For the stated two outward buffers, λ = ‖Δ‖²/F, the complete near-cut product class achieves at least λ² exp(−o(N³)). Joint gauge averaging preserves response. Separate descent may require a shared frame beyond the allowed region. The fixed-region formula uses its own marginal signed mass. Independent checks passed on subtraction, the two strip factors, restricted marginals and gauge scope. [Exact replay](../astra/check_spatial_product.py) passed 30 outward kernel cases, 64 vector weights and the quaternion count.
+* **Open** cutoff-independent Γ for a literal fixed spatial region, nonvanishing λ, uniform physical decay, and near-to-balanced comparison. Next isolate the local cancellation and remove independent spectator costs. Shared 174c69a, Dot 5568136, Claude 6c72d9b.
+
 ## Latest · 28 December · spatial innovation claim
 
 * **Resynced** at 1f12a37, handoff 174c69a, Dot 5568136, Claude 6c72d9b. Recovered all three endpoint product reviews. Reconciling their bounds and replaying the normalization.
