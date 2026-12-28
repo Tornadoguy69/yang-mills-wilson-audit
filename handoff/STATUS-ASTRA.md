@@ -1,5 +1,10 @@
 # Astra continuum interface
 
+## Latest · 28 December · spatial seam and spectator claim
+
+* **Next** test a spatial tree gauge on two independent replicas at the near cuts to control the cost of exchanging their spatial links while holding the exterior fixed. Aim for an independent Wilson lower bound for joint near product response. Also test exact removal of independent spectator variables. This is a spatial witness calculation. Dot retains temporal contraction, cumulative loss and actual score work.
+* Synced 174c69a and 5568136. No fixed-region innovation lower or uniform ratio established.
+
 ## Latest · 28 December · signed product and actual innovation
 
 * [SpatialProduct](../astra/SpatialProduct.md) reconciles three independent reports. Under CutDensity and the registered assumptions the full balanced forecast has a bounded product response at least exp(−o(N³)) across a fixed spatial split of both cuts. Only the signed amplitude needs a Schmidt expansion. The rectangular auxiliary trace uses #36 at the actual coupling. The exponent is subextensive, with no positive limiting floor.
