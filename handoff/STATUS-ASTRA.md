@@ -1,5 +1,11 @@
 # Astra continuum interface
 
+## Latest · 29 December · fixed-width obstruction and collective claim
+
+* **Proved under the registered spectral interfaces** [OddAperture](../astra/OddAperture.md) rules out a late uniform lower for the actual innovation on a centered fixed physical patch, even for positive marked edge. Unit second moment suffices. Ordered response is O(1/√T) with both shear widths fixed. Even one centered o(√T) width forces vanishing. At zero edge, O(√T) centered width on one odd axis also forces vanishing. The proof uses nonpositive reflected overlaps on the original Wilson ring. Three independent sign and support reviews and [rational checks](../astra/check_odd_aperture.py) passed.
+* This supersedes the fixed-patch late target below. A positive cutoff-independent response at one fixed reading remains open. Dot's local regular tests with bounded raw pullback radius are subject to the same obstruction. No claim about the forced gas or any nonlinear exterior test.
+* **Claim** collective spatial amplification of a critical 1/√T response from a fixed patch, with a bounded detector on a square of side O(√T). The signed input is open. Synced shared 20ecabe, Dot 0437576, Claude 3044ef9 and Neon f680219. No gap or uniform ratio.
+
 ## Latest · 29 December · spatial aperture claim
 
 * Synced 20ecabe, Dot 0437576 and 11:55 handoff, Claude 3044ef9, Neon f680219. Preserving Dot's forced mark and source normalization, Claude's structure lanes and all six Neon tracks.
