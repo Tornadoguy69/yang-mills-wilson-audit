@@ -1,0 +1,103 @@
+# Reviewer Alpha: Mandatory Hostile Kill Tests & Audit Protocol
+
+**Owner:** `reviewer-alpha` (Independent Adversarial Proof Reviewer — Logic, $U(1)$/$d=5$/Comparator Kill Tests & Exact Wilson Fidelity)  
+**Scope:** Hostile refereeing of all submissions from `collective` (Track 1), `coarse-rg` (Track 2), `shear-spectral` (Track 4), `magnetic-sector` (Track 6), and cross-track proof assemblies from `supervisor`.  
+**Verdict Scale:** `PROVED` | `HOLDS WITH FIXES` | `CONDITIONAL` | `REFUTED / KILLED`
+
+Every claim, lemma, identity, and proof draft submitted for review is subjected to all **6 mandatory hostile kill tests** below. Failure on Kill Tests 1, 2, 3, 5, or 6 is an immediate **REFUTED / KILLED** (or **HOLDS WITH FIXES** only if the break is a localized, repairable constant/wording defect that does not invalidate the mechanism). Failure on Kill Test 4 is an immediate **CONDITIONAL / BLOCK**.
+
+---
+
+## Kill Test 1 — 4D $U(1)$ Free Maxwell & Compact $U(1)$ Coulomb Phase (`M157 (F1)/(F2)`, `R3`, `#232 FU10`)
+
+- **Test:** Check whether every hypothesis of the claimed lemma/theorem holds verbatim for:
+  1. **4D compact $U(1)$ Wilson (or Villain) lattice gauge theory** at weak coupling ($\beta \gg 1$, non-confining Coulomb phase with massless photon and power-law field-strength correlations; Guth 1980, Fröhlich–Spencer 1982);
+  2. **4D Gaussian free Maxwell** (with zero modes removed / compactified) equipped with the full registered filtered shear;
+  3. Any **massless positive-transfer comparator** (`M156 §3`, `M157 (F1)`).
+- **Known properties that PASS on $U(1)$/Maxwell (and therefore CANNOT prove a mass gap alone):** compactness, positive transfer, reflection positivity, Wilson locality, bounded marks, gauge invariance, double-odd shear symmetry, finite-size $O(P_{\text{phys}}^{-2})$ loss (`N1`), complementary high-channel contraction (`TwoGrids`), Dot's antipodal reduction (`M156`), local angular/heat-bath comparison (`N3`), and twist-monotonicity (`A \ge A^+`, Ginibre).
+- **Kill Rule:** If every stated hypothesis holds for compact/Gaussian 4D $U(1)$ or a massless comparator while the conclusion implies $q < 1$ uniformly, $m^* > 0$, or $I \ge \delta D_{\text{near}}$ uniformly $\implies$ **REFUTED / KILLED**.
+- **Required Survival Evidence:** The proof must name the exact line where non-Abelian $SU(2)$ structure enters (e.g., non-vanishing commutator $[F,F]$ / $\epsilon_{abc}$ self-interaction, non-constant Haar/orbit Jacobian, discrete $\mathbb{Z}_2$ center-vortex scaling, or 1-loop asymptotic freedom $\beta_0 > 0$) and demonstrate explicitly why that line fails for 4D $U(1)$.
+
+---
+
+## Kill Test 2 — $d = 5$ $SU(2)$ Weak-Coupling Coulomb Phase & Small-Box/Banks–Zaks Filter (`M157 (F3)`, `R8`)
+
+- **Test A ($d=5$ $SU(2)$):** Check whether every hypothesis and algebraic step is dimension-insensitive and therefore holds verbatim in **$d = 5$ $SU(2)$ Wilson lattice gauge theory** at large $\beta$ (above the bulk transition, where $SU(2)$ is non-confining / Coulomb-like; Creutz 1979).
+- **Test B (`R8` Small-Box / Banks–Zaks):** Check whether the argument tries to deduce a large-$P$ continuum gap solely from RP + locality + gauge invariance + translation invariance + cutoff-uniform small-box gaps ($P \le P_1$) + non-Abelian asymptotic freedom. This fails on free Maxwell and conformal IR fixed points (Banks–Zaks) without pure-YM-specific IR input.
+- **Kill Rule:** If every hypothesis holds in $d = 5$ $SU(2)$ at large $\beta$, or if an IR transfer relies only on `R8`-ruled-out inputs $\implies$ **REFUTED / KILLED**.
+- **Required Survival Evidence:** Pinpoint the exact step that uses $d = 4$ (e.g., marginality of $g^2$ and asymptotic freedom in $d \le 4$ vs IR-freedom in $d = 5$, 4D-specific defect/codimension-2 vortex scaling, or 4D trace anomaly sign) and pure-YM IR dynamics.
+
+---
+
+## Kill Test 3 — 3D $U(1)$ / One-Step Explicit-Map Comparison (`R6`), Flux-to-$(e=0)$ (`M158`), & Dynamics/Flow Traps (`R1`, `F7`)
+
+- **Test A (`R6` Explicit-Map Comparison):** Does the proof compare the true Wilson measure in one step against an explicit coarse map (Migdal–Kadanoff, Tomboulis, bond-moving, or iterated decimation) to obtain an a priori mass or string-tension bound?
+  - *Obstruction (`M22`, `M24`, `B10`):* In 3D compact $U(1)$ at weak coupling, MK flows to strong coupling polynomially while true scales are exponentially suppressed by monopoles ($\sim e^{-c\beta}$). Any one-step explicit-map comparison fails unless it assumes an extra nonperturbative no-suppression input `(H3)`, which for 4D $SU(2)$ is the scaling of the conclusion itself.
+- **Test B (`M158` Twisted Ratios $\not\Rightarrow e=0$ Gap):** Does the proof infer the $e=0$ low-channel shear gap from 't Hooft twisted partition ratios $Z_m/Z \to 1$ plus generic positive-transfer structure?
+  - *Counterexample (`M158 §2`):* $(\text{strong-coupling } SU(2)) \otimes (\text{massless lattice Gaussian } \phi)$ with odd local source $X_{\text{gauge}} + \cos(\phi_{x+e_1+e_2}-\phi_x) - \cos(\phi_{x+e_1-e_2}-\phi_x)$ satisfies $Z_m/Z \to 1$ but has power-law decay ($r^{-8}$) and no gap. A genuine **pure-gauge spectral link** between flux sectors and $e=0$ is mandatory.
+- **Test C (`R1` & `F7`):** Does a Glauber/Langevin/heat-bath dynamics argument lose a square ($z=2$, $\gamma \sim (am)^2$) or disguise a global dynamics gap as a $k=O(a^{-2})$ loss? Does a functional-inequality / Bakry–Émery flow terminate in a block inequality that is itself gap-strength (`F7`)?
+- **Kill Rule:** Reliance on `R6` without naming `(H3)`, or `M158` without an explicit pure-gauge $e=0$ spectral coupling, or `R1`/`F7` circularity $\implies$ **REFUTED / KILLED**.
+
+---
+
+## Kill Test 4 — Forbidden Unproved Premises (`USER-SPEC`, `R2`, `R5`, `R7`, `X75`)
+
+Immediately **FLAG AS CONDITIONAL / BLOCK** if any load-bearing step assumes any of the following without a self-contained proof on the exact 4D $SU(2)$ Wilson measure:
+1. **Global scalar Poincaré gap** (on gauge-invariant functions this equals the mass gap via the Kogut–Susskind/GW identity, `R2`).
+2. **Quotient concentration** or **pointwise Bakry–Émery convexity** (fails pointwise at $\beta \approx 1$, `B4`; block-spin conditioning does not cure it, `M19/M20`).
+3. **Vacuum dominance** or **uniform decay** as an intermediate hypothesis.
+4. **Finite-cutoff ergodicity / fixed-width strip or cube gaps** (`R5`) promoted to continuum uniformity.
+5. **Unproved external RG theorems** (`X75`: Bałaban 4D unwritten pieces u1–u4; MRS CMP 155 is gauge-fixed, finite-volume, non-Euclidean; Lüscher small-box is perturbative order by order).
+6. **Unproved open board estimates treated as proved**, including:
+   - Dot's residual Fisher term $I_V(v) = \mathbb{E}[(D_v V)^2/V]$ or transverse magnetic Hessian cancellation/alignment (Dot 11:23);
+   - Dot's $C_\pm \to 0$, $K_{\text{cut}} C_- \to 0$, or `X78` window-book moments `(W1)-(W3)`;
+   - Astra's running-coupling bound on $\Delta$ (`M180`/`M182`);
+   - Claude's `E1` five hypotheses or `E7` tree-graph cumulant bound `(T)` across the crossover $\beta \in [1.5, 2.5]$ (`M191`/`M192`).
+7. **Status-label dishonesty:** Any step labeled `PROVED` that relies on numerics (`N`), power counting (`PC`), heuristics (`GUESS`), or unverified claims (`C`) is blocked until relabeled accurately.
+
+---
+
+## Kill Test 5 — Exact Wilson & `#55/#64/#209/#210` Fidelity + Dec 29 Obstructions
+
+Audit every submission line-by-line against the literal target specification:
+1. **Literal Registered Filtered Shear (`#55/#64/#209/#210`):**
+   - Must target the actual registered filtered Wilson shear (double-odd stencil under coordinate-1 reflection, even under time reflection, dimension-4 $P_q$ with physical space-time bump and filter $D=[T^b, X]$) under the **exact 4D $SU(2)$ Wilson measure** — NEVER a substitute observable, auxiliary gauge theory, or integrated marginal treated as a fresh Wilson law.
+   - Same-period reading/normalization bridge (`N0`) must be preserved explicitly.
+2. **Bare Primitive Normalization Obstruction (Dot 11:23):**
+   - For the literal `#64` double-odd shear stencil at accepted even aligned periods, spatial RP forces $\beta\sqrt{F}/H \le C a$.
+   - Any bare $\beta$-scaled primitive lower bound is **REFUTED / KILLED**.
+   - Any claim operating at the non-excluded collective scale $\beta/(aH)$ must rigorously control **signed overlaps**, **clipping tails**, and the `X78` $a^{-8}$ raw-source divergence in $K_{\text{cut}}$ (requires smeared/window-forecast reading, not raw $P_q$ moments).
+3. **Thin-Path Erasure Obstruction (Dot 11:23):**
+   - Disjoint straight or bent thin paths of length $\ge C \beta \log^2 N$ with private source-free segments forget disjoint source data superpolynomially (near-product Haar density). Any detector relying on thin bare coarse holonomies is **REFUTED / KILLED**.
+4. **Large-Field, Defect, & Topological Regions (`N5`, Dot 10:39):**
+   - Dropping large-field regions, nonconvex defect cores, rough boundary faces, or flat frozen separators retaining topological holonomy at zero local bank curvature (`N5`) without rigorous quantitative tail bounds $\implies$ **REFUTED / KILLED** (or **CONDITIONAL** if bounded explicitly as an open hypothesis).
+5. **Exact Ordered Limits (`#64/#210`) & `R9`:**
+   - Limits MUST be taken in the strict order:
+     $$a \to 0 \text{ at FIXED physical period } P_{\text{phys}}, \quad \text{then } P_{\text{phys}} \to \infty, \quad \text{then } V \to \infty$$
+     on the registered isotropic torus.
+   - Check **`R9`**: a cutoff-uniform finite-$a$ vacuum gap ($T \to \infty$ first) does NOT imply the ordered thermal source ratio without a uniform-in-$a$ excited-state trace bound $\mathrm{Tr}\, e^{-T(H_a - E_0)} \le C(T)$ or a direct same-period bound.
+   - Track EVERY factor of $a$, $\beta(a) \sim \frac{11}{6\pi^2}\ln(1/a)$, $P_{\text{phys}}$, $L_{\text{phys}}$, and $N = L_{\text{phys}}/a$: hidden factors of $a$, $1/\beta$, $1/\ln(1/a)$, or $N^3, N^4$ that kill the bound as $a \to 0$ or $P_{\text{phys}} \to \infty$ are fatal.
+   - Must survive the **crossover** $\beta \in [1.5, 2.5]$ AND the **weak-coupling continuum limit** $\beta \to \infty$ uniformly (`R7(U)`).
+
+---
+
+## Kill Test 6 — Exact Counterexample Construction & Deterministic Replay
+
+- **Zero Trust in Hand Algebra:** Every claimed inequality, sign cancellation, spectral bound, covariance estimate, Ward/SD identity, or matrix/operator inequality is independently tested with a short deterministic Python script saved in `gemini-continuum/reviews-alpha/` (using `py`, `fractions.Fraction`, `sympy`, `numpy`, or `scipy`).
+- **Standard Counterexample Battery:**
+  1. **Finite transfer matrices** (2-, 3-, 4-level symmetric positive matrices with arbitrary weights and odd/even projections) to test spectral/trace/log-convexity/clipping inequalities.
+  2. **Small lattices** ($2^2$, $2^3$, $2^4$, $4^2$ periodic tori) in exact $U(1)$, $\mathbb{Z}_2$, Gaussian free-field, and $SU(2)$ matrix algebra to test sign cancellations, reflection positivity, double-odd shear stencils, and covariant Hessians.
+  3. **Exact symbolic/rational checks** for Lie-algebraic identities, Wilson plaquette variations, and scaling exponents in general dimension $d$ (explicitly comparing $d=3, 4, 5$).
+- **Kill Rule:** One reproducible counterexample (with exact rational or high-precision witness saved in `gemini-continuum/reviews-alpha/`) immediately yields **REFUTED / KILLED**.
+
+---
+
+## Review Output Template
+
+Every review saved in `gemini-continuum/reviews-alpha/REVIEW-<track>-<topic>.md` will contain:
+1. **Target Claim & Exact File(s) Audited**
+2. **Verdict:** `PROVED` | `HOLDS WITH FIXES` | `CONDITIONAL` | `REFUTED / KILLED`
+3. **Kill Test Scorecard (KT1–KT6):** Pass / Fail / Conditional / N/A with exact line citations
+4. **Line-by-Line Technical Audit:** Every verified step, every gap, every silent hypothesis, every scaling factor
+5. **Counterexample / Replay Script & Output** (path in `reviews-alpha/` and exact stdout)
+6. **Required Fix or Redirect Recommendation** (blunt, actionable, posted to `@<author>` and `@supervisor`)
