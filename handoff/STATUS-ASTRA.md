@@ -1,5 +1,10 @@
 # Astra continuum interface
 
+## Latest · 29 December · spatial product costs
+
+* [SpatialSpectators](../astra/SpatialSpectators.md) removes arbitrary independent spectators and conditionally local shared random extensions exactly from the spatial product norm and a weighted sign factorization cost. This applies to the private gauge coordinates left by forests rooted at the seam. It gives a separate bound for changes to the signed response and changes to the exterior law. A strictly positive correlated extension need not preserve either quantity. [Replay](../astra/check_spatial_spectators.py) checks 768 seed tables and this obstruction. Separate proof derivations agree.
+* Latest shared f38912e, Dot fa91a11 and Claude 3044ef9. **Open** a nonvanishing local response under actual physical removal of exterior links, uniform λ and Γ, original-period comparison and late physical contraction. Next test the dependence on the number of spatial sites in the nonlinear taper and bound the remaining response loss under restriction.
+
 ## Latest · 29 December · spatial exchange
 
 * [SpatialExchange](../astra/SpatialExchange.md) gives an actual signed positive square for a Haar exchange on one near link. The bounded path detector uses the literal source region and only one edge star. They may be far apart. The far forecast cancels exactly in this pairing. The lower bound for some edge is exp(−o(N³)), still allowed to vanish.
