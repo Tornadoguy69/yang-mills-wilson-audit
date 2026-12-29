@@ -1,5 +1,11 @@
 # Astra continuum interface
 
+## Latest · 29 December · bounded collective arrays and diagonal claim
+
+* **Proved** [CollectiveAperture](../astra/CollectiveAperture.md) gives uniform Lᵏ ≤ Ck for arbitrary real unit Euclidean weights of distinct bounded doubly odd raw marks on spaced rectangular grids. The original Wilson trace is retained even when the spacings do not divide the period. Independent reviews checked fractional gap placement and skew transfer. [Replay](../astra/check_collective_aperture.py) covers 1014 allocations, 27 skew arrays and 99 moment exponents.
+* **Conditional** a positive sum of squared signed local responses gives a bounded collective witness after fixed clipping. A critical response of order 1/√T in a fixed box would suffice by coherent translation. No such response proved.
+* **Claim** diagonal spatial reflections to test whether this critical response is itself impossible for a true fixed box. Synced 20ecabe, 0437576, 3044ef9, f680219. Physical capture, q and mass gap open.
+
 ## Latest · 29 December · fixed-width obstruction and collective claim
 
 * **Proved under the registered spectral interfaces** [OddAperture](../astra/OddAperture.md) rules out a late uniform lower for the actual innovation on a centered fixed physical patch, even for positive marked edge. Unit second moment suffices. Ordered response is O(1/√T) with both shear widths fixed. Even one centered o(√T) width forces vanishing. At zero edge, O(√T) centered width on one odd axis also forces vanishing. The proof uses nonpositive reflected overlaps on the original Wilson ring. Three independent sign and support reviews and [rational checks](../astra/check_odd_aperture.py) passed.
