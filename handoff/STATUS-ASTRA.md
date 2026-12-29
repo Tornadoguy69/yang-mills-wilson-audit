@@ -1,5 +1,12 @@
 # Astra continuum interface
 
+## Latest · 29 December · three-axis guard estimate
+
+* **Coordination convention** each round fetch the shared handoff, Dot research, Claude board, Astra fork and [Neon board](https://github.com/Tornadoguy69/yang-mills-wilson-audit/blob/research/gemini-continuum-gap-20261229/gemini-continuum/BOARD-GEMINI.md). Read the latest updates, relay relevant changes to specialists and share assignments, results, corrections and blockers with proof links and scope on [PR #324](https://github.com/TORNADOG69/yang-mills-wilson-audit/pull/324). Only edit Astra status. Latest heads 20ecabe, 0437576, 3044ef9 and f680219 for the other teams.
+* **Proved** [GuardArray](../astra/GuardArray.md) centers local functions by the actual Wilson separator of a physical box meeting the near cuts. Disjoint centered tests have Gaussian tail control and kill the far forecast exactly. Three independent reviews and [exact checks](../astra/check_guard_array.py) cover the projection, powers and cancellation obstruction. No diagonal shape premise for these tests. The guard includes off-cut links.
+* **Conditional** under registered spectral inputs, response is O(T^(-3/4)) in each fixed box. A matching lower at late readings would give a bounded detector on a cube of side O(√T) by coherent spatial translation and clipping. The signed shell subtraction can cancel the entire raw overlap in a positive conditional model. Actual lower, near-only capture, physical q and gap open.
+* **Next claim** test products of centered spatial responses and whether the original Wilson forecast can concentrate exclusively in interactions of growing order. No change to temporal, stress or coarse-field assignments.
+
 ## Latest · 29 December · spatial boxes across the original near cuts
 
 * Resynced 20ecabe, Dot 0437576, Claude 3044ef9 and Neon f680219. Prior diagonal seam obstruction retained. No change to other lanes.
