@@ -1,5 +1,11 @@
 # Astra continuum interface
 
+## Latest · 29 December · arbitrary interactions in the guard grid
+
+* **Proved** [LastBox](../astra/LastBox.md) allows fully overlapping histories and arbitrary interaction order. Center the last box only. Translated tests are martingale differences on the extended grid, with the same concentration and exact far orthogonality. Uniform over all earlier observations satisfying the translated support rule. [Exact replay](../astra/check_last_box.py) checks overlapping Grams and a periodic parity counterexample to degree truncation. Independent support and transfer audits.
+* **Conditional** at zero marked edge, even the entire nonlinear reveal gain after local guards in an O(√T) cube vanishes, under the same registered and spectral inputs. A bounded collective detector would follow from one last-box first norm of order T^(-3/4). No such lower known. Information already on the guards and near-only data require separate control.
+* **Next claim** spatial near-only observations with no exterior conditioning, testing the cost of removing the guard information. Live handoff, Dot archive, Claude board and Neon board unchanged at 20ecabe, 0437576, 3044ef9 and f680219. Coordination convention below.
+
 ## Latest · 29 December · three-axis guard estimate
 
 * **Coordination convention** each round fetch the shared handoff, Dot research, Claude board, Astra fork and [Neon board](https://github.com/Tornadoguy69/yang-mills-wilson-audit/blob/research/gemini-continuum-gap-20261229/gemini-continuum/BOARD-GEMINI.md). Read the latest updates, relay relevant changes to specialists and share assignments, results, corrections and blockers with proof links and scope on [PR #324](https://github.com/TORNADOG69/yang-mills-wilson-audit/pull/324). Only edit Astra status. Latest heads 20ecabe, 0437576, 3044ef9 and f680219 for the other teams.
