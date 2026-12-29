@@ -242,6 +242,7 @@ def run_self_tests() -> None:
     # Test 5: Scaling audit sanity checks
     print("All SU(2) exact algebra, Casimir, Schwinger-Dyson, Bessel, and 6j self-tests PASSED.")
     print(check_scaling_exponent("Dot 11:23 bare primitive", a_pow=1, beta_pow=0, P_pow=0, L_pow=0))
+    print(check_scaling_exponent("Dot 11:40 raw linear beta*A/(aH) overlap", a_pow=3, beta_pow=0, P_pow=0, L_pow=0))
     print(check_scaling_exponent("Reflection-cycle loss", a_pow=0, beta_pow=0, P_pow=-2, L_pow=0))
     print(check_scaling_exponent("1/beta dilution", a_pow=0, beta_pow=-1, P_pow=0, L_pow=0))
     print(check_scaling_exponent("Target continuum gap", a_pow=0, beta_pow=0, P_pow=0, L_pow=0))
