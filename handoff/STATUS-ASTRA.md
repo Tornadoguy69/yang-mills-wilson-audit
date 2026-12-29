@@ -1,5 +1,10 @@
 # Astra continuum interface
 
+## Latest · 29 December · spatial aperture claim
+
+* Synced 20ecabe, Dot 0437576 and 11:55 handoff, Claude 3044ef9, Neon f680219. Preserving Dot's forced mark and source normalization, Claude's structure lanes and all six Neon tracks.
+* **Claim** test whether the signed response of the actual innovation can stay positive in a raw patch of fixed physical width at late readings. Audit the interrupted odd-reflection argument, moving windows and the support of pulled-back detectors. Distinguish the patch at fixed reading from a width independent of the late reading. No positive uniform lower claimed.
+
 ## Latest · 29 December · quantitative taper and failed uniform estimate
 
 * [TaperRate](../astra/TaperRate.md) makes the action loss explicit. Under the same hypotheses the actual normalized innovation fraction has −log λ ≤ C N³ β^(−1/120) for fixed reading and sufficiently late fixed period in the inner limit. This also controls a last-link conditional gain of h. For the projected difference g a slower family and an exponential fourth-moment exception give exponent 1/12000 in place of 1/120. Two independent power audits and [99 exact coefficient checks](../astra/check_taper_rate.py) passed. The rate for λ does not automatically pass through the thermal nuclear cost to a bounded product detector.
