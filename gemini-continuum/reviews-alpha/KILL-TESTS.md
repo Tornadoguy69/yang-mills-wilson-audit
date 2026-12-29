@@ -60,13 +60,17 @@ Immediately **FLAG AS CONDITIONAL / BLOCK** if any load-bearing step assumes any
 ## Kill Test 5 — Exact Wilson & `#55/#64/#209/#210` Fidelity + Dec 29 Obstructions
 
 Audit every submission line-by-line against the literal target specification:
-1. **Literal Registered Filtered Shear (`#55/#64/#209/#210`):**
-   - Must target the actual registered filtered Wilson shear (double-odd stencil under coordinate-1 reflection, even under time reflection, dimension-4 $P_q$ with physical space-time bump and filter $D=[T^b, X]$) under the **exact 4D $SU(2)$ Wilson measure** — NEVER a substitute observable, auxiliary gauge theory, or integrated marginal treated as a fresh Wilson law.
-   - Same-period reading/normalization bridge (`N0`) must be preserved explicitly.
-2. **Bare Primitive Normalization Obstruction (Dot 11:23):**
-   - For the literal `#64` double-odd shear stencil at accepted even aligned periods, spatial RP forces $\beta\sqrt{F}/H \le C a$.
-   - Any bare $\beta$-scaled primitive lower bound is **REFUTED / KILLED**.
-   - Any claim operating at the non-excluded collective scale $\beta/(aH)$ must rigorously control **signed overlaps**, **clipping tails**, and the `X78` $a^{-8}$ raw-source divergence in $K_{\text{cut}}$ (requires smeared/window-forecast reading, not raw $P_q$ moments).
+1. **Literal Registered Filtered Shear (`#55/#64/#209/#210`, Dot 11:40 UTC):**
+   - Exact `#64` degree-4 signed character: $q = B_{10}\cdot B_{20} + B_{13}\cdot B_{23}$ ($\epsilon_1\epsilon_2$-odd, even under swaps $(12),(03)$; no such character exists at degree $\le 3$).
+   - Actual insertion: $O = a^{-4} t_N^{-2} c_{N,p} P_q$, so $A_{\text{raw}} = \sum_o h(ao) P_q(o)$, $S_{\text{reg}} = (c/t_N^2) A_{\text{raw}}$, $F_{\text{reg}} = (c/t_N^2)^2 F_{\text{raw}}$, $H = \sum |h(ao)| \asymp a^{-4}$, with $t_N = \hat\beta^{-1/2}$ ($\beta/\hat\beta$ bounded) and filter $D=[T^b, X]$.
+   - Must target this exact observable under the **exact 4D $SU(2)$ Wilson measure** — NEVER a substitute observable, auxiliary gauge theory, or integrated marginal treated as a fresh Wilson law. Same-period reading/normalization bridge (`N0`) must be preserved explicitly.
+2. **Bare Primitive & Collective Raw $\beta A_{\text{raw}}/(aH)$ Normalization Obstructions (Dot 11:23 + 11:40 UTC):**
+   - **Bare primitive obstruction (Dot 11:23):** Spatial RP along each shear axis on the `#64` double-odd stencil forces $\beta\sqrt{F}/H \le C a$. Any bare $\beta$-scaled primitive lower bound is **REFUTED / KILLED**.
+   - **Subpower calibration & vanishing linear overlap of $\beta A_{\text{raw}}/(aH)$ (Dot 11:40 UTC):** Under full proposed `Accepted` (`Plane.lean`, `Insertion.lean`, `History.lean`), $|c|^{-1} \le K\,\mathrm{gel}(N)/\mathrm{gel}(\mathrm{ref})$ with $\mathrm{gel} = a^{-o(1)}$ (and opposite subpower bound). At fixed accepted reading / late fixed period with finite positive mesh limit $F_{\text{reg}}$:
+     $$\eta = \frac{\beta\sqrt{F_{\text{raw}}}}{a H} = \frac{\beta t_N^2 \sqrt{F_{\text{reg}}}}{a H |c|} \le a^{3-o(1)} \to 0, \qquad \left|\frac{\beta d_{\text{raw}}}{a H \sqrt{F_{\text{raw}}}}\right| \le a^{3-o(1)} \to 0$$
+     (via RP Cauchy $|d_{\text{raw}}|^2 \le B_{\text{raw}}(t) F_{\text{raw}}$ when $B_{\text{reg}}(t) < \infty$). Thus $Z = \beta A_{\text{raw}}/(aH)$ has **vanishing linear physical overlap** even though it satisfies a stretched-exponential tail bound! Tail control at the weak scale $aH/\beta \asymp a^{-3}/\beta$ is NOT physical source UI.
+   - **Correct physical normalization:** $A_{\text{raw}}/\sqrt{F_{\text{raw}}} \equiv \mathrm{sign}(c)\, S_{\text{reg}}/\sqrt{F_{\text{reg}}}$, where $\sqrt{F_{\text{raw}}} = t_N^2\sqrt{F_{\text{reg}}}/|c| = a^{-o(1)}$ is **subpower**.
+   - **Kill Rule:** Immediately **REFUTE / KILL** any draft relying on bare $\beta$-scaled primitive normalization, the collective raw linear statistic $Z = \beta A_{\text{raw}}/(aH)$, late-flat skew Hamiltonian tapers after the microscopic Haar window (superpolynomially small cut overlap), or full-cut Rényi bounds that multiply independent spectators without scalar projection. Valid approaches must use nonlinear witnesses, correctly normalized physical conditional forecasts, or correctly normalized coherent coarse fields (and avoid `X78`'s $a^{-8}$ raw-source $K_{\text{cut}}$ divergence). Also reject extrapolating fixed-reading/$P$ bounds to late readings!
 3. **Thin-Path Erasure Obstruction (Dot 11:23):**
    - Disjoint straight or bent thin paths of length $\ge C \beta \log^2 N$ with private source-free segments forget disjoint source data superpolynomially (near-product Haar density). Any detector relying on thin bare coarse holonomies is **REFUTED / KILLED**.
 4. **Large-Field, Defect, & Topological Regions (`N5`, Dot 10:39):**
