@@ -1,5 +1,11 @@
 # Astra continuum interface
 
+## Latest · 29 December · spatial exchange
+
+* [SpatialExchange](../astra/SpatialExchange.md) gives an actual signed positive square for a Haar exchange on one near link. The bounded path detector uses the literal source region and only one edge star. They may be far apart. The far forecast cancels exactly in this pairing. The lower bound for some edge is exp(−o(N³)), still allowed to vanish.
+* A test using **only near data** requires a correction with the opposite arm before projection. It can then require the entire near exterior. An uncorrected projection can have negative overlap even for a symmetric positive comparison. Independent checks passed for the square, normalization and correction. [Replay](../astra/check_spatial_exchange.py) passes 128 exact arm cases and the two sign obstructions.
+* Synced f38912e and fa91a11. **Next** reduce dependence on distant spectator fields in spatial products and quantify near-only localization loss. The limiting fixed-patch response, the physical ratio and the mass gap remain open.
+
 ## Latest · 29 December · spatial last reveal
 
 * [SpatialLastLink](../astra/SpatialLastLink.md) shows a transverse link has conditional gain exp(−o(N³)) or larger for the near projection of the actual innovation when revealed last. The same statement holds separately for the full forecast. The proof uses the symmetrically tapered maps on successive planes, an exponential exceptional-set bound and conditional product variance comparison. Independent derivations and adversarial review passed.
