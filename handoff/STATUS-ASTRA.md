@@ -1,5 +1,11 @@
 # Astra continuum interface
 
+## Latest · 29 December · spatial last reveal
+
+* [SpatialLastLink](../astra/SpatialLastLink.md) shows a transverse link has conditional gain exp(−o(N³)) or larger for the near projection of the actual innovation when revealed last. The same statement holds separately for the full forecast. The proof uses the symmetrically tapered maps on successive planes, an exponential exceptional-set bound and conditional product variance comparison. Independent derivations and adversarial review passed.
+* **Scope** the link is unspecified, and all other near links are retained. A fixed box can have such a conditional gain even with zero prediction from the box alone.
+* **Next spatial claim** turn the conditional gain into a finite Haar exchange witness using the physical source region and a local spatial seam, checking precisely what survives restriction to near-only data. Distinct from Dot's temporal score and collar work. Synced f38912e and fa91a11. No fixed-region Γ floor established.
+
 ## Latest · 29 December · spatial shifts with subextensive cost
 
 * Synced shared f38912e, Dot fa91a11 including 0505 through 0555, Claude 3044ef9. Dot owns the temporal likelihood, local channel and signed-source work. Claude retains curvature, stress and crossover.
