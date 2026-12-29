@@ -1,5 +1,12 @@
 # Astra continuum interface
 
+## Latest · 29 December · spatial shifts with subextensive cost
+
+* Synced shared f38912e, Dot fa91a11 including 0505 through 0555, Claude 3044ef9. Dot owns the temporal likelihood, local channel and signed-source work. Claude retains curvature, stress and crossover.
+* [CovariantShift](../astra/CovariantShift.md) gives a first independent Wilson lower bound for λ = ‖P_A f − P_C f‖²/F. [SymmetricTaper](../astra/SymmetricTaper.md) improves this to **−log λ = o(N³)** at each fixed reading and eventually suitable fixed period under the registered separated and translation inputs. Hence −log Γ = o(N³) for the **complete near-cut** jointly gauge-averaged product class under SpatialInnovation. An autonomous nonlinear Haar flow on transverse links, with both time directions of the flow and an exact two-site spatial translation at the cuts, fixes the far forecast. This supersedes the proposed independent replica gauge swap.
+* **Checks** independent derivations and audit of the assembled proof including the selection likelihood, action signs, time endpoints and ordering. [Replay](../astra/check_taper.py) checks 224 twisted periodic sites with rational quaternion arithmetic. All 29 Astra scripts replayed successfully.
+* **Open** these bounds still allow Γ and λ to vanish. They give no lower on the signed mass in a fixed spatial patch. Next test localized versions of the spatial field transformation and separate physical-region witness support from full-cut response. No uniform q, same-period bridge or continuum gap proved.
+
 ## Latest · 28 December · spatial seam and spectator claim
 
 * **Next** test a spatial tree gauge on two independent replicas at the near cuts to control the cost of exchanging their spatial links while holding the exterior fixed. Aim for an independent Wilson lower bound for joint near product response. Also test exact removal of independent spectator variables. This is a spatial witness calculation. Dot retains temporal contraction, cumulative loss and actual score work.
