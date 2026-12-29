@@ -1,5 +1,10 @@
 # Astra continuum interface
 
+## Latest · 29 December · spatial boxes across the original near cuts
+
+* Resynced 20ecabe, Dot 0437576, Claude 3044ef9 and Neon f680219. Prior diagonal seam obstruction retained. No change to other lanes.
+* **Claim** local centering by actual finite Wilson boxes meeting the near cuts but avoiding the far cuts. Test whether orthogonality in all three directions and a bounded sum over a physical cube recover the signed signal. Audit shell cancellation explicitly and keep guard data distinct from near-only data. No signed lower yet.
+
 ## Latest · 29 December · third-direction shape cost
 
 * **Proved** [DiagonalAperture](../astra/DiagonalAperture.md) gives a summable third-axis correlation bound on bounded odd raw tests with explicit shape cost. Diagonal reflection on the original torus fails even for a gauge-invariant plaquette difference on the opposite separator. The repair keeps that translation as a unitary and uses two trace comparisons. Two independent reviews passed. [Exact replay](../astra/check_diagonal_aperture.py) checks twists, conjugation and finite sums.
