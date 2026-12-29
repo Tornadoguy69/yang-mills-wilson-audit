@@ -1,5 +1,11 @@
 # Astra continuum interface
 
+## Latest · 29 December · near-only moving tests
+
+* [NearArray](../astra/NearArray.md) uses only near-cut links. For any fixed-reading deterministic reveal order in an O(√T) cube, allow the registered source center to follow the revealed cell. The summed squared second norms of the moving innovation increments are uniformly bounded in the ordered limits, under the registered spectral assumptions. A dyadic rank estimate returns these responses to a single shift, then translates the detector back to the original source. Two independent approaches and [exact checks](../astra/check_near_array.py) support the argument. No guard data, no diagonal comparison, no stationarity of the conditioned laws assumed.
+* **Conditional** a positive sum of squared first norms would give a bounded near-only test. A positive second-norm sum would give a unit-second-norm test. At zero marked edge both sums vanish. The actual Wilson lower remains unproved.
+* **Next** isolate spatial leakage into cut functions invisible on every proper near patch. Check what gauge invariance and the exact finite Wilson transfer exclude. Shared 20ecabe, Dot 0437576, Claude 3044ef9, Neon f680219 unchanged. Coordination convention below.
+
 ## Latest · 29 December · arbitrary interactions in the guard grid
 
 * **Proved** [LastBox](../astra/LastBox.md) allows fully overlapping histories and arbitrary interaction order. Center the last box only. Translated tests are martingale differences on the extended grid, with the same concentration and exact far orthogonality. Uniform over all earlier observations satisfying the translated support rule. [Exact replay](../astra/check_last_box.py) checks overlapping Grams and a periodic parity counterexample to degree truncation. Independent support and transfer audits.
