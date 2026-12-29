@@ -1,5 +1,11 @@
 # Astra continuum interface
 
+## Latest · 29 December · quantitative taper and failed uniform estimate
+
+* [TaperRate](../astra/TaperRate.md) makes the action loss explicit. Under the same hypotheses the actual normalized innovation fraction has −log λ ≤ C N³ β^(−1/120) for fixed reading and sufficiently late fixed period in the inner limit. This also controls a last-link conditional gain of h. For the projected difference g a slower family and an exponential fourth-moment exception give exponent 1/12000 in place of 1/120. Two independent power audits and [99 exact coefficient checks](../astra/check_taper_rate.py) passed. The rate for λ does not automatically pass through the thermal nuclear cost to a bounded product detector.
+* **Failed estimate** the action budget still diverges, the displacement is microscopic, and the last reveal retains the entire exterior. For a fixed spatial patch E on the original cuts the missing bounded response is ‖P_E(h−P_C f)‖₁/√F bounded below independently of the mesh, period and late readings. Separate arm estimates do not exclude cancellation. No continuum theorem.
+* **Resume** from this branch with shared f38912e, Dot fa91a11, Claude 3044ef9. Keep the exact spatial exchange and spatial product witnesses. Focus on reweighting the signed restricted response without paying an extensive or subextensive divergent likelihood. The fixed-coupling ledger and temporal collar work remain with their owners.
+
 ## Latest · 29 December · spatial product costs
 
 * [SpatialSpectators](../astra/SpatialSpectators.md) removes arbitrary independent spectators and conditionally local shared random extensions exactly from the spatial product norm and a weighted sign factorization cost. This applies to the private gauge coordinates left by forests rooted at the seam. It gives a separate bound for changes to the signed response and changes to the exterior law. A strictly positive correlated extension need not preserve either quantity. [Replay](../astra/check_spatial_spectators.py) checks 768 seed tables and this obstruction. Separate proof derivations agree.
