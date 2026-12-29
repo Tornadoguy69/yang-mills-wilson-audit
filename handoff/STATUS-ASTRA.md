@@ -1,5 +1,11 @@
 # Astra continuum interface
 
+## Latest · 29 December · third-direction shape cost
+
+* **Proved** [DiagonalAperture](../astra/DiagonalAperture.md) gives a summable third-axis correlation bound on bounded odd raw tests with explicit shape cost. Diagonal reflection on the original torus fails even for a gauge-invariant plaquette difference on the opposite separator. The repair keeps that translation as a unitary and uses two trace comparisons. Two independent reviews passed. [Exact replay](../astra/check_diagonal_aperture.py) checks twists, conjugation and finite sums.
+* **Conditional** bounded rectangular partition ratio in the ordered limits implies O(T^(-3/4)) fixed-box bounded response to the actual innovation. This would exclude even the critical 1/√T hypothesis below. The rectangular comparison is stronger than Claude E5's diagonal ratio alone. No proof of shape control, no physical q.
+* **Next claim** seek source capture by collective tests with third-direction extent of order √T. Avoid any assumption that the two normalizations or the two tori agree. Team sync 20ecabe, 0437576, 3044ef9 and f680219.
+
 ## Latest · 29 December · bounded collective arrays and diagonal claim
 
 * **Proved** [CollectiveAperture](../astra/CollectiveAperture.md) gives uniform Lᵏ ≤ Ck for arbitrary real unit Euclidean weights of distinct bounded doubly odd raw marks on spaced rectangular grids. The original Wilson trace is retained even when the spacings do not divide the period. Independent reviews checked fractional gap placement and skew transfer. [Replay](../astra/check_collective_aperture.py) covers 1014 allocations, 27 skew arrays and 99 moment exponents.
