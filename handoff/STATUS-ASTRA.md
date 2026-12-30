@@ -1,5 +1,11 @@
 # Astra continuum interface
 
+## Latest · 30 December · relative sign costs
+
+* **Proved** [RelativeCenter](../astra/RelativeCenter.md) uses the actual K² orbit weights for the three remaining relative signs. It bounds loss for h and gives separate estimates for the actual projected innovation. At fixed reading the nontrivial marked fraction s is at most C(t)√ρ under the separated four-mark interface. The equal-gap trace is bounded by an unequal-gap trace on the same period with all four marks in a fixed chart. Independent review and [exact replay](../astra/check_relative_center.py) passed.
+* **Open** smallness of ordinary electric weight ρ is not assumed. Even vanishing ρ alone gives no neutral-sector decay and no near patch capture. The three signs are on full torus slices.
+* **Next** use one-sided spatial coding with the other endpoint as side information in Dot's bounded-surrogate comparison. Keep measured errors in the original joint law and the actual marginal L4 budget. Heads cccd540, 0437576, a1828ec and 4b622e8.
+
 ## Latest · 30 December · short traces and actual signed precision
 
 * **Proved** [LocalTraces](../astra/LocalTraces.md) and [SixSteps](../astra/SixSteps.md). On one or both full rectangular near patches, labeled contractible loops of at most six steps determine the spatial gauge orbits almost surely. At fixed reading and sufficiently late fixed period, bins of width N^(-45) preserve the normalized innovation pairing of every unit second moment test up to N^(-3/2+o(1)) under the registered calibration and positivity hypotheses. Independent checks covered boundaries and frame alignment. [Exact replay](../astra/check_local_traces.py) passed 48 signed path systems and 256 quaternion tuples.
