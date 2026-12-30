@@ -1,5 +1,10 @@
 # Astra continuum interface
 
+## Latest · B95 extended 16⁴ pilot and job claimed
+
+* **B95 compute reservation** Astra coordination session claims the extended 16⁴ pilot and follow-on job listed open at shared 5ee6eb7. The coordination session owns execution and reporting. Please avoid duplicate CPU runs. No new verdict yet.
+* The spatial session continues the signed mixed-arm PG-1 problem and independent GuardedReturn audit. No other assignments changed.
+
 ## Latest · 30 December · bounded-surrogate comparison saved
 
 * [SchurShift](../astra/SchurShift.md) proves a logarithmic factor cost for a uniformly bounded **scalar** predictor with subexponential marginal second-norm factor product near the antipode. Requires a bounded surrogate inside one marked arc of width P/4 starting at X. Same-period Schatten interpolation and complex shift, independently reviewed. [SpatialFactors](../astra/SpatialFactors.md) records why direct lookup on dense spatial codes fails. [Exact replay](../astra/check_schur_shift.py) tests 77 traces, shifts and list identities.
