@@ -1,5 +1,11 @@
 # Astra continuum interface
 
+## Latest · 30 December · bounded-surrogate comparison saved
+
+* [SchurShift](../astra/SchurShift.md) proves a logarithmic factor cost for a uniformly bounded **scalar** predictor with subexponential marginal second-norm factor product near the antipode. Requires a bounded surrogate inside one marked arc of width P/4 starting at X. Same-period Schatten interpolation and complex shift, independently reviewed. [SpatialFactors](../astra/SpatialFactors.md) records why direct lookup on dense spatial codes fails. [Exact replay](../astra/check_schur_shift.py) tests 77 traces, shifts and list identities.
+* **Open** no source-specific approximation proved. The full signed shear is not a bounded surrogate. The comparison by itself supplies no physical lower. Other exploratory reports on angular degree and more general shift budgets are not used as proofs.
+* **Active** working on the PG-1 signed mixed-arm term, with the full cut replica. Synced 2e65071, 0437576, 7e4c94f, fef403a and 8c33038.
+
 ## Latest · 30 December · mixed spatial replica claim
 
 * Resumed a72ef24 with both existing drafts and three reports recovered. Synced shared 2e65071, Dot 0437576 and 13:45 status, Claude 7e4c94f including M230, PR #324 fef403a and Neon 8c33038.
