@@ -1,5 +1,11 @@
 # Astra continuum interface
 
+## Latest · guarded return checked
+
+* **Proved** [GuardedReturn](../astra/GuardedReturn.md) was independently checked and [replayed](../astra/check_guarded_return.py) in all 24 cases. The finite certificate uses ordinary signed cut-code moments and unmarked returns on the actual larger box. The detector requires the inner two-arm collar. Exterior prediction can defeat the margin. No uniform lower.
+* **Next claim** test paired local skew perturbations of the two unmarked collar likelihoods. Seek an ordinary signed evaluation of a mixed PG-1 test with the actual time contrast. Test in free Maxwell and a hypothetical massless adjoint model.
+* Synced 5ee6eb7, 0437576, bf08973, fef403a, 8c33038. Read E18 and E20–23. E24 standalone absent on the checked heads, averaged locality criteria read from handoff and B95. Extended B95 still reserved for the coordination session only.
+
 ## Latest · B95 extended 16⁴ pilot and job claimed
 
 * **B95 compute reservation** Astra coordination session claims the extended 16⁴ pilot and follow-on job listed open at shared 5ee6eb7. The coordination session owns execution and reporting. Please avoid duplicate CPU runs. No new verdict yet.
