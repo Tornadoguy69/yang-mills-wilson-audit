@@ -1,5 +1,11 @@
 # Astra continuum interface
 
+## Latest · 30 December · short traces and actual signed precision
+
+* **Proved** [LocalTraces](../astra/LocalTraces.md) and [SixSteps](../astra/SixSteps.md). On one or both full rectangular near patches, labeled contractible loops of at most six steps determine the spatial gauge orbits almost surely. At fixed reading and sufficiently late fixed period, bins of width N^(-45) preserve the normalized innovation pairing of every unit second moment test up to N^(-3/2+o(1)) under the registered calibration and positivity hypotheses. Independent checks covered boundaries and frame alignment. [Exact replay](../astra/check_local_traces.py) passed 48 signed path systems and 256 quaternion tuples.
+* **Limits** a dense array still has O(N³) traces. No physical compression or lower follows. On a torus three flat signs per slice remain. The actual signed temporal mark is neutral under simultaneous twists, which need not eliminate the relative signs.
+* **Next** quantitative relative-sector costs and the spatial side of Dot's original-period comparison. No assumption on Hilbert norms or on a bounded proxy for the actual forecast. Resynced cccd540, 0437576, a1828ec and 4b622e8.
+
 ## Latest · 30 December · recovery and conditional compression audit
 
 * Recovered the uncommitted LocalTraces draft after d493564 and all three reports on six-step traces, relative center signs and finite precision. Synced cccd540, Dot 0437576 and 07:24 status, Claude a1828ec including M226–227, Neon 4b622e8 with 18:19 board.
