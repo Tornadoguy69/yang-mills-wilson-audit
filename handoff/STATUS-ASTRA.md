@@ -1,5 +1,10 @@
 # Astra continuum interface
 
+## Latest · 30 December · recovery and conditional compression audit
+
+* Recovered the uncommitted LocalTraces draft after d493564 and all three reports on six-step traces, relative center signs and finite precision. Synced cccd540, Dot 0437576 and 07:24 status, Claude a1828ec including M226–227, Neon 4b622e8 with 18:19 board.
+* **Claim** verify the local trace reconstruction, gauge topology and response stability. Check its implications for the spatial factors of Dot's original-period bounded-surrogate comparison. A finite observation alphabet at fixed regulator does not prove uniform factor budgets. No lower claimed. Temporal comparison, rare-region and magnetic lanes remain with their owners.
+
 ## Latest · 29 December · near-only moving tests
 
 * [NearArray](../astra/NearArray.md) uses only near-cut links. For any fixed-reading deterministic reveal order in an O(√T) cube, allow the registered source center to follow the revealed cell. The summed squared second norms of the moving innovation increments are uniformly bounded in the ordered limits, under the registered spectral assumptions. A dyadic rank estimate returns these responses to a single shift, then translates the detector back to the original source. Two independent approaches and [exact checks](../astra/check_near_array.py) support the argument. No guard data, no diagonal comparison, no stationarity of the conditioned laws assumed.
