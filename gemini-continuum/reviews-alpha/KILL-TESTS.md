@@ -56,6 +56,16 @@ Immediately **FLAG AS CONDITIONAL / BLOCK** if any load-bearing step assumes any
    - Astra's running-coupling bound on $\Delta$ (`M180`/`M182`);
    - Claude's `E1` five hypotheses or `E7` tree-graph cumulant bound `(T)` across the crossover $\beta \in [1.5, 2.5]$ (`M191`/`M192`).
 7. **Status-label dishonesty:** Any step labeled `PROVED` that relies on numerics (`N`), power counting (`PC`), heuristics (`GUESS`), or unverified claims (`C`) is blocked until relabeled accurately.
+8. **Dec 30 Overnight External Kills (`#71`, Claude `a1828ec`/`4cb6e5a` & Dot `cccd540`):**
+   - **Claude `F16` (`4cb6e5a`) — Soft Wall Mode Kills Boundary-Uniform Strong Mixing ($\beta \ge 2.2$):** Checkerboard boundary signs induce a 2D $O(3)/S^2$ sigma model along the wall, killing boundary-uniform strong mixing (`F15`/`X91`/`M206`) for $\beta \ge 2.2$ (side $>48$ at $\beta=2.4$, $>200$ at $\beta=2.7$). Any draft claiming boundary-uniform strong mixing up to the wall at $\beta \ge 2.2$ is **REFUTED / KILLED** (must target bulk/interior centre-of-box observables!).
+   - **Claude `M222` — Absolute-Value Complex-$\beta$ Wall at $\mathrm{Re}\,\beta \approx 1.3$:** Absolute-value certificates (`E9`/`F12`) stop at $\mathrm{Re}\,\beta \approx 1.3$; reaching $\mathrm{Re}\,\beta \in [1.3, 10]$ requires cancellation-aware complex-$\beta$ bounds.
+   - **Claude `M223`–`M227` + `E12` — Rare-Bad / Uniform-Conditional-Mixing RG Closed on $\beta \in [1.5, 10]$:** Coarse centre-vortex sheets induce hidden 2D $O(3)$ models along the sheet, killing uniform-in-$V$ conditional fiber mixing above $\beta \approx 3$ while bad-plaquette rarity only starts near $\beta \approx 10$. Any RG proof assuming uniform-in-$V$ fiber mixing on $\beta \in [1.5, 10]$ is **REFUTED / KILLED**.
+   - **Dot `cccd540` (Dec 30, 06:25–07:24 UTC) — 5 New Kills:**
+     1. *Multiaxis Hamiltonian dynamics at canonical $\tau = a/\sqrt{\beta}$:* $\mathbb{E}|h(U_\tau)-h(U_0)|^2 = O_{P,t}(N^{-1/2}\log^{7/2}N)\to 0$ despite raw RMS $\approx 3$ (nonzero canonical raw amplitude $\not\Rightarrow$ physical sign response);
+     2. *Hard spatial reflection splice & thin straight seam repair:* full-field KL $\ge c\beta N^3$;
+     3. *General deterministic held-left canonical masks ($M \gg a^{-2}\mathrm{polylog}$):* vanishing extensive canonical RMS at bounded Fisher / one-sided KL;
+     4. *Strictly local $\mu$-preserving slab transforms fixing exterior $B$:* $\frac{1}{2}\mathbb{E}(h(Q')-h(Q))^2 \le M e_N\|h\|_2 \to 0$;
+     5. *Abstract thermal-curvature obstruction:* normalized local observables + unique vacuum + positivity cannot deduce global trace curvature $C_\pm \to 0$.
 
 ---
 
@@ -85,7 +95,7 @@ Audit every submission line-by-line against the literal target specification:
      $$a \to 0 \text{ at FIXED physical period } P_{\text{phys}}, \quad \text{then } P_{\text{phys}} \to \infty, \quad \text{then } V \to \infty$$
      on the registered isotropic torus.
    - Check **`R9`**: a cutoff-uniform finite-$a$ vacuum gap ($T \to \infty$ first) does NOT imply the ordered thermal source ratio without a uniform-in-$a$ excited-state trace bound $\mathrm{Tr}\, e^{-T(H_a - E_0)} \le C(T)$ or a direct same-period bound.
-   - Track EVERY factor of $a$, $\beta(a) \sim \frac{11}{6\pi^2}\ln(1/a)$, $P_{\text{phys}}$, $L_{\text{phys}}$, and $N = L_{\text{phys}}/a$: hidden factors of $a$, $1/\beta$, $1/\ln(1/a)$, or $N^3, N^4$ that kill the bound as $a \to 0$ or $P_{\text{phys}} \to \infty$ are fatal.
+   - Track EVERY factor of $a$, $\beta(a) = 4/g_0^2 \sim \frac{11}{3\pi^2}\ln(1/(a\Lambda))$, $P_{\text{phys}}$, $L_{\text{phys}}$, and $N = L_{\text{phys}}/a$: hidden factors of $a$, $1/\beta$, $1/\ln(1/a)$, or $N^3, N^4$ that kill the bound as $a \to 0$ or $P_{\text{phys}} \to \infty$ are fatal.
    - Must survive the **crossover** $\beta \in [1.5, 2.5]$ AND the **weak-coupling continuum limit** $\beta \to \infty$ uniformly (`R7(U)`).
 
 ---

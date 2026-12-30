@@ -43,21 +43,14 @@ Define its exact induced adjoint coupling $\beta_A^{\text{eff}}(n, \beta) := \in
 
 ---
 
-## 2. Theorem T2.6 `[CHECKED]` — Nonlinear Non-Abelian Flux-Unwinding Collapse in Soft-Block-Spin Fibers (Exact $SU(2)$ vs $U(1)$ Contrast Beyond Linearized T2.2)
+## 2. Theorem T2.6 `[PARTIALLY REFUTED / RE-SCOPED PER #91]` — Charged-Subspace $\ker(Q_s)$ Condensation (`[2.3]` `[CHECKED]`) & Compact-$U(1)$ Soft-Kernel Vortex-Slip Kill (`[2.2]/[2.4]` `[REFUTED]`)
 
-To confirm that the local negative curvature of Theorem T2.2 produces a **macroscopic finite-amplitude nonlinear collapse** of the fiber action (and to inspect the actual nonlinear fiber minimizer in `verify_t2_02_flux_unwinding.py`), we test the **literal untwisted periodic $SU(2)$** lattice $L = 6$, $L_b = 3$ ($2 \times 2$ coarse blocks, $M_{\text{tot}} = 12$ even $\implies$ zero 't Hooft twist) with symmetric thick block links $A_b^{\text{sym}}(U)$ ($\text{dy}, \text{dx} \in \{-1, 0, +1\}$) and soft block-spin coupling $\kappa = 50$ pinned to $V_B = A_b^{\text{sym}}(U^{(0)})/|A_b^{\text{sym}}(U^{(0)})|$ ($|A_0^{\text{sym}}| = 1/3$):
+> **Hostile Audit Correction (`REVIEW-track2-phase2.md`, `#91`):** Parts `[2.2]` and `[2.4]` of the original draft are **RETRACTED / REFUTED** by `reviewer-alpha`'s KT1+KT6 counterexample (`audit_t2_06_u1_kill.py`). Specifically, while the bare Wilson Hessian satisfies $H_W^{U(1)}(B) \succeq 0$, at $L_b = 3, m_{\text{block}} = 3$ ($|A_0| = 1/3$) the full soft-block-spin fiber Hessian $\mathrm{Hess}(S_{\text{fiber}})$ (including the $\kappa = 50$ penalty pulling $|A_b|$ from $1/3$ toward $1$) **already has 4 strictly negative eigenvalues in pure compact $U(1)$** (`-1.0230, -1.0229, -0.8402, -0.8402`), allowing pure compact $U(1)$ BFGS to unwind $m_{\text{block}} = 3 \to 1$ via a lattice 2D vortex slip (`min_plaq = -0.9982`, reaching $S_{\text{fiber}} = -44.2909, S_W = 9.2843$, beating `U_full`'s `-31.6806`). Thus `[2.4]` does **NOT** prove barrier-free $SU(2)$ vs barrier-locked compact $U(1)$ unwinding under soft $\kappa = 50$ (only continuous-path smoothness without $\frac{1}{2}\operatorname{Tr} U_p < 0$ dislocations could distinguish them, unverified along the trajectory).
 
-1. **Exact Symmetry & $U(1)$ Locking (`[2.1]`–`[2.2]`):**
-   - Coarse-block translation $\mathrm{Shift}_y(L_b): (x, y) \mapsto (x, y + L_b \bmod L)$ leaves both $U^{(0)}$ (`7.35e-16`) and $V_B$ (`1.51e-15`) identically invariant.
-   - In $U(1)$ (neutral sector), $H_W^{U(1)}(B) \succeq 0$ (`min ev = -1.07e-11`, zero negative modes) and $\pi_1(U(1)) = \mathbb{Z}$ topologically locks smooth $m_{\text{block}} = 3$ flux at $S_W \ge 72.0000$ unless UV Dirac monopoles are created (`R6`).
-2. **Restricted Charged-Subspace $\ker(Q_s)$ Condensation & Exact $\mathbb{Z}_2$ Symmetry Breaking (`[2.3]`):**
-   - Minimizing $S_{\text{fiber}}(U \mid V_B)$ inside the 18-dimensional negative charged subspace $\ker(Q_s) \cap E_-(H_W^{\text{ch}})$ drops $S_{\text{fiber}}$ from `28.023588` to `11.605470` ($\Delta S_{\text{fiber}} = -16.418118 < 0$, $S_W: 72.0000 \to 49.9075$).
-   - The resulting condensed vortex-lattice state $U_{\text{sub}}$ spontaneously breaks the exact coarse-block symmetry $\mathrm{Shift}_y(L_b)$: $|S_{\text{fiber}}(U_{\text{sub}}) - S_{\text{fiber}}(\mathrm{Shift}_y(U_{\text{sub}}))| = 0.00\times 10^0$ while the gauge-invariant plaquette profile satisfies $\max_{x,y} |p_{x,y}(U_{\text{sub}}) - p_{x,y}(\mathrm{Shift}_y(U_{\text{sub}}))| = 0.114228$.
-3. **Full 3-Color (216-var) Smooth Non-Abelian Flux Unwinding (`[2.4]`):**
-   - Releasing all 3 colors (allowing neutral backreaction alongside charged gluons while keeping the soft block-spin pinning $\kappa = 50$ to $V_B$), L-BFGS-B smoothly unwinds the Abelian flux with **zero UV monopoles** ($\pi_1(SU(2)) = 0$):
-     $$S_{\text{fiber}}(U_{\text{full}} \mid V_B) = -31.680619 \quad (\Delta S_{\text{fiber}} = -59.704207 < 0!), \qquad S_W(U_{\text{full}}) = 18.4605 \;\; (\text{down } 74.4\% \text{ from } 72.0000!),$$
-     raising the mean gauge-invariant plaquette $\frac{1}{2}\operatorname{Re}\operatorname{Tr} U_p$ from `0.5000` to `0.8718` (`min = 0.5223`, `max = 0.9906`).
-   - **Honest Caution on `D36 (R3)`:** Because full 3-color relaxation lowers $S_{\text{fiber}}$ further below the period-doubled charged-subspace state `U_sub` and restores near-block-periodicity (`shift_y diff = 4.8e-4` in 25-iter check), the period-doubled $\mathbb{Z}_2$ breaking observed in `[2.3]` is a **subspace-restricted** phenomenon and does **NOT** by itself refute global `D36 (R3)` at $L=6$; instead, `[2.4]` directly demonstrates the true physical mechanism separating $SU(2)$ from 3D/4D $U(1)$ (`R6`): **barrier-free continuous flux unwinding inside soft-block-spin fibers**!
+**Surviving `[CHECKED]` Core (`[2.1]` & `[2.3]` ONLY — strictly inside charged $\ker(Q_s)$, where the soft-kernel second variation vanishes identically!):**
+On the literal untwisted periodic $SU(2)$ lattice $L = 6, L_b = 3$ ($M_{\text{tot}} = 12$ even) with symmetric thick block links $A_b^{\text{sym}}(U)$ and $\kappa = 50$:
+1. Coarse-block translation $\mathrm{Shift}_y(L_b): (x, y) \mapsto (x, y + L_b \bmod L)$ leaves $U^{(0)}$ (`7.35e-16`) and $V_B$ (`1.51e-15`) identically invariant.
+2. Minimizing $S_{\text{fiber}}(U \mid V_B)$ strictly inside the 18-dimensional charged subspace $\ker(Q_s) \cap E_-(H_W^{\text{ch}})$ (strictly absent in $U(1)$, and annihilating the linear variation $dA_b = 0$) drops $S_{\text{fiber}}$ from `28.023588` to `11.605470` ($\Delta S_{\text{fiber}} = -16.418118 < 0$, $S_W: 72.0000 \to 49.9075$), spontaneously breaking $\mathrm{Shift}_y(L_b)$ within that subspace (`|S(U_sub) - S(Shift_y(U_sub))| = 0.00e+00`, plaquette contrast `0.114228`). This does not refute global `D36 (R3)` at $L=6$.
 
 ---
 
@@ -97,9 +90,9 @@ Consider one bounded-ratio ($L_b = 2$) momentum shell in canonical rescaled coor
 
 | Test | Verdict | Exact Accounting |
 |---|---|---|
-| **KT1 (4D $U(1)$ / Maxwell)** | **PASS** | T2.5 explicitly notes $U(1)$ also moves toward Villain concavity (not a standalone gap proof). T2.6 fails identically in $U(1)$ ($H_W^{U(1)}\succeq 0$, $\pi_1(U(1))=\mathbb{Z}$ locks $S_W \ge 72$). T2.7 is a UV score-variance convergence theorem (for $U(1)$, $c_3 = 0$ and $\beta_k \equiv \beta_0$ trivially). |
-| **KT2 ($d=5$ $SU(2)$ & `R8-adj`)** | **PASS** | T2.7 explicitly tests against `R8-adj` (noting $\beta_1 > 0$ vs $\beta_1 < 0$ enters precisely at Tier 2!) and makes no IR gap claim. |
-| **KT3 (3D $U(1)$ `R6`, `M158`, `F7`)** | **PASS** | Zero MK/Tomboulis comparison; zero Bakry–Émery; T2.6 explicitly demonstrates how $SU(2)$ breaks the 3D $U(1)$ `R6` winding lock. |
+| **KT1 (4D $U(1)$ / Maxwell)** | **PASS (after `#91` re-scope)** | T2.5 explicitly notes $U(1)$ also moves toward Villain concavity (not a standalone gap proof). T2.6 `[2.2]/[2.4]` **retracted/refuted** by `#91` compact-$U(1)$ soft-kernel vortex-slip kill (`-44.29`); only `[2.3]` charged $\ker(Q_s)$ drop survives. T2.7 is a UV score-variance convergence theorem ($c_3=0$ in $U(1)$). |
+| **KT2 ($d=5$ $SU(2)$ & `R8-adj`)** | **PASS** | T2.7 explicitly tests against `R8-adj` (noting $\beta_1 > 0$ vs $\beta_1 < 0$ enters in $\mathbb{E}[\sigma_0]$ while Tier 2 drops variance below 2-loop scale!) and makes no IR gap claim. |
+| **KT3 (3D $U(1)$ `R6`, `M158`, `F7`)** | **PASS** | Zero MK/Tomboulis comparison; zero Bakry–Émery. |
 | **KT4 (Forbidden Unproved Premises)** | **PASS** | Every exact result labeled `[CHECKED]`; 4D interacting gauge multi-shell gluing explicitly labeled `[PC / OPEN]`. |
 | **KT5 (`#55/#64/#210`, Dot `20ecabe`, Astra `OddAperture`, `#39` $\beta(a)$)** | **PASS** | Uses exact $\beta(a) = \frac{11}{3\pi^2}\ln(1/(a\Lambda))$, zero killed $\beta A/(aH)$ or fixed-depth source heatbath, compatible with global / $O(\sqrt{T})$ coarse deformations. |
 | **KT6 (Deterministic Replay)** | **PASS** | Both scripts (`verify_t2_02_adjoint_and_multiscale_lift.py`, `verify_t2_02_flux_unwinding.py`) pass cleanly with zero warnings to `1e-16` precision. |
