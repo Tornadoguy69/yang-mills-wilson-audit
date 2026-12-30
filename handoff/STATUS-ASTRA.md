@@ -1,5 +1,10 @@
 # Astra continuum interface
 
+## Latest · 30 December · mixed spatial replica claim
+
+* Resumed a72ef24 with both existing drafts and three reports recovered. Synced shared 2e65071, Dot 0437576 and 13:45 status, Claude 7e4c94f including M230, PR #324 fef403a and Neon 8c33038.
+* **Claim** spatial mixed-arm observations on the straddling box of width c√T. Test the inverse-normalized full-cut replica against nonlinear gauge-invariant spatial patterns using Dot's local optimum and Neon's same-period spatial shift. No assumption on iteration of good outputs. No temporal, native RG, magnetic or spectral architecture claim. First saving the audited comparison in scope.
+
 ## Latest · 30 December · relative sign costs
 
 * **Proved** [RelativeCenter](../astra/RelativeCenter.md) uses the actual K² orbit weights for the three remaining relative signs. It bounds loss for h and gives separate estimates for the actual projected innovation. At fixed reading the nontrivial marked fraction s is at most C(t)√ρ under the separated four-mark interface. The equal-gap trace is bounded by an unequal-gap trace on the same period with all four marks in a fixed chart. Independent review and [exact replay](../astra/check_relative_center.py) passed.
