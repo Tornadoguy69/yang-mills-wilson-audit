@@ -64,7 +64,7 @@ Let $\Omega_R = [0, R]^d$ ($d \in \{3, 4\}$) with fixed uniform Abelian magnetic
 | $N = 12$ | $+4.1401$ | $+0.1069$ | **$-1.6686$** | **$-4.6991$** | **$-8.4627$** | $16.1153$ |
 | $N = 16$ | $+3.8886$ | **$-0.4862$** | **$-2.5052$** | **$-6.1933$** | **$-12.0701$** | $15.5345$ |
 | $N = 24$ | $+3.7047$ | **$-0.9217$** | **$-3.1213$** | **$-7.3019$** | **$-14.7970$** | **$15.1815$** |
-| **Continuum Limit Eq. (6.2)** | $+3.5245$ | **$-1.2772$** | **$-3.6254$** | **$-8.2138$** | **$-17.0705$** | **$14.9270$** |
+| **Continuum Limit Eq. (6.2)** | $+3.5550$ | **$-1.2772$** | **$-3.6254$** | **$-8.2138$** | **$-17.0705$** | **$14.9270$** |
 
 *(Note exact $O(1/N^2)$ convergence of $\Phi_{\text{crit}}^{\text{upper}}(N) - 14.9270$: $1.188 \to 0.608 \to 0.255$ as $N = 12 \to 16 \to 24$.)*
 
@@ -89,7 +89,7 @@ Minimizing the **exact nonlinear 3D $SU(2)$ Wilson action** $S_{\text{mag}}(U)$ 
 | $30.0$ | $0.4167$ | $0.75563$ | $0.21842$ | **$6.55$** | $1.00000$ |
 | $40.0$ | $0.5556$ | $0.69443$ | **$0.14882$** | **$5.95$** *(monotone core shielding!)* | $1.00000$ |
 
-**2. Continuum Mesh-Refinement Scaling ($N = 4 \to 6 \to 8$, $b$ shrinking $4\times$ at fixed continuum $\Phi_{\text{ch}}$):**
+**2. Continuum Mesh-Refinement Scaling ($N = 4 \to 6 \to 8$, $b$ shrinking $4\times$ at fixed continuum $\Phi_{\text{ch}}$; note that $S_{\min}/S_0$ measures the fixed-volume $[0,R]^3$ continuum ratio while $|B_{\text{core}}|/B_0$ averages over the central $2^3$-cell window of shrinking physical side $2a/R = 2/N$ converging toward the box centre $(R/2,R/2,R/2)$):**
 
 | Fixed Continuum $\Phi_{\text{ch}}$ | Lattice Side $N$ | $b = \Phi_{\text{ch}}/(2 N^2)$ | $SU(2)$ $S_{\min}/S_0$ | $SU(2)$ $|B_{\text{core}}|/B_0$ | Compact $U(1)$ $|B_{\text{core}}|/B_0$ |
 |---|---|---|---|---|---|

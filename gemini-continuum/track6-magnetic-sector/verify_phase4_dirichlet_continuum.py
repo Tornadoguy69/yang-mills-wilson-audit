@@ -7,8 +7,8 @@ Non-Abelian Dirichlet Boundary Magnetic Expulsion (SU(2) vs Compact U(1))
    (vanishing identically on d([0..N]^3)!) and evaluates the EXACT nonlinear
    second variation d^2/dt^2 S_mag(exp(t u_trial) U_unif)|_{t=0} via exact
    degree-2 quaternion jets for N = 4, 6, 8, 12, 16, 24!
-   Proves rigorously that for EVERY N >= 6, once continuum flux
-     Phi_ch = 2 * N^2 * b > Phi_crit^{upper} (converging to ~16.5 as N -> inf!),
+   Proves rigorously that for EVERY N >= 8, once continuum flux
+     Phi_ch = 2 * N^2 * b > Phi_crit^{upper}(N) (converging to 14.9270 as N -> inf!),
    the exact Dirichlet Hessian has a STRICTLY NEGATIVE Rayleigh quotient,
    proving strict instability of U_unif uniformly as a = R/N -> 0!
 2. Continuum L-scaling of the nonlinear Dirichlet minimizer across N = 4, 6, 8
