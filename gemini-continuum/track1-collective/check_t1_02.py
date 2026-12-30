@@ -430,7 +430,21 @@ def test_2_nonabelian_constant_background_hessian():
         assert rel_err < 1e-6, f"Hessian mismatch at m={m_vec}: num={d2_num} vs ana={d2_ana}"
     print("  [PASS] Exact 9x9 analytic Wilson Hessian H(k) matches 3D lattice finite differences (<1e-6)!")
 
-    # NOW INSPECT EXACT GAUGE-TRANSVERSE SPECTRUM P_perp H(k*) P_perp AT alpha = 0.1, 0.4, 0.8!
+    # NOW INSPECT EXACT GAUGE-TRANSVERSE SPECTRUM P_perp H(k*) P_perp AT alpha = 0.1, 0.4, 0.8 (plus exact kappa_NA at alpha=1.5)!
+    for alpha_k in [0.4, 1.5]:
+        c_k, s_k = np.cos(0.5 * alpha_k), np.sin(0.5 * alpha_k)
+        U_k = [su2_exp(np.array([0.5*alpha_k,0,0])), su2_exp(np.array([0,0.5*alpha_k,0])), su2_exp(np.array([0,0,0.5*alpha_k]))]
+        P12 = su2_mul(su2_mul(U_k[0], U_k[1]), su2_mul(su2_dag(U_k[0]), su2_dag(U_k[1])))
+        P23 = su2_mul(su2_mul(U_k[1], U_k[2]), su2_mul(su2_dag(U_k[1]), su2_dag(U_k[2])))
+        P31 = su2_mul(su2_mul(U_k[2], U_k[0]), su2_mul(su2_dag(U_k[2]), su2_dag(U_k[0])))
+        f12, f23, f31 = P12[1:], P23[1:], P31[1:]
+        assert np.max(np.abs(f12 - np.array([2*c_k*s_k**3, -2*c_k*s_k**3, -2*c_k**2*s_k**2]))) < 1e-14
+        assert abs(np.dot(f12, f23) - (-4*c_k**2*s_k**6)) < 1e-14
+        kap_num = (np.dot(np.cross(f12,f23),np.cross(f12,f23)) + np.dot(np.cross(f23,f31),np.cross(f23,f31)) + np.dot(np.cross(f31,f12),np.cross(f31,f12))) / (np.dot(f12,f12)+np.dot(f23,f23)+np.dot(f31,f31))
+        kap_exact = 4.0 * (s_k**4) * (1.0 - s_k**2) * (1.0 + 2.0*s_k**2) / (1.0 + s_k**2)
+        assert abs(kap_num - kap_exact) < 1e-14
+    print(f"  [PASS] Exact non-orthogonal plaquette inner product & kappa_NA(1.5) = {kap_exact:.6f} verified (<1e-14).")
+
     for alpha, k_denom in [(0.1, 32), (0.4, 8), (0.8, 4)]:
         U_bg = [
             su2_exp(np.array([0.5*alpha, 0.0, 0.0])),
