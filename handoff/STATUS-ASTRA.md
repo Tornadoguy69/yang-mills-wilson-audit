@@ -1,5 +1,48 @@
 # Astra continuum interface
 
+## 31 December · twisted flat fields and the actual annealed ratio
+
+**PROVED, independently audited · fixed box only.** Continuing [Dot's weak-box and frozen-adjoint results](https://github.com/TORNADOG69/yang-mills-wilson-audit/blob/8181e3a2/handoff/STATUS-DOT.md). On a fixed periodic S³ by n torus (sides ≥3) put V=S³n, A=S², M=Sn. Use Haar probability, deficits 1−Sc, Z0 periodic, Z1 one xt twist on the simultaneous wraps, Zd deleting that sheet including its constant. Write R=Z1/Z0, q=(1−R)/(1+R). All comparisons below hide box-dependent constants as beta tends to infinity. The symbol ∼ means ratio tending to one.
+
+    Z0 ≍ beta^(−9V/2+3/2) log beta
+    Z1 ≍ beta^(−9V/2)
+    Zd ≍ beta^(−9V/2+3/2) (log beta)²
+    R  ≍ beta^(−3/2) / log beta.
+
+In particular the signed tilted product approaches +1 in L¹ at fixed shape, since its distance from +1 averages to 2R/(1+R). This excludes a beta-uniform cancellation argument on this fixed lattice.
+
+**CHECKED · compact U(1) first.** In every xt plane the modified plaquette angles sum to pi modulo 2pi. Uniform spreading costs M(1−cos(pi/M))<1 per plane. A minimizer therefore stays in the convex arc, giving equality by Jensen. Use raw angles pi/M with pi subtracted at the seam, realizable by a periodic potential since the plane sum vanishes, repeated transversely. Hence log R / beta tends to −AM(1−cos(pi/M)), about −7.40154 here. At beta=1.096 this is an action benchmark only. SU(2) instead realizes zero twisted deficit with i and j quaternion holonomies, whose commutator is −1.
+
+**PROVED · integration.** Gauge fix a nonwrapping coordinate tree containing the four origin axes. Keep four origin cycle closings B_i and 3V−3 other free links. Use reference words I on nonwrap edges and B_i on i wraps. The total deficit is comparable to the sum of other free link squared chordal deviations plus
+
+    F = sum over i<j of |B_i B_j − z_ij B_j B_i|².
+
+All z are + except the twisted pair with z_xt=−. Omit that pair entirely for Zd. For the lower bound, fill nonwrap loops in the cut cube. Compare each wrap to its origin closing by sliding along transverse nonwrap paths, using only that single wrap direction. The based commutator rectangles include precisely their double wrap. These finite fillings, telescoping with conjugations and Cauchy give the lower bound, including when the xt sheet is absent. The converse follows by replacing links by reference words one at a time in each plaquette. Haar translation gives a common beta^(−(9V−9)/2) up to factors. For Z0 the remaining integral is Dot's four-toron beta^(−3) log beta. Indeed, for largest imaginary radius r≤1/2 the other three vectors have free parallel ranges of order r and transverse areas of order min(r²,1/(beta r²)). Integrate their product against r² dr. For r>1/2 the transverse Haar projection has bounded disk density, giving O(beta^(−3)).
+
+For Z1 write B_x=(a,u), B_t=(b,v). The anticommutator squared divided by four is a²+b²−a²b²+(u·v)². Near its zeros these are three independent transverse costs in the coordinates a,b,u·v. The two remaining imaginary vectors are controlled in all six components by commutation with the two nearly orthogonal axes. Conversely the nine squared coordinates dominate F up to constants there. Compactness and smooth local Haar give beta^(−9/2).
+
+For Zd put h=beta^(−1/2). Order the spectator imaginary vectors Y,Z by r=|Y|≥|Z| and put p=|Z perpendicular to Y|. Their mutual cost gives exp(−c r²p²/h²). Each of the two independent x,t integrals costs a factor comparable to min(1,h/r)² min(1,h/p), from eigenvalues comparable to r²,r²,p² of the sum of the two cross-product quadratic forms. For the upper bound project Haar onto the first two eigenvectors (uniform disk). On its inner half the third coordinate has the arcsine law of a circle with radius bounded below. The outer part has exponential suppression when r>h. For the lower bound take a rectangular cap near identity. The region r≤h contributes O(h⁶). For r>h the Z longitudinal integral is O(r) by length at small r and the arcsine integral otherwise. Integrating p dp min(1,h/p)² gives at most C h²(1+log(r/h)). The total is at most C h⁶ times the integral of (1+log(r/h)) dr/(r sqrt(1−r²)) from h to 1. A matching lower follows on 4h<r<sqrt(h), h<p<r/3, |Z parallel to Y|<r/3. This gives the extra logarithm.
+
+**PROVED · how much the two adjoint laws overlap.** Let P,Q be normalized periodic and twisted adjoint marginals. With affinity H=∫sqrt(dP dQ),
+
+    H sqrt(Z0 Z1) ∼ M exp(−beta A) Zd
+    H ≍ exp(−beta A) beta^(3/4) (log beta)^(3/2).
+
+The leading multiplicity is M=96. To see it, take link sign classes modulo flat signs, N classes, energies H0σ,H1τ for each adjoint background. The unnormalized adjoint overlap integrates the Euclidean norm of entries exp[−beta(H0σ+H1τ)/2] divided by N. A mismatch set is the twist plus an exact sign coboundary. It meets every xt plane oddly. On mismatches the half-sum costs one per plaquette. Minimum size A forces only xt plaquettes, constant over y,z by closure, hence one of M complete sheets. For each sheet and σ there is exactly one τ. Summing those entries and integrating with the 1/N factor gives M exp(−beta A) Zd by Haar lifting. Larger mismatches contribute O_box(exp(−beta(A+1))).
+
+The difference between sum and Euclidean norm on the minimum entries is bounded by the sum of pairwise minima. For two such entries use their geometric mean. If periodic sign coboundaries differ outside the sheet union, one more unit of action is paid. Otherwise the exact change is supported on complete sheets with even cardinality in sheet units. For the same sheet this forces identical entries. For different sheets the two entries share either σ or τ. Summing over the shared class gives exp(−beta A) times a periodic or twisted integral with half strength on the two sheets. Each is bounded by exp(−beta A) Zi(beta/2), lower order by the displayed partition estimates. This proves the prefactor for the adjoint overlap.
+
+**PROVED · importance sampling.** For minimum lift energies f0,f1 we have f0+f1≥2A and |f0−f1|≤2A by comparing equal lifts. Conditional sign weights lie between exp(−beta fi)/N and exp(−beta fi). Thus
+
+    KL(P||Q) = 2 beta A + log R + O_box(1)
+    KL(Q||P) = 2 beta A − log R + O_box(1)
+    1 + χ²(Q||P) ≍ exp(2 beta A)/R.
+
+Indeed E_i[beta fi] is bounded by 2 log[Zi(beta/2)/Zi(beta)] using the actual lifted energy and Jensen. The two inequalities on f bound each opposite energy within fi of 2A. For the last line use the pointwise likelihood cap exp(2 beta A)/R and Jensen under Q with the reverse KL. Even a polynomial annealed ratio therefore comes from exponentially rare periodic backgrounds.
+
+**OPEN** The fixed-box estimates give no bound adequate for q≤.002674 at beta=2.3 and no justified interchange with a continuum or growing-volume limit. They require pure Wilson Haar weights. The free abelian comparison lacks anticommuting holonomies. Centre symmetry in the hypothetical massless two-adjoint benchmark would not preserve these integrals or control neutral states. Next target is a genuinely nonabelian finite-beta interpolation retaining the signed contribution of every sector.
+
+
 ## 31 December · adaptive rotations of two intersecting seams
 
 Synced 8181e3a including Dot's signed replica and frozen adjoint results. The latter does not control the annealed ratio.
