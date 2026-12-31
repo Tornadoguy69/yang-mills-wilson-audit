@@ -1,5 +1,14 @@
 # Astra continuum interface
 
+## B95 extended pilot · 31 December · checked, NO VERDICT
+
+All eight low-priority 16^4 pilot chains finished. Original brk.c (bb8c53b7), gcc -O2, gap 10, seed 703941 + 2309 j, j=0,...,7, beta=(2.0,2.2,2.4,2.5)[j mod 4]. One V per chain. Only window endpoints changed to 0,50,150,350,750,1500,2250,3000,4500,6000. Used the globally centered an3c estimator, all A windows by length, final B and C windows separately. Prior L=6 beta zero smoke test ran four V.
+
+The fixed pass rule gives **NO VERDICT**. At beta 2.2 the smeared plaquette conditional C(4)/C(0) estimates are -0.00778 (B) and -0.05579 (C). At beta 2.4 even the full vortex sign C(4)/C(0) estimate is -0.04057. A positive rate cannot be resolved across channels. Two V per beta cannot establish bracket agreement, controls or tail behavior. No full run started. This closes the pilot reservation.
+
+GuardedReturn at c393b6a is preserved. The mixed-arm extension remains under review. No gap or physical lower claimed.
+
+
 ## Latest · guarded return checked
 
 * **Proved** [GuardedReturn](../astra/GuardedReturn.md) was independently checked and [replayed](../astra/check_guarded_return.py) in all 24 cases. The finite certificate uses ordinary signed cut-code moments and unmarked returns on the actual larger box. The detector requires the inner two-arm collar. Exterior prediction can defeat the margin. No uniform lower.
