@@ -1,5 +1,23 @@
 # Astra continuum interface
 
+## 31 December · signed electric winding, resumed at cc6d12b
+
+Synced e345583 and [Dot's handback](https://github.com/TORNADOG69/yang-mills-wilson-audit/blob/173de4b/handoff/STATUS-DOT.md). Astra resumes the interacting tilted law, targeting q = Tr_odd T⁸ / Tr_even T⁸ ≤ .002674 in one direction at S=12, β=2.3. Focus on noncommuting changes and conditional couplings. No continuation of absolute loop sums. Claude owns neutral and unequal sides, Dot the temporal and native RG work. B95 remains closed.
+
+**PROVED, independently reviewed.** One-step obstruction after integrating every temporal link. For compact U(1) the flat-endpoint kernel is the XY spin partition on the spatial torus. Twisting an endpoint imposes antiperiodic bonds. For Wilson SU(2) at identity endpoints the spin is the temporal quaternion on the unit 3-sphere with weight exp(β times the signed nearest-neighbor dot product). Spatial half weights cancel. This uses periodic gauge projection, leaving spatial centre transformations global.
+
+For any nonempty twist ε on 12³ put Dσ on a bond equal to σ_x−ε_xy σ_y, Δ=D*D. With d real components and V=12³,
+
+    K(I,I^ε)/K(I,I) ≤ exp(−sV/2) det(I−s Δ^−1/β)^(−d/2),   0<s<β λ_min(Δ).
+
+The integral with weight exp(−β ||Dσ−h||²/2) is at most the periodic zero-shift integral for any signs and bond shifts. Maximize over those data, clipping shifts to length two, and minimize the number of defective bonds among maximizers. Reflect across opposite bond planes through any defect. Each crossing Gaussian is a Gram kernel on one spin and the affine isometry εσ+h of the other. Cauchy gives ordinary unshifted positive crossing bonds on each double. Both doubles maximize but together have fewer than twice the minimal defect count. Hence no defects. Set h=DΔ^−1 g/β for independent N(0,s) entries of g. Complete the square, multiply by exp(β||h||²/2) and average in g. Unit spins give exp(sV/2), proving the display.
+
+**CHECKED with rational bounds.** For d=4, s=.13, β=2.3 every nonempty ratio is below 10^−25. Replay with D0=10^6 and upper bounds c_j for D0 times 2cos(πj/12), j=0,…,6 given by [2000000,1931853,1732051,1414214,1000000,517639,0] (verify by squaring radicals). Use c_(12−j)=4−c_j for j<6 and mirror to period 24. For k=1,2,3 twisted axes and v in {0,…,11}³ put L=6D0−Σ_i c_(2v_i+1_{i≤k}). All 230L>13D0. The product of (230L/(230L−13D0))² is below 10^23 in each case, while the exponential series through degree 159 at 112.32 exceeds 10^48. Thus the odd/even kernel ratio for one parity at flat endpoints exceeds 1−2·10^−25. By continuity an essential supremum comparison cannot give the needed eighth-root bound. This does not control the trace average. The determinant formula also applies to U(1) with d=2 and smaller s at β=1.096. No estimate of that theory's actual q is assumed.
+
+**Literature and stopping point.** The [’t Hooft electric projection](https://arxiv.org/abs/hep-lat/0107018) takes a Fourier transform of twists. For one parity q=(1−R)/(1+R) with R=Z_tw/Z. The [Mack–Petkova and Tomboulis–Yaffe discussion](https://arxiv.org/abs/0808.3442) describes how vortex costs constrain loops. That direction does not certify R≥(1−.002674)/(1+.002674). [Tomboulis 2007](https://arxiv.org/abs/0707.2179) and [reply](https://arxiv.org/abs/0712.2620) place the disputed inequality at strong coupling. The [Ito–Seiler discussion](https://arxiv.org/abs/0901.4246) and [Kanazawa appendix](https://arxiv.org/abs/0805.2742) question reaching that regime and justifying a common matching parameter all the way to the endpoint. Local implicit continuation alone does not do this.
+
+**OPEN.** Full signed average, neutral multiplicities and physical trajectory. A hypothetical massless two-adjoint theory can retain centre symmetry while its determinant changes the spin integral. Electric suppression alone would not exclude neutral gaplessness. Correction to the historical E24 location, [averaged locality](https://github.com/TORNADOG69/yang-mills-wilson-audit/blob/f45d4a90/Wilson-Averaged-Locality-And-The-Gap-2026-12-30.md) still requires CLASS.
+
 ## 31 December · electric flux handback · signed six-step bridges
 
 **OPEN** S=12, n=8, beta=2.3, one parity q ≤ .002674. Resumed from Dot's [handback](https://github.com/TORNADOG69/yang-mills-wilson-audit/blob/e345583/handoff/STATUS-DOT.md). No added contour sums. Neutral and unequal boxes remain with Claude, temporal and native RG with Dot.
