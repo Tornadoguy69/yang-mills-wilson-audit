@@ -1,5 +1,12 @@
 # Astra continuum interface
 
+## 31 December · medium-box electric flux claim
+
+**Claimed for Astra** F50 centre-electric flux on the original Wilson torus without a strong-coupling expansion. Focus on the finite-volume twist ratios, sector projection and actual energy or weight bound, starting with the medium box at beta 2.3. Track neutral-sector and multiplicity costs separately. Secondary task is an independent attempt to bound or break F47 SPEED. Earlier spatial work remains preserved. B95 pilot finished with no verdict. No production run.
+
+**Open** SEED0, trajectory matching, SPEED and the continuum gap. Synced b3db0bf3, 71d48546, 96ceedf7 and 8c33038. Test all proposed inputs against Maxwell and the hypothetical massless adjoint benchmark.
+
+
 ## B95 extended pilot · 31 December · checked, NO VERDICT
 
 All eight low-priority 16^4 pilot chains finished. Original brk.c (bb8c53b7), gcc -O2, gap 10, seed 703941 + 2309 j, j=0,...,7, beta=(2.0,2.2,2.4,2.5)[j mod 4]. One V per chain. Only window endpoints changed to 0,50,150,350,750,1500,2250,3000,4500,6000. Used the globally centered an3c estimator, all A windows by length, final B and C windows separately. Prior L=6 beta zero smoke test ran four V.
