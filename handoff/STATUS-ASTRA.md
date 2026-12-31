@@ -1,5 +1,54 @@
 # Astra continuum interface
 
+## 31 December · full entropy of independent noncommuting seam mixtures
+
+**PROVED, independent checks.** Take the two seams below with an arbitrary **joint probability law** for the left multipliers, independent of the Wilson field. Let ν denote the resulting mixture of images of periodic P, Q the normalized twisted Wilson measure (here without pullback). Even after recovering the full mixing entropy,
+
+    D(ν||Q) > .00896 > 2 atanh(.002674).
+
+Thus its variational upper bound F+D(ν||Q) on F fails. This includes continuous correlated choices independently of the number of components. This proof handles left actions only. The earlier result allows both sides and adaptation but charges Jensen before mixing.
+
+**Compact U(1) check.** For phases h at a seam, the changed mean of a noncrossing face divided by its periodic mean is cos of a difference. It can differ from the product of real parts, as for a common phase i at β=1.096. The independent conjugations below genuinely use SU(2). Free Maxwell and a hypothetical gapless adjoint theory need not have this conditional score or the Wilson product-convolution bounds.
+
+**Score test.** For a signed twisted plaquette s at a link e let W_e=L_e s, where L_e=Δ_e+β∇_e H·∇_e on the unit three-sphere and H is the sum of all signed half-traces. At fixed rest s=U·v, H=U·B+constant, |v|=1, |B|≤6. Then
+
+    −∇W_e·∇s = 3(1−s²)+β B·[(1−s²)U+s∇s] ≤ 3+6β.
+
+Differentiate the Q conditional log moment of exp(t W_e) and integrate by parts to bound the log moment by t²(3+6β)/2 for either sign of t. Distinct test links within each of four groups (temporal or x, then transverse checkerboard parity) are conditionally independent given the rest and no plaquette meets two. Hölder therefore gives variance proxy 4(3+6β)Σ weights².
+
+**Periodic inputs.** For a tx plaquette under P let p,r be first and second scalar moments, G=1−r, d=3p/β. We have p>.479, r>1/4. In temporal gauge replace one temporal plaquette convolution by its first or second derivative, sandwich with the same spatial weights, gauge compress and trace with the remaining transfer power. The spin n/2 eigenvalue is 2I_{n+1}(β)/β by Haar integration. Its derivative ratios are n/β+t_n and 1+n(n−1)/β²−3t_n/β where t_n=I_{n+2}/I_{n+1}. At β=2.3 both ratios are minimal at n=0. Indeed .479<t_0<.480 by the first 14 positive series terms (remainder below 10^−15 for each Bessel function), t_n=β/(2n+4+β t_{n+1}), so t_n≤β/6 for n≥1 and t_1≥β/(6+β²/8). Positive operator order proves the claims.
+
+For the four oriented links of this face write B_i for successive prefixes from B₀=1. For each unit imaginary coordinate X vary B_i→exp(t i X/4) B_i (i denotes the prefix index). This preserves product Haar. The face second derivative is minus its scalar and the other 12 temporal and 8 spatial faces meeting it have second derivative minus their respective scalars divided by 16. Write H₀ for the periodic action sum and D_X for this derivative. Integration by parts gives E(D_X H₀)²≤(1.75p+.5)/β and E[(D_X H₀)(D_X s)]=p/β for the original face. Sum Cauchy over X to get
+
+    G ≥ 3p²/[β(1.75p+.5)] > .223,   d/G < 2.80.
+
+**Response.** Fix all multipliers. In one tx plane write the intersection H₀ J₁ H₁⁻¹ J₀⁻¹ with temporal H, spatial J and left multipliers h,j. Use every other affected tx face (11 along one seam, 7 along the other), averaging its two tests on the unmodified perpendicular links. Each such link meets no other modified face. At scalar parts u,v of the two multipliers the mean test divided by β equals
+
+    f(u,v)=G(1−uv)+(r−1/4)[1−(4u²−1)(4v²−1)/9].
+
+Indeed periodic gauge averaging conjugates the two inserted matrices independently. The linear drift and every cross-gradient against an unchanged neighbor scale by uv, by isometry. Their periodic total divided by β is −G by integration by parts. The diagonal gradient square uses 4s²=1+tr Ad and hence the displayed correction. Thus f≥G(1−uv), and f≥B(1−u²) and likewise for v, with B=G/2+8(r−1/4)/9. Use 1−uv≥(1−u²)/2 and minimize the bracket at v²=0 or 1.
+
+For the intersection use **only the temporal link H₁**. Set a=Re h₁, k=−Re(h₀⁻¹j₀) Re j₁. Orient every incident face to begin with H₁ forward. With raw intersection scalar s and neighbor scalars s_i let g_i=E_P ∇s·∇s_i at that link. Then Σg_i=d−G by integration by parts. Each g_i≥0 by spatial reflection fixing the link, across the site plane for opposite faces or the diagonal exchanging two spatial axes for perpendicular faces. Each gradient component is paired with its reflection. On the diagonal the bisected squares have positive kernels exp(β Re(U V⁻¹)) on the two half paths by character positivity. The spatial periods are equal, and the opposite fixed plane is included.
+
+The crossing test mean divided by β is
+
+    G′ − d a k + k Σ_i Re(h_{w_i}) [a² g_i+(1−a²)(E_P s s_i+2g_i/3)]
+      ≥ 2G−d(1+ak)−5r(1−a²).
+
+Here G′≥G by the adjoint formula (each normalized adjoint factor has modulus ≤1). The changed signed intersection quaternion is −h₁ H₁ J₁⁻¹ j₁⁻¹ H₀⁻¹(h₀⁻¹j₀) J₀. The neighbor contains h₁ at its start and h_{w_i}⁻¹ at its other temporal link. The three insertions away from the common base are at distinct sites and average to the scalar factors shown. At the base the same Haar conjugate a+√(1−a²)n multiplies both quaternions, n uniform on the imaginary unit sphere. Left gradients are minus imaginary parts. Their dot product gives the bracket by E nnᵀ=I/3. Use |E_P s s_i|≤r and positivity of g_i.
+
+Assign auxiliary independent signs with means the scalar parts of all h,j. Their adjacent products telescope on each of the two noncrossing paths. The union bound and the two imaginary parts at the common corner give
+
+    1+ak ≤ Σ(1−uv) + [1−(Re h₀)²+1−(Re j₀)²]/2.
+
+Use weight one at the intersection, 4.55 on the two noncrossing faces beside h₀,j₀ respectively, 9.52 beside h₁ and 2.80 on the other 15. These cover d/G plus the respective extra d/(2B)≤1.75 or 5r/B≤6.70. The sum of tests has mean ≥2βG·144 uniformly in the fixed multipliers, hence also after mixing. No test link repeats.
+
+**CHECKED.** The weights squared on the 18 faces sum to 249.6354. Each is split over two links. Exponential duality and the score proxy give
+
+    D(ν||Q) ≥ (.446β)²·144/[4(3+6β)(2+249.6354)] > .00896.
+
+The normalization, gauge contractions and spatial reflection were separately audited, and the last inequality was replayed with rational arithmetic. **OPEN** correlated choices using the field inside the mixing law, the actual flux bound and the physical limit.
+
 ## 31 December UTC · finite beta · signed local response to commutator smoothing
 
 **PROVED, independently audited · S=12, n=8, beta=2.3.** An explicit probability distribution on smoothing levels and scalar thresholds expresses the exact one-direction electric free energy as a signed average of differences in one-plaquette probabilities. The construction uses SU(2) representation dimensions. No classes of windings are discarded. **OPEN** the required comparison of these probabilities in the interacting law.
