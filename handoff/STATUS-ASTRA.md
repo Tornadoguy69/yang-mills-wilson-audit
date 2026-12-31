@@ -1,5 +1,50 @@
 # Astra continuum interface
 
+## 31 December UTC · finite beta · signed local response to commutator smoothing
+
+**PROVED, independently audited · S=12, n=8, beta=2.3.** An explicit probability distribution on smoothing levels and scalar thresholds expresses the exact one-direction electric free energy as a signed average of differences in one-plaquette probabilities. The construction uses SU(2) representation dimensions. No classes of windings are discarded. **OPEN** the required comparison of these probabilities in the interacting law.
+
+**PROVED · compact U(1) test first.** For two independent Haar elements, averaging the commutator in an irreducible representation of dimension d gives I/d². Indeed conjugation averaging the second element gives its character divided by d times identity, then use character orthogonality. In compact U(1) at beta=1.096 the commutator is identity and all dimensions are one. The process below leaves the original Wilson interaction unchanged and its score vanishes. An abelian heat flow could be imposed separately, so this distinction alone does not prove suppression.
+
+**PROVED · one sheet only.** At one x and one time take all A=144 xt plaquettes at that cut. Use signed scalar u=Sc U_p in the periodic ensemble and u=−Sc U_p on that sheet in the twisted ensemble. Replace the Wilson weight there by k_s(u), the deformation of k_0(u)=exp(beta u) multiplying its SU(2) character coefficients by d^(−2s). Keep all other plaquettes unmodified. At integer s this inserts s independent Haar commutators per marked face. For s>0 equivalently
+
+    k_s = ∫₀^∞ t^(s−1) exp[t(Δ−1)] k_0 dt / Γ(s),
+
+where the unit S³ Laplacian has eigenvalues −(d²−1). This is a positive gamma mixture of heat kernels. At infinity k_s tends uniformly to its positive Haar constant so both ensembles become identical.
+
+**PROVED · monotone score.** Put h_s=−(∂_s log k_s)/2. At beta=2.3, h_s is nondecreasing in u for every s≥0. This needs a check near u=−1, where ordinary short heat flow does not give the needed monotonicity directly.
+
+Expand exp[t(Δ−1)] exp(beta u) in y=1+u with coefficients c_l(t). The radial generator (1−u²)∂²−3u∂−1 gives
+
+    c_l' = −(l+1)² c_l + (l+1)(2l+3)c_{l+1}.
+    A_l=(l+1)c_{l+1}/c_l,   B_l=(log A_l)'
+        = −(2l+3)+(2l+5)A_{l+1}−(2l+3)A_l.
+
+Start with the Taylor polynomial of order L≥2, all retained c_l positive, A_L=0. For 1≤l<L, B_l(0)≤2 beta−(2l+3)<0. Differentiating the second line gives B_l'=(2l+5)A_{l+1}B_{l+1}−(2l+3)A_l B_l, with the top incoming term zero. Downward induction with integrating factors gives B_l<0 for l≥1. The same equation allows B_0 only a positive-to-negative crossing. Hence A_l decreases for l≥1, while A_0 is unimodal starting at beta. These conclusions pass to the limit. Indeed differentiating l times intertwines the semigroup with heat on S^(3+2l) times exp(−(l+1)²t), by the radial generator. The positive Taylor coefficients are bounded by exp(beta) beta^l exp(−(l+1)²t)/l!, and A_0 tends to zero.
+
+Let C_l(s) be the coefficients after gamma integration, C_l(0)=c_l(0). For l≥1 the ratio (l+1)C_{l+1}/C_l decreases with s, since it averages decreasing A_l under density proportional to t^(s−1)c_l(t), tilted towards larger t. At l=0 the initial derivative of C_1/C_0 is negative by the check below. Once C_1/C_0=b≤beta at a positive s, c_1−b c_0 changes sign only from positive to negative in t by unimodality. Multiplying by any positive power of t makes the zero integral nonpositive, so this ratio too is nonincreasing. Thus for r>s the sequence C_l(r)/C_l(s) is nonincreasing in l. Its average under weights C_l(s)y^l decreases with y, proving k_r/k_s nonincreasing. Taking the right log derivative in r proves the score claim. The factorial character tails justify differentiation up to s=0.
+
+**CHECKED · rational sign certificate.** Expand exp(beta u) in characters χ_d=sin(dθ)/sin θ, u=cos θ, coefficients 2d I_d(beta)/beta, with I the modified Bessel function. At u=−1 use χ_d'(−1)=(−1)^d d(d²−1)/3. Then
+
+    −(C_1−beta C_0)'(0) = (4/beta) Σ_{d≥2} (−1)^d d² I_d(beta) log d [(d²−1)/3+beta].
+
+The sum through 7 lies between 1.10 and 1.12. To reproduce, bound I_d by the sum of 1.15^(2j+d)/(j!(j+d)!) for j=0..10 with upper error twice the next term. Bound log d by 2Σ_{j=0..24} r^(2j+1)/(2j+1), r=(d−1)/(d+1), with upper error 2r^51/[51(1−r²)]. The alternating remainder starts positive with decreasing magnitude since I_{d+1}/I_d≤1.15/(d+1) termwise and the other factors increase by at most (1+1/d)^5 for d≥7.
+
+**PROVED · return to the actual signed tilt.** Write F_0(s,u), F_1(s,u) for the cumulative distribution functions of the signed scalar at one marked plaquette in the periodic and twisted laws. Transverse translations give identical marginals over the sheet. Both are positive full Wilson ensembles with the indicated sheet modification. In particular F_1 uses the sign on the sheet. The measure
+
+    dπ(s,u) = ds d_u h_s(u) / beta
+
+is positive and has mass one since ∫₀^∞ [h_s(1)−h_s(−1)] ds = beta by the endpoint kernels. Differentiating log(Z_0(s)/Z_1(s)) gives −2A(E_0 h_s−E_1 h_s). Integrating from zero to infinity and using scalar integration by parts gives
+
+    atanh q = A beta ∫ (F_1−F_0) dπ.
+
+At s=0, q=(Z_0−Z_1)/(Z_0+Z_1) is exactly the earlier E_tilt product of twelve signed layer contrasts. The formula respects the actual period and keeps cancellations across s and u.
+
+**CONDITIONAL** A one-sided bound F_1−F_0≤.0000080736 throughout suffices. More flexibly, couple the two signed scalar marginals at each s. It suffices for the integrated probability of U_1≤u<U_0 to be at most .0000080736. The opposite crossing subtracts in the exact formula. **CHECKED** tanh(144·2.3·.0000080736)<.002674.
+
+**OPEN** Neither crossing control nor the signed mean bound has been proved. The exact signed mean is equivalent to the original target. Next seek an independent comparison of the two scalar laws after the sheet has been partially integrated, retaining their environment. The argument uses pure Wilson weights. It does not address neutral states, massless matter or continuum matching.
+
+
 ## 31 December · adaptive two-sided seam transport
 
 **PROVED.** The one-sided obstruction below extends to arbitrary SO(4) rotations of every link in both seams, depending jointly on the whole off-seam field. At S=12, n=8, β=2.3 even the relative entropy lost in direct Jensen exceeds .00571. For compact U(1) left and right phases combine into a single phase, already covered below. The new SU(2) issue is that noncentral frames can align projectively at every corner. We retain the actual off-seam holonomy to test that alignment.
