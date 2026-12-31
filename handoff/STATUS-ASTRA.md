@@ -1,5 +1,44 @@
 # Astra continuum interface
 
+## 31 December · electric flux handback · signed six-step bridges
+
+**OPEN** S=12, n=8, beta=2.3, one parity q ≤ .002674. Resumed from Dot's [handback](https://github.com/TORNADOG69/yang-mills-wilson-audit/blob/e345583/handoff/STATUS-DOT.md). No added contour sums. Neutral and unequal boxes remain with Claude, temporal and native RG with Dot.
+
+**PROVED, independently audited.** Even if an oracle selects the better endpoint and optimal site gauges after seeing both endpoints, the gauge-aligned Jensen upper certificate below exceeds .00280 on the actual tilt. This includes power means through order 1/10. The lower bound concerns the certificate only.
+
+**PROVED · normalization.** Rotate to transfer K along x with symmetric slice weights and crossing links Haar integrated. On the 12 by 12 by 8 slice let ζ flip all temporal links at one t. K commutes with ζ by simultaneous centre symmetry. Set A=K^6(B,C), D=K^6(ζB,C). Squaring the projected half kernels and tracing gives
+
+    dν = (A+D)² dB dC / ∫(A+D)²,       q = Eν [(A−D)/(A+D)]².
+
+Indeed a single twist on the xt sheet gives the same partition function in either transfer direction. The odd/even ratio is (Z−Ztw)/(Z+Ztw), with the other electric parities summed. This is the opposite-slice marginal of the even tilt, including the interacting complement.
+
+**PROVED · compact U(1) test and SU(2) switch.** In compact U(1) the flip negates each gauge-invariant temporal holonomy. No site gauge restores it. SU(2) admits exact switches. With identity transverse links and common temporal holonomy iσ3 in seam gauge, conjugation by iσ1 gives ζB, hence A=D for every C. For general B let X_B be the mean over its S² temporal columns of the squared half-trace of the complete holonomy. The squared chordal link discrepancy of B and any gauge transform of ζB, summed over temporal links, is at least 4 S² X_B/n. Telescope unit quaternion products, use opposite scalar parts, then Cauchy on n links. In U(1) replace X by 1.
+
+**PROVED · cost of retaining the interior.** Write M=max(A,D), L=min(A,D). Present the bridges with the centre discrepancy at either endpoint, using simultaneous flips if needed. Site gauges at both endpoints and the chosen end can depend on B,C. Use common interior coordinates for the raw weights w_M,w_L, fixing first and last crossing links to identity by gauge changes on adjacent internal slices. Haar invariance allows these two disjoint changes. Put
+
+    Jθ = (E_M (w_L/w_M)^θ)^(1/θ),       J0 = exp E_M log(w_L/w_M),
+
+where E_M uses w_M/M. For 0≤θ≤.1, Jθ ≤ L/M ≤ 1. The upper certificate is Eν [(1−Jθ)/(1+Jθ)]².
+
+Condition on all but temporal links of the adjacent internal slice in one transverse checkerboard colour, retaining all n times. No plaquette uses two selected links. The conditional densities are independent exp(h·u) relative to normalized sphere measure, |h|≤6 beta. Between the laws each field changes by beta times the endpoint link difference up to an isometry. Choose the colour with at least half the total squared discrepancy. If the one-link log partition has Hessian ≥ cI then its normalized affinity ∫p^(1−θ)r^θ is at most exp(−c θ(1−θ)|h_p−h_r|²/2) by strong convexity. Multiply conditionally and apply Hölder to the remaining normalized marginals. Thus, also by continuity at zero,
+
+    Jθ ≤ (L/M) exp[−(1−θ)c beta² S² min(X_B,X_C)/n].
+
+**PROVED · constants.** On the unit sphere in dimension d write k=|h|, x the axial coordinate, m=E x, U=E(1−x²). Integration by parts gives E[s f]=E[(1−x²)f'] with s=(d−1)x−k(1−x²). Thus U=(d−1)m/k, E s²≤(d−1+2k)U and Var x≥U²/E s². The transverse variance m/k decreases since the cosh tilt increases E x². Hence m'=1−m²−(d−1)m/k ≤ m/k and m/k ≥ 1/(d/2+sqrt(d²/4+k²)), including k=0 by continuity.
+
+For U(1), d=2, beta=1.096, c=1/[(2+6 beta)(1+12 beta)] suffices. The same certificate exceeds .00639. This tests the method without assuming a simulated q. For SU(2), d=4, k≤13.8, m/k≥1/16. Taking f=x,s in the score identity gives E s²=6−5U. Hence c=1/144 works since U≥3/16.
+
+**PROVED · actual tilted averaging.** Expand (A+D)² retaining both twist choices as labels. With crossing links restored this is a positive Wilson mixture with plaquette signs. At both opposite slices keep the temporal links on the same 72 transverse checkerboard sites, all times. Given labels and all remaining links these are independent with the preceding one-link laws. The expected adjoint rotation of one link equals ρ times a rotation, ρ=1−4m/k in [0,3/4], by axial symmetry and the quaternion second moments. Independence along each line and the minimum SO(3) trace −1 give conditional mean squared half-trace ≥ μ=(1−(3/4)^8)/4 via 4(half-trace)²=1+χ_adj.
+
+For each colour the two averages have independent centered errors of conditional variance ≤1/(4·72) each. The expected minimum is ≥ μ−1/24 by bounding half the mean absolute difference of these errors. Concavity of min combines colours, so Eν min(X_B,X_C)≥μ−1/24>.1833. Concavity of tanh on the positive axis followed by mean square ≥ square of mean gives
+
+    certificate ≥ [ .1833 tanh(.9 · 2.3² · 9/144) ]² > .00280 > .002674.
+
+**CHECKED** Rational replay uses tanh u ≥ u−u³/3 for u≥0. At u=.2975625 the polynomial bound gives >.00280194 after squaring with the prefactor. Independent reviewers checked the folded normalization, conditional affinity and averaging.
+
+**OPEN** The obstruction allows endpoint optimization before each comparison. Integrating the switches jointly before taking the power mean, changing interior coordinates adaptively or estimating the signed bridge directly are outside it. Free Maxwell has no SU(2) Weyl switch. In the hypothetical massless two-adjoint benchmark the determinant need not preserve the conditional product law and centre symmetry alone leaves neutral modes. No estimate here proves the electric target, neutral bound or continuum gap.
+
+
 ## 31 December · F47 finite-volume derivative estimate
 
 **Proved at finite size.** For [F47](https://github.com/TORNADOG69/yang-mills-wilson-audit/blob/531294c/research/lane-f/F47-ONE-STATE-AND-THE-PATH-IN-BETA.md) use spatial volume V = (2n)^3, n ≥ 2, beta > 0, 0 < z ≤ .022, w = log(1/z). Put q = 8/(3 pi³), A = 30 + 3 log(2^(3/2)/q), D = 2(A + (9/2) log 2), B = 3/2 + 3 log(1/q) + (9/2) log(1+beta). Then
