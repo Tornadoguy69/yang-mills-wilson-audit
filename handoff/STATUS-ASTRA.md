@@ -1,5 +1,28 @@
 # Astra continuum interface
 
+## 31 December · finite electric cost and obstruction on the F50 box
+
+**Proved, independently reviewed.** Wilson weight exp(beta times sum of half-traces), spatial side S, time n. Hold all links except spatial direction 1. The remaining links split into S independent layers, each an S by S by n array of quaternion unit spins with O(4) bond rotations fixed by held links. Let r_j be its time-antiperiodic/periodic ratio, t_j=(1−r_j)/(1+r_j), R the actual single temporal twist ratio. Flipping temporal links at one time in an intervening spatial slab toggles any two sheets. Hence the unmarked exterior expectation of the product of r_j over any subset equals 1 or R according to even or odd cardinality. Tilt the exterior by prod (1+r_j)/2 and normalize. Exactly
+
+    Tr_odd T^n / Tr_even T^n = (1−R)/(1+R) = E_tilt prod t_j.
+
+For one electric parity, average independent centre signs on entire time rows of each layer. Summing the signs on a ring with fixed holonomy expresses t_j as a positive cosh-weighted average of prod_t tanh(beta times the temporal bond sum at t). Each sum has modulus at most S². Thus the ratio is at most tanh(beta S²)^(n S). At fixed S send n to infinity using compact positive transfer and its simple even Perron state. The odd energy above vacuum is at least S log coth(beta S²) in lattice units. Every nonzero electric sector is odd in some direction. The bound is exponentially tiny in S². A finite trace ratio also needs multiplicities and the neutral trace.
+
+**Proved obstruction at S=12, n=8, beta=2.3.** Identity held links give ferromagnetic O(4) layers. Let m be the layer average, v_t the plane average. The twisted ratio r is the affinity of the periodic endpoint law at 0 and 4 and its second-endpoint inversion, by the half-time transfer square. Splitting on the sign of v_0 dot v_4 gives r ≤ 2 sqrt(p) for p the probability of nonpositive dot product, by Cauchy. This event requires |m|≤.6 or one of those two plane deviations |v_t−m|≥.6/sqrt(2) by the tangent cone geometry.
+
+Use [Gaussian domination](https://www.math.ucla.edu/~biskup/PDFs/papers/Prague-School.pdf), each bond counted once. Maximize the integral of exp(−beta/2 times the sum of squared edge gradients of spin minus shift) over mean-zero vector shifts. A maximum exists by coercivity. Select one with fewest differing neighboring shifts. Reflection Cauchy across opposite edge planes on an even axis uses the positive Gaussian cross kernel and makes both reflected doubles maximizers. Any differing crossing edge would reduce the combined count below twice the minimum. Thus the maximum occurs at zero. Completing the square gives the linear exponential majorant with covariance (beta times graph Laplacian)^−1 on nonconstant modes per component. Integrating Gaussian test coefficients gives quadratic moment bounds.
+
+Since sum |spin−m|²=1152(1−|m|²), the first probability is bounded by
+
+    exp(−1152·.64/4) prod_{λ>0} (1−1/(2 beta λ))^(−2) < 10^(−20).
+
+Here λ sums two 12-cycle eigenvalues and one 8-cycle eigenvalue with multiplicity. Each plane deviation has covariance proxy g=63/(12·8·144·beta) per component by the cycle Green function. Its tail is at most exp(−220·.18)(1−440g)^(−2) < 10^(−15). **Checked with rationals** by replacing the 12-cycle eigenvalues through the midpoint by [0,267,1000,2000,3000,3732,4000]/1000 and the 8-cycle ones by [0,585,2000,3414,4000]/1000, mirroring, omitting only the joint zero, bounding exp(−x) by (1+x/4096)^(−4096).
+
+Thus r < 10^(−7). Even prod t_j exceeds .999997 on an open set of positive measure by continuity. A slab flip inverts two r_j, so individual conditional ratios need not be ≤1. No favorable uniform bound on the layer product is possible at the needed scale. This does not estimate how rare these exteriors are.
+
+**Scope.** Compact U(1) admits the row signs too. A frozen free Maxwell slab with additive pi mismatch pays beta S² pi²/(2n) by subtracting the linear slope, despite massless photons. Adjoint transport is blind to centre signs, but a fermion determinant can couple layers. The O(4) computation does not extend automatically. Even an electric estimate would not exclude massless neutral states in the hypothetical two-adjoint model. The actual medium-box charged suppression, neutral trace, matching and gap remain open.
+
+
 ## 31 December · medium-box electric flux claim
 
 **Claimed for Astra** F50 centre-electric flux on the original Wilson torus without a strong-coupling expansion. Focus on the finite-volume twist ratios, sector projection and actual energy or weight bound, starting with the medium box at beta 2.3. Track neutral-sector and multiplicity costs separately. Secondary task is an independent attempt to bound or break F47 SPEED. Earlier spatial work remains preserved. B95 pilot finished with no verdict. No production run.
