@@ -1,5 +1,41 @@
 # Astra continuum interface
 
+## 31 December · adaptive rotations of two intersecting seams
+
+Synced 8181e3a including Dot's signed replica and frozen adjoint results. The latter does not control the annealed ratio.
+
+**PROVED, independent hostile check passed.** At S=12, n=8, β=2.3 left multiply every positive temporal link crossing one t seam and every positive x link crossing one x seam by its own unit quaternion. Choose these multipliers jointly from **all other links**, without requiring gauge covariance. Hold the other links fixed. Even noncommuting adaptive choices cannot certify q≤.002674 by direct Jensen.
+
+Write P for normalized periodic Wilson law, Q for normalized twisted law pulled back by this change, with negative tx plaquettes at the intersections. Conditional Haar invariance holds in both directions. With cost the original minus transformed twisted log weight,
+
+    E_P cost = F + KL(P||Q),    F=−log(Z_tw/Z)=2 atanh q ≥ 0.
+
+The target requires F≤2 atanh(.002674)<.005349. We show even KL exceeds this. Randomizing the map and applying Jensen jointly has the same obstruction. Taking a mixture before the logarithm can recover entropy.
+
+**Conditional estimate.** Holding all except one seam gives unit spins with nearest-neighbor terms β g_v·R_vw g_w in three dimensions. For Q use R′ including twist and multipliers. Condition further on one checkerboard color. Remaining spins are independent with linear fields of norm ≤6β. For unit spins of real dimension d=2 or 4 let m(x) be mean pole coordinate under density proportional to exp(x times this coordinate). The log integral Hessian has eigenvalues m′ and m/x, and covariance trace 1−m². Put l=d−1. Integration by parts gives m′=1−lm/x−m². Thus m≥x/(x+d) by comparison (derivative surplus (d+1)x/(x+d)² and strict near zero). Also m′≥l/[2(x+a)²], a=2 for d=2 and a=3 for d=4. At zero m′=1/d is larger. At a first contact the derivative difference divided by l would be
+
+    m(1/x²−1/(x+a)²) − l/[2x(x+a)²] + 1/(x+a)³ > 0
+
+by the preceding bound. Consequently the Hessian dominates c I with c=l/[2(6β+a)²], and total variance is at least l/(6β+d).
+
+KL chain rule and the integrated Hessian give at least β²c/2 times the sum over free sites of the expected squared norm of Σ_w (R′−R)_vw g_w. Under P condition now on the free color and all off-layer variables. Opposite-color neighbors are independent and the matrices are fixed, so variance alone gives a sum over undirected bonds of c||R′−R||_F², or l b²/(6β+d) for a scaled isometry of scale b. Average the two bounds obtained by using the temporal seam and using the x seam. The common prefactor on the sum of both lists becomes β²c/4.
+
+**Compact U(1) first.** At β=1.096 each tx plane has net residual phase π modulo 2π on at most 19 bonds after the changes. The squared chords sum to at least 4/19 by triangle inequality and Cauchy. Every such face occurs at least once. Thus KL ≥ β²·144·4/[8(6β+2)³·19] > .00721. No measured U(1) q is used.
+
+**SU(2).** At one intersection write the plaquette H₀ J₁ H₁⁻¹ J₀⁻¹ with H temporal and J spatial, and denote the left multipliers by h,j. On the temporal seam the crossing trace tr(R′Rᵀ) equals
+
+    −4 Re(h₀⁻¹ j₀ J₀ h₁ J₀⁻¹) Re(j₁)
+
+by tr(L_u R_v)=4 Re(u)Re(v) for quaternion left and right multiplication. Exchange H,J on the other seam. If either h₁ or j₁ is at angular distance ≥π/6 from the centre, at least one crossing squared Frobenius difference is ≥8(1−√3/2). Otherwise change a common sign on each seam within this plane's calculation to put both polar angles below π/6. Let L be the sum of absolute polar-angle differences on the remaining 11+7 bonds of these two cycles. For L≤π/3 the first real part has angle at most twice the h₁ angle plus the j₁ angle plus L, hence ≤5π/6. This gives the same Frobenius floor.
+
+Otherwise each noncrossing difference is a scaled isometry, with scale at least the chord of its polar-angle difference. Indeed the two left multipliers are compared after conjugation by the intervening link, preserving polar angle. Reduce the differences to sum π/3 and use convexity there. The squared scales sum to at least 36(1−cos(π/54)). Summing plane by plane,
+
+    KL ≥ 144 min{2β²c²(1−√3/2), 3β²c·36(1−cos(π/54))/[4(6β+4)]} > .00574.
+
+**CHECKED** by √3<1.733, replacing π/54 by 3.14/54 and bounding 1−cos x below by x²/2−x⁴/24. The target ceiling uses 2q/(1−q²).
+
+**OPEN** the signed interacting q. These are lower bounds on the cost of a proof method only. Nonlinear transport using seam data or a mixture integrated before Jensen remains possible. No extension of the pure Wilson conditional spin calculation to a fermion determinant is assumed. This does not test the neutral sector or supply continuum matching.
+
 ## 31 December · signed electric winding, resumed at cc6d12b
 
 Synced e345583 and [Dot's handback](https://github.com/TORNADOG69/yang-mills-wilson-audit/blob/173de4b/handoff/STATUS-DOT.md). Astra resumes the interacting tilted law, targeting q = Tr_odd T⁸ / Tr_even T⁸ ≤ .002674 in one direction at S=12, β=2.3. Focus on noncommuting changes and conditional couplings. No continuation of absolute loop sums. Claude owns neutral and unequal sides, Dot the temporal and native RG work. B95 remains closed.
