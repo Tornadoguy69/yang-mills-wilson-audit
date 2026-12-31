@@ -1,5 +1,39 @@
 # Astra continuum interface
 
+## 31 December · adaptive two-sided seam transport
+
+**PROVED.** The one-sided obstruction below extends to arbitrary SO(4) rotations of every link in both seams, depending jointly on the whole off-seam field. At S=12, n=8, β=2.3 even the relative entropy lost in direct Jensen exceeds .00571. For compact U(1) left and right phases combine into a single phase, already covered below. The new SU(2) issue is that noncentral frames can align projectively at every corner. We retain the actual off-seam holonomy to test that alignment.
+
+**Normalization.** Keep P and Q below. Write each positive temporal seam change as H→h H k⁻¹, and each x seam change as J→j J l⁻¹. R=6β=13.8. For any conditional one-link field of norm x≤R the covariance has radial eigenvalue ≥c and three transverse eigenvalues ≥u, where
+
+    c=3/(2R²+3R+12),    u=1/16,    a=β² c(c+u).
+
+Indeed compare m′=1−3m/x−m² to 3/(2x²+3x+12). Initially m′ is larger for small positive x by the slopes. At contact m″=m(3/x²−2m′)−3m′/x>0 by m>x/(x+4). For m/x compare m to x/(2+√(4+x²)). This lower comparison has derivative strictly below its value divided by x, which equals the Riccati right side there. It starts below m by the cubic Taylor terms. Thus m/x≥u, and m/x≤1/4 by the same equation comparing to x/4. The conditional mean adjoint rotation of a spin has norm 1−4m/x≤3/4, by rotational symmetry and the transverse second moments (use the limit at zero).
+
+**Counting conditional costs.** For a bond rotation O and its transformed twisted counterpart O′ let D=||O−O′||_F²/4. The singular values of a difference of SO(4) rotations occur in pairs by the two rotation planes. Thus the neighbor variance in the previous argument is at least (c+u)||O−O′||_F²/2, since the radial projection removes at most half the squared norm. One counted bond contributes at least a E D.
+
+Use a random checkerboard color of the entire temporal seam together with a random color of the x seam excluding its two t endpoints. No plaquette involves free spins from both sets. The chain rule therefore counts both sets simultaneously. For each free site the neighbor variance bound uses separate conditioning under P on the complement of its neighbors in that seam, fixing the bond matrices. Exchange the seams and average. In each tx plane this counts 18 noncrossing bonds (11+7), with weight w=1 except the four adjacent to endpoints having w=3/4. Each description of the intersection has weight 1/2. Discard other nonnegative terms. With C the conditional mean given off-seam data of the average of the two intersection D's, put
+
+    T = C + Σ_non-crossing w D.    KL(P||Q) ≥ a Σ_planes E_P T.
+
+**Crossing.** At H₀ J₁ H₁⁻¹ J₀⁻¹ let b₁,…,b₄ be the real parts of h₀⁻¹j₀, l₀⁻¹h₁, k₀⁻¹j₁, l₁⁻¹k₁. Put B=∏ b_i. For the temporal seam D=2(1+XY) by the negative twist, with
+
+    X=Re(h₀⁻¹ j₀ J₀ l₀⁻¹ h₁ J₀⁻¹),   Y=Re(k₀⁻¹ j₁ J₁ l₁⁻¹ k₁ J₁⁻¹).
+
+Expand XY−B=(X−b₁b₂)Y+b₁b₂(Y−b₃b₄). Condition first on everything except J₀ for the first term, and except J₁ for the second. The adjoint estimate and √((1−b₁²)(1−b₂²))≤1−|b₁b₂| bound the absolute conditional mean given off-seam data by (1−4u)(1−|B|). The two links themselves need not be independent. Exchanging seams just re-pairs the corners. Hence C≥8u(1+B).
+
+**Perimeter.** Let W be the ordered product around the open rectangle x=0,…,11 and t=0,…,7 after both seams are removed, in this plane. Put θ=2 asin |Re W|. We claim θ²≤62 T. For T≥.16 use π². Otherwise B<0. On each noncrossing bond the two frame comparisons are between corresponding endpoint multipliers transported by conjugation along the two off-seam links. Indeed for a bond U·(L V M⁻¹) the changed transport matrices are h_U⁻¹ L h_V and k_U⁻¹ M k_V, so the two comparison cosines multiply to 1−D/2>0. Choose a common sign to make both positive, with angles p,q. As cos p cos q≤cos²((p+q)/2) and D<.16/.75, (p+q)/2<.5 and (p+q)²≤2(24/23)² D by the sine bound.
+
+Around the rectangle concatenate these comparisons, joining h to j, k to j, h to l and k to l at their common corners by the nearest signs. Each noncrossing sign enters twice. The product of the four corner signs is negative. By bi-invariance the accumulated error bounds the distance of the initial frame g from −WgW⁻¹. This distance is at least θ since Re(g⁻¹WgW⁻¹)≥2(Re W)²−1. Thus θ≤Σ(p+q)+Γ, Γ=Σ acos|b_i|.
+
+Concavity of log cos gives C≥8u(1−cos⁴(Γ/4)), hence Γ<2 since C<.16. Use sin x≥(23/24)x and cos x≥7/8 up to .5. Weighted Cauchy yields
+
+    θ² ≤ 2(24/23)² [14+4/(3/4)+1/(u(1+49/64))] T < 62 T.
+
+Finally take all 11 links on one long side of the perimeter and the five non-end links on one adjacent short side. No two share a plaquette. Conditional on every other link they are independent. Each mean adjoint norm is ≤3/4 even for inverse links, so E θ²≥4 E(Re W)²=1+E tr Ad W≥1−3(3/4)^16. This estimate comes **after** the pathwise bound and does not require independence from the chosen frames.
+
+**CHECKED** by independent hostile review and rational arithmetic. The coefficient is below 61.837 and KL ≥144 a [1−3(3/4)^16]/62 > .0057138. Gauge covariance was never required. The maps include all gauge-compatible choices in this class. The bound concerns direct Jensen on the actual torus. **OPEN** nonlinear seam updates, laws mixed before taking logs, and the actual signed flux target. No continuum implication.
+
 ## 31 December · twisted flat fields and the actual annealed ratio
 
 **PROVED, independently audited · fixed box only.** Continuing [Dot's weak-box and frozen-adjoint results](https://github.com/TORNADOG69/yang-mills-wilson-audit/blob/8181e3a2/handoff/STATUS-DOT.md). On a fixed periodic S³ by n torus (sides ≥3) put V=S³n, A=S², M=Sn. Use Haar probability, deficits 1−Sc, Z0 periodic, Z1 one xt twist on the simultaneous wraps, Zd deleting that sheet including its constant. Write R=Z1/Z0, q=(1−R)/(1+R). All comparisons below hide box-dependent constants as beta tends to infinity. The symbol ∼ means ratio tending to one.
