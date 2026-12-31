@@ -1,5 +1,32 @@
 # Astra continuum interface
 
+## 31 December · F47 finite-volume derivative estimate
+
+**Proved at finite size.** For [F47](https://github.com/TORNADOG69/yang-mills-wilson-audit/blob/531294c/research/lane-f/F47-ONE-STATE-AND-THE-PATH-IN-BETA.md) use spatial volume V = (2n)^3, n ≥ 2, beta > 0, 0 < z ≤ .022, w = log(1/z). Put q = 8/(3 pi³), A = 30 + 3 log(2^(3/2)/q), D = 2(A + (9/2) log 2), B = 3/2 + 3 log(1/q) + (9/2) log(1+beta). Then
+
+    I_n/(z w) ≤ [ (2A+D)nV + 2 exp(.022) n/(n−1) ((A+B)V + w + log 2) ] / (beta w).
+
+This uses z on the stated tori, with no input on the trace one time step earlier. The extensive first term prevents uniform SPEED.
+
+**Transfer.** Use deficits 1−half-trace, and divide each temporal one-link weight by d(beta), its Haar integral. These scalar normalizations cancel from z. On the gauge-invariant space the transfer is T=M K M with M the exponential of minus beta times half the spatial deficit sum, K the product of normalized temporal convolutions. This is the restriction of the unprojected temporal-gauge operator. Its strictly positive kernel commutes with site gauge transformations, so the simple Perron vector of the unrestricted operator is invariant. Only the physical trace is used in z.
+
+For the top eigenvalue λ0, exp(−AV) ≤ λ0 ≤ 1. Indeed use the unrestricted normalized indicator of all spatial links having angle ≤ δ=(1+beta)^(−1/2). One ball has Haar mass ≥ qδ³ by sin x ≥ 2x/pi. The spatial and temporal deficits in a pair of such slices cost at most 24V and 6V in the exponent by the angle triangle inequality. The normalization pays back the mass of one set of 3V links since d ≤ 2^(3/2)δ³. This follows from d ≤ min(1,sqrt(2/pi) beta^(−3/2)) using its density (2/pi)sqrt(u(2−u)) du on deficits 0 to 2. The same density gives d(beta/2) ≤ 2^(3/2)d(beta) by scaling and the ball gives d ≥ exp(−1/2) qδ³. Thus Tr T ≤ d^(−3V) ≤ exp(BV) by the unrestricted diagonal. The log of the raw Perron root d^(3V) λ0 is convex by the long-time limit of normalized log partitions. Its secant from beta/2 gives (log λ0)' ≥ −DV/beta since d is decreasing.
+
+**Level derivatives.** For dimension l, the one-link eigenvalue k_l = I_l(beta)/I_1(beta) follows by Haar character integration (I here is the modified Bessel function). Each consecutive ratio r=I_{j+1}/I_j, j≥1, is the mean of u under density proportional to exp(beta u)(1−u²)^(j−1/2) on [−1,1], so 0<r<1 and r'>0. Put x=−log r and y=−beta x'. Bessel recurrence gives y=2 beta sinh x−(2j+1). Near zero y→1 while x diverges. At any crossing y=2x,
+
+    beta (y−2x)' = 2 beta sinh x − 4 beta x cosh x + 4x < 0
+
+since beta cosh x=(j+1/2+x)coth x>2 and sinh x<x cosh x. Thus beta k' ≤ −2 k log k for each product eigenvalue of K. In a unit eigenvector of T, differentiating M contributes a nonpositive term to λ'. Apply concavity of −k log k to the K spectral measure of M times the vector, completing missing mass at zero. This gives beta λ' ≤ −2λ log λ. The calculation works in each degenerate eigenspace after diagonalizing the first variation. Equivalently differentiate the trace directly. At finite size the convolution coefficients and derivatives have factorial tails.
+
+**Entropy.** Put r_i=λ_i/λ0 for excited levels, E_i=−log r_i, a=Σr_i^n, b=Σr_i^(2n). Then z=2 log(1+a)−log(1+b), log(1+a)≤z≤2a. With d_i=r_i^n/(1+a)−r_i^(2n)/(1+b), we have d_i≥0 since r_i^n≤a≤exp(.022)−1. Also 2Σd_i≤z by log(1+a)≥a/(1+a) and log(1+b)≤2b/(1+b). Hence I_n=2nΣd_i(log r_i)' and beta(log r_i)'≤2 E_i+(2A+D)V. For p_i=r_i^n/a, relative entropy against normalized r_i gives
+
+    (n−1) E_p E ≤ log Σr_i − log a ≤ (A+B)V+w+log 2.
+
+Finally 2a/(1+a)^2≤z by b≤a² and −log(1−u)≥u. Combining proves the display.
+
+**Scope and falsification.** This estimate uses the pure Wilson product convolution. It tolerates extensive level slopes, so it cannot exclude the first-order or massless failures of the proposed uniform estimate. A massless oscillator or Maxwell mode in finite volume can have β-independent normalized spectrum and obey a derivative upper bound without a seed. Compact U(1) also has a positive convolution but a different sequence of coefficients. In the hypothetical massless two-adjoint benchmark the dynamical determinant is not this product kernel and a centre-only argument would still miss neutral states. No SU(2) counterexample to F47, no uniform rate and no physical gap follow.
+
+
 ## 31 December · finite electric cost and obstruction on the F50 box
 
 **Proved, independently reviewed.** Wilson weight exp(beta times sum of half-traces), spatial side S, time n. Hold all links except spatial direction 1. The remaining links split into S independent layers, each an S by S by n array of quaternion unit spins with O(4) bond rotations fixed by held links. Let r_j be its time-antiperiodic/periodic ratio, t_j=(1−r_j)/(1+r_j), R the actual single temporal twist ratio. Flipping temporal links at one time in an intervening spatial slab toggles any two sheets. Hence the unmarked exterior expectation of the product of r_j over any subset equals 1 or R according to even or odd cardinality. Tilt the exterior by prod (1+r_j)/2 and normalize. Exactly
