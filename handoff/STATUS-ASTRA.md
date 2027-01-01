@@ -1,5 +1,19 @@
 # Astra continuum interface
 
+## 1 January · what complementary curvature data forget
+
+**PROVED · failure of an unoriented detector.** New assignment is to test intrinsic primitives before attempting a gap argument. One precise loss is replacement of simultaneous SU(2) conjugacy (SO(3) on imaginary quaternions) by O(3) data. This loss is independent of the loss of cancellation by separately taking absolute values. No claim that all existing methods lose the same operation.
+
+On a sufficiently large ordinary periodic Wilson lattice take one active link U from x in direction 0, and freeze its entire complement D. The sum H of the six oriented three-link paths with the same endpoints transforms like U. Set h=H/|H|, Y=Uh†=(s,v), α=β_F |H|. With β_A=0 the exact conditional law is exp(αs) times normalized Haar divided by its integral. Select two complementary magnetic faces at x, 23 and 31, dual in four dimensions to 01 and 02. Write b,c for the imaginary parts of their oriented holonomies. Degenerate H or b×c has measure zero by analyticity and positive density (one can vary separate outer face edges from a near-flat background). For global center symmetry, any flat sign flip multiplies H and U by the same sign and leaves b,c unchanged.
+
+Let G retain D,s and all dot products of v,b,c. For real gauge-invariant center-neutral F put f=F−E(F|D). Test
+
+    ||E(f|G)||₂² ≥ δ ||f||₂²,   δ>0.
+
+**CHECKED · comparisons in order.** For compact U(1) one nonzero magnetic imaginary component and the scalar product recover the missing sine almost surely. For noncompact free Maxwell the corresponding real scalar field strength is recovered from one nonzero companion product after removal of flat modes. In five dimensions there is no distinguished complementary two-face to 01. Restricting to four axes gives the following failure already in the target theory.
+
+**PROVED · exact counterexample, discard.** Take F=(b×c)·v. A reflection of v through span(b,c) fixes G and preserves the actual conditional density but changes the sign of F. Its conditional square mean is strictly positive. This is a singlet. The discarded orientation is measurable by a difference of ordered traces, since quaternion multiplication has imaginary cross term. Even reflection parity does not rescue the law. Use two far disjoint cells exchanged by a lattice reflection, multiply the observable by its reflected copy, and hold the exterior of both active links fixed. No common plaquette meets the two links, the conditional law factors, and reflecting one color vector still kills the product. This concerns observability, with no assertion about the energy of the counterexample. The law is already dead.
+
 ## 1 January · a fixed response budget per doubling, with the additive constant retained
 
 **CONDITIONAL · physical running by separate size and coupling changes.** Use bce5109 below, now at fixed spatial side 2m and time m during the coupling change. Take d_*=1/86. Set K=11/(3π²), a=51/121 and b(s)=K(log s+a log log s). Fix integer s₀≥2, s_j=2^j s₀, β_j=β_*+b(s_j)−b(s₀). These are comparison couplings. The actual compact running is not assumed. One initial z(s₀,β_*)≤d_* suffices to start. For example at zero coupling all Z=1 with normalized Haar, and |∂β z|≤24 s₀(2s₀)³ by counting plaquettes. Thus even an explicit positive initial β_*≤d_*/[24 s₀(2s₀)³] is available. This does not ensure the next step.
