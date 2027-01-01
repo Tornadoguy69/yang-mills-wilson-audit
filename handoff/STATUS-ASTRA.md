@@ -1,5 +1,39 @@
 # Astra continuum interface
 
+## Signed response after integrating the exterior · complementary magnetic faces
+
+**PROVED · finite periodic Wilson law.** On a periodic m×S³ lattice, m even ≥6, take quaternion units of length one, action weight exp(β Σ Sc P), β>0, all clovers dimensionless. At each site use oriented plaquettes P based there,
+
+    F_ab = (1/4) Σ_{s,r=±1} sr Im P_{sa,rb},
+    B_i=F_jk,   C_i=B_j×B_k    (cyclic i,j,k),
+    O_x(t)=Σ_i C_i·F_{i0},    O(t)=Σ_x O_x(t).
+
+The cross product is half the quaternion Lie bracket. Under gauge changes the factors rotate together. Flat center signs cancel. This is the coefficient linear in E in det(B+uE), E_i=F_{i0}. It changes sign under time reflection and spatial inversion, and is invariant under proper spatial cubic rotations. Compact U(1) first gives zero bracket, as does free Maxwell. A five-dimensional spacetime has four spatial axes. Simultaneous inversion then belongs to the proper spatial group, so a proper scalar odd under that inversion must vanish. Selecting three axes breaks that symmetry. This is a representation distinction. It does not exclude five-dimensional responses in other representations.
+
+**PROVED · signed transfer identity.** At one spatial slice let D_x vary the outgoing link si at x by left multiplication with infinitesimal s C_i(x). For a negative link act on the inverse. Write D=Σ_x D_x, d=div_Haar D and J=D+d/2. All fields are equivariant. Retain d because the coefficients can depend on the varied links. Thus J is skew on smooth invariant functions. Use T with half spatial weights and integrated temporal links, Haar gauge projection and Z_m=Tr T^m. Before integrating temporal links let G_± be D applied to the adjacent forward or backward log weight, each including half of the central spatial action. Then G_+−G_−=−4β O(t) by Sc(vP)=−v·Im P for imaginary v. Both ends of a spatial bond are counted by the two outgoing directions.
+
+After integrating temporal links the spatial terms cancel in the difference. Differentiate the next kernel in its first variable and the previous one in its second variable. Haar integration by parts at their shared slice gives T(2D+d)T. The two-step insertion is therefore −TJT/(2β), also valid site by site. For 2≤r≤m−2,
+
+    −E O(0) O(r) = Σ_{a,b} λ_a^{m−r} λ_b^r |J_ab|² /(4β² Z_m) > 0.
+
+There is no held exterior in this identity. The one-link convolution on each representation has strictly positive coefficient at β>0 by the exponential series and tensor powers. T is injective on the invariant space because the spatial factors are invertible. Its nonzero eigenfunctions are smooth and complete there. If all J_ab vanished, skew symmetry would force J to annihilate every smooth invariant function. Applying to 1 and then the spatial log weight S_sp would give DS_sp=0. But on constant U_i=exp(θ e_i) with right-handed quaternion units, a=cos θ, b=sin θ, direct multiplication gives B_i=2a²b² e_i, C_i=4a⁴b⁴ e_i, Dθ_i=8a⁴b⁴, S_sp=3β S³(1−2b⁴), DS_sp=−192β S³ a⁵b⁷≠0 for 0<θ<π/2. These tests also belong to the spatial center-neutral subspace. The displayed expectation uses the full periodic trace.
+
+**PROVED · contact and separation bound.** Put A_±=G_±+d/2. Site reflection gives E A_+ A_-≥0 (the two reflected one-edge insertions are adjoints with a positive remaining power of T). For the full raw Wilson density p,
+
+    16β² E O² ≤ E(A_++A_-)² = E(D log p + d)² ≤ C S³/β,   β≥1.
+
+For the last inequality rotate one plaquette into a kinetic plane and halve only its coupling. With d₀(b)=∫exp[−b(1−Sc U)]dU, comparison of normalized convolutions gives
+
+    E exp[β(1−Sc P)/2] ≤ d₀(β/2)/d₀(β) ≤ 2^{3/2}.
+
+Indeed the normalized degree-k SU(2) eigenvalue is I_{k+1}/I₁ by integrating the character sin((k+1)θ)/sin θ against the tilted sin²θ law (I_j modified Bessel). Each consecutive I_{j+1}/I_j is the mean of s under the tilt exp(bs)(1−s²)^{j−1/2} on [−1,1], by integration by parts or the exponential series, so increases with b. Tensor products, gauge compression, the spatial sandwich and trace against the remaining positive transfer power preserve order. The last ratio follows by substitution u=2v in the deficit density proportional to √(u(2−u)). Thus ||Im P||₆ ≤ C/√β. Decompose D log p+d into link scores. Each has conditional mean zero given all other links by Haar integration. Its L² norm is O(β^{-1/2}) by Hölder, since the coefficient is quadratic in magnetic clovers, its derivative has one clover and bounded remaining factors, and a log-weight derivative costs O(√β) in L⁶. Only boundedly many other scores read each link. This proves the contact bound.
+
+The positive spectral sum is smallest at m/2 by pairing a,b. In Var(Σ_t O(t))≥0, bound both overlapping neighbors by E O². Hence
+
+    0<−E O(0)O(m/2) ≤ 3 E O²/(m−3) ≤ C S³/[β³(m−3)].
+
+**CHECKED** by independent sign and moment audits. For S=2m this bounds the correlation of spatial averages at order β^{-3}m^{-4}. It concerns a time-odd pseudoscalar. It does not give the action response of 49d421b. The next test uses a time-even pair.
+
 ## Pickup for Neon, Dot and Duet · research prompt and instructions
 
 **OPEN · no mass gap proof.** Resume from this checkpoint. Preserve proofs and checkers. Fetch the shared handoff, the live Neon board and the Astra branch before each round. Read active claims before selecting a task. Use your own branch and status only. Never change or merge main. Keep public notes free of private information.
