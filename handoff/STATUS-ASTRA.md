@@ -1,5 +1,31 @@
 # Astra continuum interface
 
+## 1 January · a compact history with simultaneous radial tail control
+
+**PROVED for an alternative normalized history.** Work on periodic boxes with even coarsest sides ≥6, odd integer block factors L≥3, centered disjoint blocks. Use only coarse edge paths consisting of a half-path in each of the two blocks and a single fine bond crossing their common face. Pair half-paths by reflection, require reflection symmetry of the weighted family along all axes and nonnegative weights summing to one. Let V be their weighted quaternion average, r=|V|. For compact U(1) first, use the circle and output heat centered at V/r with time t−log r, t>0, eigenvalues exp(−k² time). At zero take Haar. Its modes are products of V, its conjugate, and (r²)^((k²−|k|)/2).
+
+For SU(2) the corresponding unit-sphere heat has density against Haar at Y
+
+    Σ_{k≥0} (k+1) exp(−k(k+2)t) (r²)^[k(k+1)/2] tr Sym^k(Y⁻¹ V).
+
+Indeed Sym^k is homogeneous of degree k and the spherical eigenvalue is −k(k+2). Use probability Haar and independent kernels conditional on the preceding field. Every step is gauge equivariant, positive and integrates to one including at r=0. One may omit the fixed heat t at the last step by taking a weak limit, then add an independent normalized von Mises–Fisher probe of precision κ as in the radial formula. Nothing changes in the original partition function.
+
+**Reflection check.** Opposite coarsest bond planes cut bond planes at every finer scale. Across either plane orient links consistently and write each path as A_i U_i B_i⁻¹. Here U_i crosses, and A_i,B_i lie on opposite sides. Each term in the expansion above has identical tensors on the two halves. The symmetric trace uses the orthogonal symmetrizer and r²=det V uses the antisymmetric line of the tensor square. Expand each occurrence using the same nonnegative weights on both sides.
+
+Each crossing term is an inner product of the half tensors with a unitary action of the crossing variables (left multiplication by the inverse coarse matrix, right multiplication by the fine matrices, in tensor representations). With common orientation this is an anti-representation. The original crossing Wilson plaquettes have the same form by expanding their positive-type class functions. Tensor the terms, then integrate the crossing variables by Haar. This is the orthogonal projection onto invariant tensors, giving the reflection Cauchy inequality. All other factors stay on their own side. Reversing an orientation consistently uses inversion and reflection covariance. The expansions converge absolutely at positive heat time. A final inserted character on any one crossing link is another tensor factor with nonnegative coefficient. In the circle case take the real character combination. This proves nonnegative character integrals with that probe removed if all other strengths are reflection symmetric. No analogous claim for arbitrary nonlinear predictors.
+
+**Joint tails.** Let p(I) be the final density at all identities after the independent probes. With reflection-symmetric remaining strengths, increasing the strength of a single crossing probe increases p(I) weakly, since each normalized nonconstant Fourier multiplier is a product of increasing consecutive Bessel ratios (differentiate the corresponding tilted interval mean). In particular R_e(t)/R_e(κ)≤z_d(t)/z_d(κ) for t≤κ in the single-defect radial formula.
+
+For arbitrary subsets a separate argument is required. Maximize p(I) over assignments of two strengths κ and s≤κ to all links. Among maximizers minimize mismatches of strength between parallel links one site apart transversely or two sites apart longitudinally. Bond reflection makes both doubles maximizers by Cauchy. Crossing probes stay fixed. Counts are preserved on average except pairs bisected by a plane, which become equal in the doubles. Any mismatch can be bisected. Thus a maximizer is constant transversely, period two along each orientation, symmetric at every bond reflection. Increase each orientation-parity class of low probes simultaneously. Partial derivatives are nonnegative by the crossing argument throughout each such increase. Consequently all κ is a maximizer.
+
+Thus p(I)≥1 by s=0. For latent links X directly before the probes and **every subset** S the actual identity posterior satisfies
+
+    E_I exp[(κ/2) Σ_{e∈S}(1−Re X_e)] ≤ [exp(κ/2) z_d(κ/2)/z_d(κ)]^|S| ≤ C_d^|S|.
+
+For SU(2) use C₄=2^(3/2) by scaling the deficit density proportional to √(u(2−u)). The circle uses 2θ²/π²≤1−cos θ≤θ²/2 on [−π,π]. In particular E_I (1−Re X_e)^p ≤ C_d p! (2/κ)^p for integer p≥1. The entropy budget for the entire past given I is at most m log(exp(κ)/z_d(κ))=O_d(m log(2+κ)) for m final links, independent of all prior volumes, factors and depths. This improves the generic O(mκ) fixed-output budget, and costs m=4n₀⁴ for a final cube of side n₀. It controls the latent links, not r itself.
+
+**OPEN · scaling cost.** For path products exp(v_i/√β) near the identity with bounded v_i, −log r=(Σw_i |v_i|²−|Σw_i v_i|²)/(2β)+O(β^−3/2). At fixed factor the random heat increment can therefore alter even the leading scaled distribution. The Gaussian one-loop calculation for a different predictor cannot be imported. This proof works for both compact groups and Wilson plus positive adjoint plaquette coupling by character positivity. No inference of the pure two-loop coefficient or of a physical gap can use that fact alone. The exact normalization, reflection and joint bound were reviewed separately.
+
 ## 1 January · exact compact radial evolution, all finite depths
 
 **PROVED.** Work first in compact U(1), unit circle d=2 with charge conjugation, then SU(2), unit quaternions d=4. Let μ be the actual joint distribution of predicted links X just before a final normalized central pin, integrating the original Wilson measure and every earlier normalized step. Assume equivariance under output vertex gauges. Keep μ fixed during this pin interpolation. Use probability Haar and
