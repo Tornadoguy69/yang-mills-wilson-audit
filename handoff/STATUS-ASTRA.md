@@ -1,5 +1,56 @@
 # Astra continuum interface
 
+## 1 January · a signed conditional response from two magnetic directions
+
+**PROVED locally, discarded as a four-dimensional discriminator.** Use the fundamental Wilson law and D,H,h,α,b,c of 6fb38a0 below. Orthonormalize b,c in this order and complete by their oriented cross product. In that frame write Uh†=(s,x,y,z). Let X,Y be derivatives by left multiplication by exp(t i), exp(t j) in the first two color directions, with quaternion units of length one. The fields, applied to singlets, transform covariantly with the chosen frames, and their scalar outputs are invariant. They sample two directions even though the fiber is three-dimensional. The missing oriented response is reached by their commutator. The following inequality holds for every smooth scalar f with the exterior fixed, uniformly for all α≥0,
+
+    Var(f | D) ≤ 400 E[ |Xf|² + |Yf|² | D ].
+
+For a set I of active links with no shared plaquette, frames fixed by the exterior, the same constant holds with the sum of the link energies and conditioning on I's exterior. The pure-gauge factorization is used here. Conditional probability is a product, and expansion into product mean-zero components counts each nonconstant term at least once in the sum of link variances.
+
+For the exact signed pairing, let L be the nonnegative operator of this conditional quadratic form (closure from smooth functions), and f°,g° conditional mean subtractions. Then
+
+    Cov_I(f,g) = Σ_{e∈I, A=X,Y} E_I[(A_e f) (A_e L⁻¹g°)].
+
+This follows from the form equation on the mean-zero space, where the inverse has norm ≤400. Use real functions. This retains the sign between two neutral observables. The upper bound does not force any nonzero pairing. All statements are conditional identities on the real Wilson measure, with no claim of novelty for the underlying mathematical tools.
+
+**PROVED · disk calculation.** Write r²=x²+y²=1−s²−z², φ=arg(x+iy). Normalized conditional Haar with tilt is proportional to exp(αs) ds dz dφ on the unit disk times circle. The field components in (s,x,y,z) order are (−x,s,−z,y) and (−y,z,s,−x). For Fourier mode g(s,z) exp(i m φ), direct substitution gives energy
+
+    Q=E r² |Dg|²,    D=(∂s+i m z/r², ∂z−i m s/r²).
+
+Here E integrates against the normalized tilted disk law. The modes are orthogonal in norm and form. For m=0 put s=tanh u and t=z/√(1−s²). Conditional t is uniform on [−1,1]. Write H₀(u) for the mean on |t|≤1/2, and M for the full conditional mean. The Legendre bound E Var_t(g)≤Q/2 follows by expanding in Legendre polynomials (the first positive eigenvalue for −∂t(1−t²)∂t is 2, polynomials are dense). Also E|M−H₀|²≤Q/2 by Cauchy with 2·1_{|t|≤1/2}−1. On the trimmed region |∂u g|²≤(4/3)r²|∇g|² since the coordinate velocity has square ≤1−s². Thus E|H₀′|²≤8Q/3.
+
+The u density ρ is proportional to exp(α tanh u) sech³u, with mode p given by α=3 sinh p cosh p. Direct differentiation for l≥0 gives
+
+    ±(log ρ)′(p±l)=−3 cosh(2p±l) sinh l / cosh²(p±l) ≤ −3 tanh l.
+
+Use log convexity of cosh. Each outward tail divided by its endpoint density is ≤∫₀^∞ sech³ l dl=π/4, by integrating the bound starting at any outward distance. On each side integrate the derivative of |H₀−H₀(p)|² against the tail and use Cauchy. Thus Var H₀≤(π²/4) E|H₀′|². Total variance and Var M≤2 Var H₀+2 E|M−H₀|² give
+
+    Var g ≤ (3/2+4π²/3) Q <15 Q     (Q>0, m=0).
+
+For m≠0 normalize E|g|²=1. Put a=(1+αr²)⁻¹, w=r⁴a. The exact signed commutator [D_s,D_z]=−2i m/r⁴ gives
+
+    2 |m| E[a|g|²] ≤ Q+5√Q.
+
+Indeed integrate the commutator against w times the conjugate of g. The two gradient products cost Q since w≤r². The derivative of the weighted multiplier costs ≤5√Q by |∇w+αw e_s|≤5r². Boundary terms vanish by the r⁴ factor and smooth Fourier behavior g=O(r^|m|) with derivatives O(r^{|m|−2}). The mode-zero estimate on |g| gives δ=Var |g|≤15Q since |∇|g||≤|Dg|, by regularization at zero. Haar integration of the derivatives of x exp(αs) along X and y exp(αs) along Y gives α E r²=2 E s≤2. Thus E a≥1/3 by Jensen. By the triangle inequality
+
+    √E[a|g|²] ≥ √((1−δ)/3)−√δ.
+
+For Q≤1/400 the right side is >.566−.194=.372, so the left side of the commutator inequality exceeds 2(.372)²>.2525, impossible. Fourier summation proves the assertion.
+
+**CHECKED** by independent adversarial review. Rational replay of 720 chart identities with (s,x,y,z)=(2−d,2i,2j,2k)/d, d=1+i²+j²+k², integers −4,…,4 excluding i=j=0. For angular velocities P=(−xz−ys)/r², R=(xs−yz)/r², checked −xP−yR=z, yP−xR=−s and P²+R²=(s²+z²)/r². Also checked the inequalities in the constant using π<22/7.
+
+**CHECKED · ordered falsification.**
+
+1. Compact U(1) has no two independent color axes or bracket. Local coercivity alone is nondiagnostic. Even one derivative on its circle with density exp(α cos θ) has a uniform variance bound by anchoring at zero and Cauchy on each half-circle, using decreasing density outward (constant π² suffices).
+2. Free Maxwell has one real color per link. In a three-copy linearization the corresponding two constant derivatives annihilate the third coordinate, with positive variance. There is no commutator term.
+3. Five-dimensional SU(2) is decisive. Select any four axes containing the active link, or average the estimates over choices. The same local proof holds verbatim with eight staples and the same constant. Thus the four-dimensional dual faces merely selected a frame. Discard the claim that this mechanism distinguishes four-dimensional infrared physics, independently of the phase of the five-dimensional theory.
+4. A mixed action can break even the uniform local theorem. Freeze all staples equal. The one-link law has density proportional to exp(6β_F s+2β_A(4s²−1)). At fixed finite β_F and β_A→∞ both poles retain positive limiting weights. A smooth odd function of s equal to ±1 outside |s|<1/2 has positive limiting variance and exponentially small derivative energy, for any orthonormal frame. The flat exterior has degenerate magnetic frame, but the strict violation persists for nearby generic exteriors of positive measure at each sufficiently large finite β_A by continuity and the bound by the full gradient.
+5. With two massless adjoint Dirac fermions the integrated determinant spoils the conditional product and the one-link exponential law. The argument says nothing about their hypothesized infrared behavior.
+6. No complex coupling or analytic continuation is used. A real-axis local inequality cannot exclude a bulk transition by itself. No assumption on SU(5) is required.
+
+**PROVED obstruction even in pure SU(2).** For f=z in the oriented frame (the third imaginary coordinate, unrelated to the partition ratio), Xf=y and Yf=−x. The exact conditional energy is twice its variance at every α by isotropy. Thus no coefficient tending to zero in place of 400 at large α can work for this class. No global coercivity or physical decay follows. **OPEN** is a genuinely four-dimensional operation controlling the signed response after the exterior is integrated. Another choice of two axes cannot do this by the argument above.
+
 ## 1 January · what complementary curvature data forget
 
 **PROVED · failure of an unoriented detector.** New assignment is to test intrinsic primitives before attempting a gap argument. One precise loss is replacement of simultaneous SU(2) conjugacy (SO(3) on imaginary quaternions) by O(3) data. This loss is independent of the loss of cancellation by separately taking absolute values. No claim that all existing methods lose the same operation.
