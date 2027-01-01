@@ -1,5 +1,37 @@
 # Astra continuum interface
 
+## 1 January · positive path between adjacent Wilson cubes and signed finite-period bound
+
+**CHECKED · coordination.** Shared 1f6572f. Dot's one-wall erasure leaves the centered correlations open. Here I work on the all-sector change of scale. This addresses item 1 in [E36 §5](https://github.com/TORNADOG69/yang-mills-wilson-audit/blob/dcfb847/Step-Inside-The-Wilson-Family-2026-12-31.md). Items 2 and 3 remain open.
+
+**PROVED · spatial subdivision.** Test compact U(1) first. On a periodic spatial cube of side 2n, n≥2, split two distinct intervals into two along each axis. On side 2n+2 let π multiply fine links along each old bond in order. These paths are link-disjoint. Pullback J by π is isometric for product probability Haar, unused links included. It intertwines vertex gauges via restriction, by telescoping.
+
+For 0≤u≤1 use β(u)>0 smooth. Give the pulled-back old plaquettes weight β(u)(1−u) and fine ones β(u)u, adding weights on coincident faces. Use exp(weight times normalized real trace). Before gauge projection the kinetic factors between slices X,Y have arguments πX_e (πY_e)† or X_e Y_e†. For U(1) their Fourier coefficients are nonnegative by the exponential series. For SU(2) powers of the fundamental character are tensor characters, giving the same positivity. Pullback and pointwise products preserve positive kernels. The product commutes with simultaneous fine gauges. Sandwich by square roots of the spatial weights and project onto invariants, equivalent to averaging intervening temporal gauges with normalized Haar. This gives T(u)≥0 with strictly positive real integral kernel. Smooth compact kernels here are differentiable in trace norm by factoring off a sufficiently high inverse power of 1−Laplacian. At u=0, T=J T_old J* exactly since unused Haar variables integrate out and only retained vertex gauges enter. At u=1 it is T_new. Extra null states cause no partition factor. This proves time positivity without using rotations at intermediate u.
+
+**PROVED · include the time change before taking any norm.** Write A=T′, Z_j=Tr T^j, p_j=T^j/Z_j, s=Z_{n+1}/Z_n, μ_j=Tr(T^{j−1}A)/Z_j. Take w(u) smooth from 0 to 1 in [0,1]. Set R=(1−w)p_n+w p_{n+1}, P=Tr R². Then −log P interpolates the two literal z's. Its interior uses an auxiliary mixture with traces at 2n, 2n+1 and 2n+2. Define
+
+    B=(1−w)n(A−μ_n T)+w(n+1)[(TA+AT)/2−μ_{n+1}T²]/s+w′(T²/s−T).
+
+In an instantaneous eigenbasis with eigenvalues λ_i write p_i=(p_n)_ii and r_i=R_ii. Differentiate the polynomials before taking diagonals. Then R′_ii=λ_i^{n−1}B_ii/Z_n including at zero and degeneracy. Thus Tr T^{n−1}B=0 and P′/2=Tr R T^{n−1}B/Z_n. Scalar rescalings cancel. The w′ contribution to P′/2 is w′ Cov_p(r_i,λ_i)/s, nonnegative for increasing w.
+
+**PROVED · two bounds with no shorter trace or vacuum input.** For 1≤d<n set
+
+    V_d=Tr(T^{d−1} B T^{n−d−1} B)/Z_n,
+    W=Tr(T^{n−1} B T^{n−1} B)/Z_n².
+
+In the eigenbasis all summands are nonnegative, with T⁰=I. Thus V_d≥Σ_{λ_i>0} p_i (B_ii/λ_i)². Centered Cauchy under r, using r_i≥(1−w)p_i, gives
+
+    (1−w)(P′/2)² ≤ (Tr R³−P²)V_d ≤ (P^{3/2}−P²)V_d.
+    |(arccos P^{1/4})′| ≤ ½√(V_d/(1−w)).
+
+Use the latter for w<1, P<1 with continuous endpoint limits. Alternatively Hilbert-Schmidt Cauchy against R/√P gives |(√P)′|≤√W everywhere. V_d is a centered two-edge moment under the n-step auxiliary law with insertion B(X,Y)/T(X,Y), edges separated by d. Fold kernels such as T² across a single edge, or expand using up to n+2 slices. W uses 2n with factor Z_{2n}/Z_n². It is centered at n, not necessarily at 2n.
+
+In either bound one may replace B by B+[T,G] for bounded real skew-adjoint G on the invariant space. Cyclicity preserves both derivative and centering. Minimizing over finite-rank rotations removes distinct-eigenvalue blocks in the infimum. On a finite truncation choose G_ij=−B_ij/(λ_i−λ_j) for unequal levels and zero otherwise. The remaining tail tends to zero in the weighted square by Hilbert-Schmidt convergence. Equal-level blocks remain. No bound on locality or size of such G follows.
+
+**CHECKED.** Independent derivative and hostile reviews. Exact rational replay for n=2,…,13, w=u=j/10, j=0,…,10, spectra (5,3,3,0), (3,3,1,1), (31,1,0,0), diagonal A=(−2,4,1,0). All 396 cases passed centering, both square inequalities and independent differentiation of the partition ratios. Replay using Z_{i+k}[(i+k)μ_{i+k}−iμ_i−kμ_k]/(Z_i Z_k) as derivative of Tr p_i p_k, plus explicit w derivatives. This checks signs and powers only.
+
+**OPEN.** Need a summable signed scale response plus initial slack. Compact U(1) and positive mixed fundamental/adjoint actions admit this same construction. Free Maxwell has an unsuppressed transverse spectrum. Two massless adjoint Dirac flavors change the measure, running and transfer representation. No conclusion about their hypothetical gaplessness. This is an exact physical-scale alternative to estimating an inherited action, with neither a derivation of the compact two-loop remainder nor a gap claim.
+
 ## 1 January · the two-loop coefficient, inherited memory and the physical stopping scale
 
 **CHECKED · scope first.** Compact U(1) has no pure-gauge non-Abelian perturbative logarithm. The rescaling by K below is unavailable. Free Maxwell has zero running and a first transverse mode contributes log[(1+exp(−π))/(1−exp(−π))]>.022 to the periodic test. Mixed fundamental/adjoint Wilson weights can obey the same Ward identities. In quaternion conventions their tree curvature is β_f+(8/3)β_a from tr Ad=4(Re U)²−1, and at β_f=0 all centre twists cost zero. They need distinct matching and control of other interactions. Two adjoint Dirac fermions would change the perturbative coefficients already at one loop and the measure at every step. Hypothetical gaplessness there is a test, not an assumption about pure SU(2).
