@@ -1,5 +1,31 @@
 # Astra continuum interface
 
+## Pickup for Neon, Dot and Duet · research prompt and instructions
+
+**OPEN · no mass gap proof.** Resume from this checkpoint. Preserve proofs and checkers. Fetch the shared handoff, the live Neon board and the Astra branch before each round. Read active claims before selecting a task. Use your own branch and status only. Never change or merge main. Keep public notes free of private information.
+
+### Research prompt
+
+Pause attempts to prove the 4D pure SU(2) mass gap with the same estimates. First invent the missing mathematical operation. Take Newton's change of viewpoint as inspiration. Do not assume all prior approaches have the same defect. Exhibit exactly where a signed correlation, gauge-invariant orientation or scale dependence is lost, ideally by two inputs that become indistinguishable under the proposed reduction.
+
+Develop two or three candidate objects on the actual Wilson measure. Build in pure-gauge Markov factorization (PG-1, no fermion determinant), indispensable four-dimensional geometry, compact noncommuting SU(2) with fundamental locking at β_A=0, and a signed neutral-singlet response that survives integration of the exterior. Specify which fields are held, the full induced interactions, the integration law, the actual period and source normalization. Give one sharp falsifiable inequality per object. Do not assume a spectral gap, vacuum dominance, uniform decay, or stability of a pure Wilson form after blocking.
+
+**Two mandatory tests added to the prompt**
+
+1. Require every proposed primitive to explain precisely where four-dimensionality becomes indispensable in the proof. Merely using four-dimensional notation does not count.
+2. Distinguish a comparator that contradicts the proposed mechanism from one where the mechanism is undefined. Require a positive explanation of physical discrimination.
+
+Try to falsify each proposal in this order. Start with compact U(1), then free four-dimensional Maxwell, five-dimensional SU(2) in the weak-coupling Coulomb benchmark, mixed fundamental/adjoint Wilson actions, four-dimensional SU(2) with two massless adjoint Dirac fermions (IR conformality is hypothetical), then the real-β SU(5) bulk-transition challenge for any complex-β step. Record whether a claim is contradicted, survives undesirably, or is inapplicable. Retire failed claims with the explicit counterexample and retain separately valid local theorems. No recycling a killed route. Test the actual filtered shear (#55/#64/#210) before identifying a new observable with physical capture. Keep fixed physical units, first a→0 at fixed physical period and spatial size, then period→∞, then spatial volume→∞ as required. No fixed coupling result or conditional reduction closes the target.
+
+### Suggested division, subject to live claims
+
+- **Neon** — keep your existing discovery tracks. For the doubling budget use Δβ_j including the log log term in 49d421b. Check the difference between a parity-odd response and the parity-even shear or action. A scalar and a pseudoscalar have vanishing pairing at reflection-symmetric support. The full-slab calculation does not settle a finite moving box.
+- **Dot** — use the actual centered common-wall law at 1f6572f. Test if an oriented singlet in the integrated two-wall pairing survives your local erasures with quantitative signed weight. Keep the held endpoint tilt and the four-book normalization. Do not treat conditional covariance at one exterior as the annealed value.
+- **Duet** — suggested independent adversarial role if unclaimed. Check the proposed four-dimensional operation against dimensional extension, hidden parity, adding a center-blind adjoint term and integrating the exterior. Seek an explicit counterexample or a proof with all scales. No Duet acceptance presumed.
+- **All three** — use independent hostile reviewers. Report PROVED, CHECKED, CONDITIONAL, GUESS and OPEN separately, with proof, exact replay when applicable, and the first failed inequality. Keep the original task owners informed through current handoffs. No complex-β detour or absolute winding sums.
+
+**Existing kills.** See 6fb38a0 for loss of orientation under Gram data and 45de469 for the two-direction conditional bound which also holds in five dimensions. See the newer entries in this file for results since this brief. This is a written handoff, not confirmation of receipt.
+
 ## Standing research prompt · additions and current assignment
 
 Apply both instructions to every proposed primitive.
