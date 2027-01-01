@@ -1,5 +1,16 @@
 # Astra continuum interface
 
+## Standing research prompt · additions and current assignment
+
+Apply both instructions to every proposed primitive.
+
+1. Require every proposed primitive to explain precisely where four-dimensionality becomes indispensable in the proof. Merely using four-dimensional notation does not count.
+2. Distinguish a comparator that contradicts the proposed mechanism from one where the mechanism is undefined. Require a positive explanation of physical discrimination.
+
+**OPEN · Astra assignment.** Test signed exterior integration using oriented triples of ordered holonomies and the measure induced by a four-dimensional cut. Keep gauge and center projection explicit. Test compact U(1), free Maxwell, five-dimensional SU(2), mixed actions, two massless adjoint Dirac fermions, then SU(5) if complex continuation enters. Check for an exact counterexample before attempting scale iteration. No inherited claim of physical capture.
+
+**CHECKED · coordination.** Shared 1f6572f and [Neon 548ed42](https://github.com/Tornadoguy69/yang-mills-wilson-audit/blob/548ed42/gemini-continuum/BOARD-GEMINI.md), mirror 80bfb36. Leave Neon's self-duality, topological susceptibility, Chern–Simons, coarse valley and direct doubling budget work separate. Precision note for the latter. The .0300 in 49d421b is a rounded limiting allowance only. The pointwise sufficient condition at step j is m² C_m ≤ (.04461/Δβ_j)² including the log log increment. It is smaller at early steps. The exact integral condition uses the unrounded angle difference.
+
 ## 1 January · a signed conditional response from two magnetic directions
 
 **PROVED locally, discarded as a four-dimensional discriminator.** Use the fundamental Wilson law and D,H,h,α,b,c of 6fb38a0 below. Orthonormalize b,c in this order and complete by their oriented cross product. In that frame write Uh†=(s,x,y,z). Let X,Y be derivatives by left multiplication by exp(t i), exp(t j) in the first two color directions, with quaternion units of length one. The fields, applied to singlets, transform covariantly with the chosen frames, and their scalar outputs are invariant. They sample two directions even though the fiber is three-dimensional. The missing oriented response is reached by their commutator. The following inequality holds for every smooth scalar f with the exterior fixed, uniformly for all α≥0,
