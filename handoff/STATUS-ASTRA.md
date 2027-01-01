@@ -1,5 +1,58 @@
 # Astra continuum interface
 
+## 1 January · the two-loop coefficient, inherited memory and the physical stopping scale
+
+**CHECKED · scope first.** Compact U(1) has no pure-gauge non-Abelian perturbative logarithm. The rescaling by K below is unavailable. Free Maxwell has zero running and a first transverse mode contributes log[(1+exp(−π))/(1−exp(−π))]>.022 to the periodic test. Mixed fundamental/adjoint Wilson weights can obey the same Ward identities. In quaternion conventions their tree curvature is β_f+(8/3)β_a from tr Ad=4(Re U)²−1, and at β_f=0 all centre twists cost zero. They need distinct matching and control of other interactions. Two adjoint Dirac fermions would change the perturbative coefficients already at one loop and the measure at every step. Hypothetical gaplessness there is a test, not an assumption about pure SU(2).
+
+**CHECKED · perturbative Wilson coefficient only.** For B=4/g²=1/(πα), match standard pure Wilson to the infinite-volume modified minimal subtraction scheme at μ=s/a_lat, fixed s>0. [Lüscher and Weisz, equations (2.1)–(2.5)](https://arxiv.org/pdf/hep-lat/9502001) give the perturbative coefficients using nonzero external momentum. Invert α′=α+d₁α²+d₂α³. The log squared cancels since the inverse coefficient uses d₁²−d₂. For SU(2),
+
+    B′= B+K log s+c₀+(D log s+c₁)/B+O_s(B⁻²),
+    K=11/(3π²), D=17/(3π⁴), a=D/K²=51/121,
+    c₀=1/4−2k₁/π ≈ −1.109647994,
+    c₁=−3/32−(k₂+4k₃)/π² ≈ −.890041794.
+
+Here k_i use the paper's numerical integrals. Comparing s=1/L against s=1 gives the infrared increment −K h−D h/B for h=log L through this order. Equivalently K=8b₀ and D=32b₁ for μ dg/dμ=−b₀g³−b₁g⁵+… . The [Schrödinger functional calculation](https://arxiv.org/pdf/hep-lat/9502021) concerns a different finite-volume definition. Neither result bounds the remainder for s tending to zero or the actual inherited compact scheme.
+
+**PROVED algebra · what must be computed.** Suppose b is a marginal stiffness, u the entire residual vector in specified normed spaces, and along a weak interval of J steps
+
+    b_{j+1}=b_j−K h_j−d_j/b_j+ℓ_j u_j+r_j,
+    u_{j+1}=A_j u_j+f_j/b_j+g_j.
+
+If products A_{k−1}…A_j have norm ≤Cρ^(k−j), ρ<1, and ℓ_j,f_j are bounded, define L_J=0 and L_j=ℓ_j+L_{j+1} A_j. Then ||L_j||≤C sup||ℓ||/(1−ρ). The corrected v_j=b_j+L_j u_j satisfies exactly
+
+    v_{j+1}−v_j=−K h_j−(d_j−L_{j+1}f_j)/b_j+r_j+L_{j+1}g_j.
+
+Thus even a stable connected insertion of order 1/b changes the logarithm of the logarithm. For scalar A=ρ and ℓ=f=1 the shift is −(1−ρ^(J−j−1))/(1−ρ). Dropping inherited means gives the wrong divergent term. This is an algebraic example, not a Wilson counterexample.
+
+**CONDITIONAL · sufficient estimates.** Keep b≥B_* large, h_j∈[h_min,H] with h_min>0, and suppose b decreases by at least c h_j. It suffices to bound every partial sum of d_j−L_{j+1}f_j−D h_j by M and Σ(|r_j|+||g_j||) by G, with ||u₀|| bounded. Indeed Abel gives at most 2M/B_* in the weighted partial sums. The residual vector is bounded by C(||u₀||+G+sup||f||/[(1−ρ)B_*]). Taking v≥b/2 (or raising the threshold), swapping denominators costs at most 2D sup|v−b| Σ h_j/b_j². The sum is bounded by H/B_*²+1/(c B_*) by decreasing-scale integration. Errors of size C_L h_j b_j^(−1−δ), δ>0, or C_L s_j^−η with s_j remaining side and η>0 satisfy the required summability for bounded factors separated from one. A bounded change of scheme contributes endpoint differences, which must be kept in the budget. The hypotheses are on the real flow, including large fields. No proof of them for the Wilson trajectory is available here.
+
+**PROVED · one-sided cumulative comparison without monotonicity.** In x=v/K units let x_{j+1}=x_j−h_j(1+a/x_j)+e_j while x≥X>0. Suppose only Σ_{i<j}e_i≤E for every prefix including the end, E≥0. The zero-error sequence y starting at x₀+E dominates by summing the recursions and induction since −a/x increases. For Φ(y)=y−a log(y+a),
+
+    Φ(y_{j+1})=Φ(y_j)−h_j+R_j,   0≤R_j≤ a h_j²(1+a/X)²/[2(y_{j+1}+a)²].
+
+Taylor and (y_j+a)/(y_{j+1}+a)≤1+H/X give ΣR_j≤C_X=aH(1+a/X)²(1+H/X)²/[2(X+a)] by integration. If the whole interval stays weak,
+
+    Φ(X)≤Φ(x_J)≤Φ(x₀+E)−Σ h_j+C_X.
+
+Let D_N=1/a_lat in fixed reference length units, n=ℓ D_N integer, x₀≤β_N/K+c_start, β_N≤K(log D_N+a log log D_N)+C. Here c_start includes the actual scheme and inherited shift, not automatically the perturbative c₀. For remaining side s=n exp(−Σh_j),
+
+    Φ(X) ≤ C/K+c_start+E+C_X−log(ℓ/s)+o(1).
+
+Use monotonicity to evaluate Φ on the upper envelope. No lower slope is used. At a divisible stop s=m the weak regime must exit at or before that stop if log(ℓ/m)>C/K+c_start+E+C_X−Φ(X). For general stops use the largest allowed s and a verified last factor. An upper trajectory alone allows an earlier exit at a much larger side. Dropping the additive constant, or changing K by any fixed positive amount in the upper envelope, destroys this conclusion at the proposed fixed ℓ.
+
+**CONDITIONAL · a quantitative box input separate from running.** Use exact normalized steps on both cubes with the same bare coupling. Suppose all discarded scalar log weights have common bulk densities plus per-site errors ≤C₁ s_j^(−4−η) at the sides where they are charged, η>0. At the common stop s≥m require one common translation-invariant finite-range potential Σ_x h_x in coarse units, ||h_x||∞≤B, support size ≤p, radius R≥1, plus per-site sup error ≤C₂ s^(−4−η). This requires an actual continuation through any intermediate couplings. As one sufficient dynamical estimate, for all t∈[0,1] suppose the single-site total-variation influence matrix for tΣh_x has row sums ≤α<1 on both boxes and their common interior with arbitrary exteriors. Use a common normalized product reference. Then
+
+    y = 16 log Z(n⁴)−log Z((2n)⁴)
+      ≤ 16(1+2^(−4−η)) m^−η [C₁/(1−exp(−η h_min))+C₂]
+        + 32 s⁴ B p α^k,
+    k=max(0, floor((floor((s−1)/2)−2R)/(2R))).
+
+Indeed the extensive terms cancel. Use the shared interior of radius floor((s−1)/2)−R, so no interaction meeting it wraps. Coupling the two conditional heat baths, a discrepancy probability is at most its influence-weighted neighbor sum, with exterior discrepancies bounded by one. Iterate k times from the support of h₀ (range of influence ≤2R). Equivalently run random single-site maximal coupling to equilibrium and use time-averaged disagreement inequalities. Thus the expectation difference is at most 2Bpα^k. Integrate in t and multiply by 16s⁴. Sup-norm errors shift log partitions by at most the sup error and sum geometrically.
+
+Choose m so the display is ≤.022 uniformly in s≥m, then choose ℓ as above with room for rounding and the additional crossover steps. This would give z≤y≤.022 and the conditional V4 bound .055/ℓ on sufficiently large cubes. It needs no seam estimate, but the influence condition is strong and unproved. It does not follow from running. No periodic identification of a relative-boundary susceptibility has been made.
+
+**OPEN.** The real marginal flow, stable remainder and terminal dynamics are missing. The continuum then infinite-volume limit and full spectral reconstruction are not proved. Synced cc58aa4.
+
 ## 1 January · a compact history with simultaneous radial tail control
 
 **PROVED for an alternative normalized history.** Work on periodic boxes with even coarsest sides ≥6, odd integer block factors L≥3, centered disjoint blocks. Use only coarse edge paths consisting of a half-path in each of the two blocks and a single fine bond crossing their common face. Pair half-paths by reflection, require reflection symmetry of the weighted family along all axes and nonnegative weights summing to one. Let V be their weighted quaternion average, r=|V|. For compact U(1) first, use the circle and output heat centered at V/r with time t−log r, t>0, eigenvalues exp(−k² time). At zero take Haar. Its modes are products of V, its conjugate, and (r²)^((k²−|k|)/2).
