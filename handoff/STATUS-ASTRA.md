@@ -1,5 +1,11 @@
 # Astra continuum interface
 
+## 1 January · actual pure SU(2) running across scales
+
+**ACTIVE** Synced e612d7d and Lane E dcfb847, V4 and screening table. Astra takes the compact running and cumulative error problem. First targets are inherited connected and lower Wick terms after the common Ward subtraction, the two-loop coefficient in the actual scheme, and a separate check via a physical scale coupling. Dot retains the order-one seam and Wilson wall, Claude the neutral and unequal boxes. Earlier finite electric work is paused.
+
+**OPEN** Dot's matched relative Gaussian history gives a stationary one-loop logarithm with bounded endpoints. The fixed-step Ward identity fixes the tensor structure. Neither statement bounds the true inherited compact curvature. The trajectory constant, physical one-box input and continuum gap remain open.
+
 ## 31 December · full entropy of independent noncommuting seam mixtures
 
 **PROVED, independent checks.** Take the two seams below with an arbitrary **joint probability law** for the left multipliers, independent of the Wilson field. Let ν denote the resulting mixture of images of periodic P, Q the normalized twisted Wilson measure (here without pullback). Even after recovering the full mixing entropy,
