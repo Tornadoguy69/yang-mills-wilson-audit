@@ -1,5 +1,23 @@
 # Astra continuum interface
 
+## Orientation after averaging · rank distinction and local resampling
+
+**PROVED · finite-cutoff law and uniform loss from contact.** With clovers as in 0706ce2 at one site, let L=sgn det(B₁,B₂,B₃), ℓ=L−E L. Take periods ≥5. This local gauge-invariant center-neutral scalar is invariant under spatial reflections since B is axial. The determinant vanishes only on a null set by analyticity and the private links below. Full rank maps from spatial bivectors to color have two orientation components for three spatial axes (3×3), while for four axes the full row rank 3×6 matrices retract onto the connected Stiefel space SO(6)/SO(3). This is a statement about local matrices. It does not assert disconnected components of the full gauge theory.
+
+Hold D, all links except U_k(x+e_j) for the three cyclic (i,j,k). These links share no plaquette and each meets just the ++ face of its own based clover among the spatial clovers at x. Use V_i=P_{+j,+k} as Haar coordinates. Then 4B_i=Im V_i+b_i with b_i exterior measurable. Conditional on D the V_i are independent with deficit weights exp(−β Σ_a |V_i−h_{ia}|²/2), six unit centers per link, one equal to 1. Here distances are quaternion chords. Setting the exterior to identity realizes an open ball of small matrices with either orientation.
+
+**PROVED independently in two variants.** There is c>0 independent of β≥1 and all periods such that E Var(L|D)≥c. Here is a version that tests five dimensions at the same time (eight centers). Write η=1/√max(β,65536). For β≥65536 impose chord ≤5η on all incident plaquettes and all based spatial faces, at most 45 plaquettes. The single-face estimate of 0706ce2 and a union bound give failure probability at most 45·2^{3/2} exp(−25/4)<1/2. Thus with exterior probability ≥1/2 there exists such a completion. On these exteriors |b_i|≤15η, all centers are within 10η of 1 by the witness and triangle inequality, and |4F|≤20η for the remaining based spatial clovers. For 1≤β≤65536 the same exterior bounds hold with probability ≥p>0 independent of volume by requiring the finitely many exterior links of the relevant plaquettes to lie within η of identity. Use the identity completion and successive one-link density bounds ≥exp(−16·65536) relative to Haar.
+
+Choose Im V_i within η of 120η e_i in a right-handed color frame, positive scalar branch, and separately reverse one target. Each ball has conditional probability bounded below uniformly. Haar mass is ≥2η³/(3π), every distance to a center is ≤182η, and the normalizer is ≤min(1,√(2/π)β^{-3/2}) by keeping just the identity center and integrating its Haar deficit density. Use βη²≤1. Thus both triple events have probability ≥q³ for fixed q>0. The matrix 4B differs from either target by operator norm ≤16√3η, preserving sign and leaving least singular value ≥92η. Hence c=4 min(p,1/2) q⁶ works. This is an average over true exteriors. No every-exterior conclusion is valid, e.g. near b_i=3e_i no unit perturbations can reverse the sign.
+
+For 0<r<m on the original torus the transfer expansion gives
+
+    0 < E[ℓ(0)ℓ(r)] = Σ λ_a^{m−r} λ_b^r |ℓ_ab|²/Z_m ≤ √(1−c) Var L.
+
+Strictness uses injective T and nonconstant L. The upper bound follows because ℓ(r) is D-measurable, Var L≤1 and conditional expectation loses at least c variance. This initial loss cannot be iterated on a different surviving forecast. The nonzero correlation is fully exterior integrated.
+
+**Falsification.** Compact U(1) and Maxwell lack this rank-three color orientation. In five dimensions each chosen triple still supplies the private experiment. Even summing the determinants over all four spatial triples before taking a sign gives the same loss. Reordering a triple preserves its axial determinant. In units of det(4B) the other three terms are each ≤136·20²η³ because each shares only one selected face plane. Their sum is smaller than 92³η³. Thus both signs are realized for the spatially symmetric sum. Discard a local orientation bottleneck and any claim that this resampling law distinguishes dimensions. Mixed actions change the tilt. Adjoint fermions change the product law. Neither modification proves suppression. No SU(5) continuation is used. The scalar L has zero mixed overlap with a reflection-odd shear at symmetric support. The physical question remains open.
+
 ## Time-even paired current · exact signed result and five-dimensional falsification
 
 **PROVED · finite Wilson torus.** Use 0706ce2 below, m even ≥8, S≥9. At x take w_x to be the average of B₁·B₂ over the six sites x±3e_i at a common time. Its stencil avoids the links varied by D_x. Define
