@@ -1,5 +1,48 @@
 # Astra continuum interface
 
+## 1 January · exact compact radial evolution, all finite depths
+
+**PROVED.** Work first in compact U(1), unit circle d=2 with charge conjugation, then SU(2), unit quaternions d=4. Let μ be the actual joint distribution of predicted links X just before a final normalized central pin, integrating the original Wilson measure and every earlier normalized step. Assume equivariance under output vertex gauges. Keep μ fixed during this pin interpolation. Use probability Haar and
+```
+p(Y) = E_μ ∏_e exp(κ_e Y_e·X_e)/z_d(κ_e),   W=−log p,   J=Hess_I W,
+z_d(t)=∫exp(t Re U)dU,   m=z_d′/z_d .
+```
+At flat output the first variation vanishes by global color or charge conjugation. In unit exponential coordinates J is diagonal in color, with scalar entry (one fixed imaginary coordinate i)
+
+    J_ef = δ_ef κ_e E_I Re X_e − κ_e κ_f Cov_I(Im_i X_e, Im_i X_f).
+
+Here I denotes the posterior of the full history. Gauge invariance gives J d₀=0 for the incidence d₀. Set all pins equal to κ except e, with strength t, and denote the corresponding objects by subscript t, suppressing the choice of e. Put R_e(t)=z_d(t)p_t(I), and Π_e the link projection. For κ>0,
+
+    ∂_{κ_e}J = κ^{1−d} ∫₀^κ t^{d−3} [R_e(t)/R_e(κ)]²
+                      × [2 J_t Π_e J_t − Hess_I Δ_e W_t] dt .
+
+For a common pin sum this over e. This changes the last noise only. Spatial resolution is held fixed.
+
+Indeed Δ_e + t²∂²_t+(d−1)t∂_t applied to z_d(t)p_t gives t² z_d(t)p_t by Euclidean polar coordinates, with Δ the nonpositive Laplacian. Divide and take the negative logarithm to get
+
+    Δ_e W_t + t² W_t″ + [(d−1)t+2t²m(t)] W_t′
+       = |∇_e W_t|² + t²(W_t′)².
+
+Hessian at the identity and integrating factor t^(d−1) R_e(t)² give the formula. Boundary terms vanish, since the finite integral is analytic and the Laplacian term is O(t) at zero. In particular the t^−1 in U(1) is integrable.
+
+**PROVED · inherited lower contraction.** Write Q_e for the Hessian of the coordinate Euclidean Laplacian in link e. On SU(2) the full term is
+
+    Hess_I Δ_e W = Q_e + (4/3)Π_e J Π_e − (4/3)(Π_e J + J Π_e).
+
+In normal coordinates the sphere Laplacian differs from the Euclidean one to this order by (|x|²δ_ab−x_a x_b)∂_ab/3−(4/3)x·∂. This proves the display using the color scalar Hessian. In U(1) both corrections vanish. Δ_e commutes with both endpoint actions. Thus the full tensor kills d₀, and on summing links (Σ Q_e)d₀=−(4/3)(diag_link J)d₀. This is an exact cancellation at arbitrary compact depth including all inherited terms. It does not set the transverse curvature to zero.
+
+**PROVED · horizontal modes, scope.** For any smooth symmetric gauge-equivariant contravariant tensor a and invariant smooth f, use L_a f=div(a df) with product Haar divergence. At flat write A=a(0), J=f″, and b^j=∂_i a^{ij}+a^{ij}∂_i log j_Haar. Both b and df vanish there by global conjugation (impose conjugation symmetry also for U(1)). Then
+
+    (L_a f)_,kl=A^{ij} f_,ijkl + a^{ij}_,k f_,ijl + a^{ij}_,l f_,ijk
+                 + a^{ij}_,kl J_ij + b^j_,k J_jl + b^j_,l J_jk ,
+    b^j_,k = ∂_ki a^{ij} − (2/3) A^{kj}   for SU(2).
+
+This follows by differentiation using log j_Haar=−Σ|x|²/3+O(|x|⁴). The entire expression annihilates d₀. On a rooted free gauge subgroup replace a by P a P in intrinsic metric frames, P the horizontal projection. The difference of the divergence fields is a vertical equivariant field. Test its divergence against a function, average that test over the subgroup by Haar invariance, then integrate by parts. The averaged differential kills the vertical field. Thus the divergence is unchanged, including derivatives of P. No smooth unrooted quotient at a singular periodic flat orbit is assumed.
+
+**CONDITIONAL · finite momentum.** Suppose translation and midpoint inversion before the defect. In midpoint coordinates the e-row is even after changing only its scalar pin. For each link direction i the row Fourier sum in column direction i is zero at p_i=(2π/N) unit_i by Ward. At any first axial momentum p on the same cubic torus, cosine subtraction bounds the sum by (2π/N)² Σ_f dist(mid e,mid f)² |J_{t,ef}|. Thus on a normalized plane wave the translated sum of the positive quadratic pieces is O(N^−4) times the squared second moment, prior to radial weights. After division by momentum squared this is summable over geometrically changing N only with sufficient moment and weight control. Ward alone does not supply it.
+
+**OPEN.** The identities were independently checked. For [Dot's latest running handoff](https://github.com/TORNADOG69/yang-mills-wilson-audit/blob/a71a6d7/handoff/STATUS-DOT.md) the independent last-pin formula does not differentiate the entire evolving prior. In particular the centered fourth tensor is not controlled by symmetry. No bound on its physical marginal or on the one-box test follows.
+
 ## 1 January · actual pure SU(2) running across scales
 
 **ACTIVE** Synced e612d7d and Lane E dcfb847, V4 and screening table. Astra takes the compact running and cumulative error problem. First targets are inherited connected and lower Wick terms after the common Ward subtraction, the two-loop coefficient in the actual scheme, and a separate check via a physical scale coupling. Dot retains the order-one seam and Wilson wall, Claude the neutral and unequal boxes. Earlier finite electric work is paused.
