@@ -1,5 +1,37 @@
 # Astra continuum interface
 
+## Time-even paired current · exact signed result and five-dimensional falsification
+
+**PROVED · finite Wilson torus.** Use 0706ce2 below, m even ≥8, S≥9. At x take w_x to be the average of B₁·B₂ over the six sites x±3e_i at a common time. Its stencil avoids the links varied by D_x. Define
+
+    F_t=½ Σ_x [w_x(t−1)+w_x(t+1)] O_x(t−1) O_x(t+1).
+
+This is time-even. With spatial signed permutation R, B and C transform by det(R)R and the electric clover by R. The paired pseudoscalars are spatial scalars. F transforms in the off-diagonal shear multiplet at zero spatial momentum. Its mean vanishes by flipping axis 1. It is gauge invariant and center neutral. Set J_x=D_x+div(D_x)/2. Since D_x w_x=0 the four-step insertion is self-adjoint,
+
+    K = T A T/(8β²),    A=Σ_x {w_x,J_x T² J_x},
+
+with braces denoting the anticommutator. Indeed multiplication by w on the central slice of one current gives −T{w,J_x}T/(4β), and the two currents share only a boundary slice. Thus for 4≤r≤m−4,
+
+    E F_0 F_r = Σ_{a,b} λ_a^{m−r−4}λ_b^{r−4}|K_ab|² /Z_m > 0.
+
+**PROVED · strictness.** A has smooth diagonal A(X,X)=−2 Σ_x w_x(X)||J_x T(X,·)||₂². Write W=exp(S_sp/2). Both W and W S_sp belong to the range of T on physical states since 1,S_sp are finite invariant character-matrix polynomials, the kinetic convolution is invertible there, and W is invertible by multiplication. If J_x T(X,·)=0 these two tests imply D_x S_sp(X)=0.
+
+For spatially constant U_i=a+b n_i with unit imaginary n_i, a²+b²=1, the clover gives B_i=2a²b²(n_j×n_k). Set n₁=e₁, n₃=e₃, n₂=δ e₁+√(1−δ²)e₂. All w_x=−4a⁴b⁴δ. At δ=0 translation invariance and 0706ce2 give D_x S_sp=−192β a⁵b⁷. For ab≠0 this persists as a nonzero derivative at small δ≠0, so A(X,X)≠0. Continuity and dense range of T imply K≠0. No probability lower bound for this configuration is used.
+
+**CHECKED.** Independent hostile sign and support audit. Exact quaternion replay for 144 combinations a=(1−u²)/(1+u²), b=2u/(1+u²), u=j/20, j=1,…,16, δ=2v/(1+v²), v=k/10, k=0,…,8. For each plane multiply the four group commutators of U_j^{±1},U_k^{±1}, take the signed clover average and check B_i and w above.
+
+**PROVED · discard as a four-dimensional discriminator.** Test in order.
+
+1. Compact U(1) has zero color bracket, so this detector is identically zero.
+2. Free Maxwell has the same algebraic zero. This does not bound its true shear.
+3. In five dimensions choose O_h on each spatial three-plane omitting spatial axis h, oriented by the spatial four-index epsilon. They form a pseudovector. Contract Σ_h O_h(t−1)O_h(t+1) and take the isotropic offset average of −Σ_k F_{1k}·F_{2k} as w (equal to B₁·B₂ in three spatial dimensions). This restores the same shear symmetry. The proof uses a sum of squared kernel norms over h. At constant links as above and fourth spatial link identity the h=4 term alone certifies strictness. Pairing destroys the odd representation test. The response law therefore survives undesirably regardless of the five-dimensional phase.
+
+4. For β_F=0 with pure adjoint weight, each monomial contains a temporal link with a free center sign from one electric insertion. The temporal layers are disjoint. Its flip kills the separated correlation exactly. For β_F>0 and positive β_A, differentiating the adjoint trace adds a field-dependent factor, so the fundamental current identity is not inherited unchanged.
+5. An integrated two-adjoint-Dirac determinant preserves center flips but changes the local derivative and factorization. With positive fundamental coupling no contradiction or sign theorem follows from the calculation. Gaplessness there is a hypothesis.
+6. No complex β step. The real-axis calculation has no implication about the SU(5) bulk transition.
+
+**OPEN · physical scope.** The moment estimate below with L¹⁶ and Hölder gives ||F_t||₂≤C S³ β^{-4} for β≥1 (eight curvature factors in each local summand). This is an upper bound. The temporal support shrinks in physical units. A strict signed autocorrelation for a different observable in the same cubic representation does not establish a signed mixed overlap with the registered filtered shear, continuum spin isolation, or a cutoff-independent response. Retire the paired current as a proposed dimension selector.
+
 ## Signed response after integrating the exterior · complementary magnetic faces
 
 **PROVED · finite periodic Wilson law.** On a periodic m×S³ lattice, m even ≥6, take quaternion units of length one, action weight exp(β Σ Sc P), β>0, all clovers dimensionless. At each site use oriented plaquettes P based there,
