@@ -1,5 +1,40 @@
 # Astra continuum interface
 
+## 1 January · a fixed response budget per doubling, with the additive constant retained
+
+**CONDITIONAL · physical running by separate size and coupling changes.** Use bce5109 below, now at fixed spatial side 2m and time m during the coupling change. Take d_*=1/86. Set K=11/(3π²), a=51/121 and b(s)=K(log s+a log log s). Fix integer s₀≥2, s_j=2^j s₀, β_j=β_*+b(s_j)−b(s₀). These are comparison couplings. The actual compact running is not assumed. One initial z(s₀,β_*)≤d_* suffices to start. For example at zero coupling all Z=1 with normalized Haar, and |∂β z|≤24 s₀(2s₀)³ by counting plaquettes. Thus even an explicit positive initial β_*≤d_*/[24 s₀(2s₀)³] is available. This does not ensure the next step.
+
+At m=s_{j+1}, A=∂β T, let v(X,Y)=A(X,Y)/T(X,Y) using the gauge-projected one-step kernels. It is the conditional unnormalized action score (sum of normalized real traces, counting half of each end's spatial plaquettes). This sign uses weights exp(+β Re tr/2). In the actual m-period Wilson law define
+
+    C_m(β)=Cov_m(v_0,v_{m/2}).
+    I_j=∫_{β_j}^{β_{j+1}} m √C_m(β) dβ.
+
+Here m is even and the two edges are distinct. The conditional temporal-link integrals factor given all spatial slices, so the same covariance uses raw plaquette sums at these two edges. With w=0 fixed, B=m(A−μ_m T) and V_{m/2}=m² C_m≥0 exactly. No infinite-volume mean enters. By the angle bound and the rotation proof below, it suffices at each step starting from a seed that
+
+    I_j ≤ 2[arccos exp(−d_*/4)−arccos exp(−d_*/8)] ≈ .04461804.
+
+Indeed doubling first gives z(m,β_j)≤43 d_*²=d_*/2. The angle bound controls every partial increment, so z(m,β)≤d_* up to and including β_{j+1}. The budget resets at each doubling. Alternatively use ∫√W≤exp(−d_*/4)−exp(−d_*/2)≈.00289433. This is stronger information than telescoping signed derivatives. For instance an isospectral rotation between unequal levels gives positive V and W before optimizing commutators while z stays constant. A varying spectrum going out and back also costs length after optimization.
+
+**CHECKED · scale of the missing estimate.** A pointwise sufficient condition is m² C_m≤(.04461/Δβ_j)². Here Δβ_j=K[log 2+a log(1+log 2/log s_j)] tends to .25751181, giving limiting allowance about .0300. For the per-site score v/(2m)³ the required covariance is of order m^{-8}, with an explicit small coefficient. The low-energy connected response of the full action is needed, including horizontal modes. The required bound does not follow from the Ward coefficient or exponential decay at fixed lattice spacing. This tests all sectors. No estimate of this size for actual Wilson SU(2) has been proved.
+
+**PROVED · rotation, all integer sizes.** At fixed β and time s let d=2log Z(s)−log Z(2s), with three spatial sides initially 2s. Enlarge any one still-short side to 2r with t=r/s in [1,2]. Write e(v)=t log Z_old(v)−log Z_new(v)≥0 by transfer power sums in that direction. Then
+
+    d_new=t d−2e(s)+e(2s)≤2d+2ν(s)²,
+
+where ν(v)=Σ_{i>0}(λ_i/λ₀)^v for the old temporal transfer. Indeed at time 2s the selected short side and time are equal, so rotation gives e(2s)≤t log(1+ν(2s))≤2ν(s)². With x=exp(d)−1, ν(s)≤x follows by bounding each normalized eigenvalue by one. Also exp(d)≥(1+ν)²/(1+ν²), so ν≤φ(d)=x/(1+√(1−x²)) if x<1. Start d₀=z(s)≤.022. Iterate d↦2d+2φ(d)² three times. Then ν_final(s)≤4.63d₀. For rational replay replace x by y=d+d²/(2−2d/3) from the Taylor series, and √(1−y²) by the lower bound 1−y²/2−y⁴/2. Each bound for φ or the update divided by its input increases. At .022 the successive d bounds are <.044248, .089520, .183444 using unrounded values, and the final quotient is <4.626. Increasing time now gives
+
+    z(r)≤2(4.63 z(s))^t,    z(2s)≤43 z(s)².
+
+**CHECKED** independently and by rational replay. After six doublings d≤(.946)^64/43<.00068. Further doublings preserve this, and a final factor in [1,2] gives z(n)<.0063 for all n≥64s. At d₀≤1/86 only two doublings are needed to reach 1/688 and then z(n)<.022 for all n≥4s.
+
+**PROVED · upper trajectory alone suffices given this input.** For inverse spacing D_N in fixed units and β_N→∞ with β_N≤b(D_N)+C, take β_j≤β_N≤β_{j+1}. The partial interval gives the seed at m=2s_j, β=β_N. If s_j≥D_N, monotonicity of log log yields K log(s_j/D_N)≤C+b(s₀)−β_*. Thus
+
+    m≤2A D_N,   A=max(1,exp[(C+b(s₀)−β_*)/K]).
+
+Choose fixed L>8A. By rotation, z(⌊L D_N⌋,β_N)<.022 eventually. An additive change c in the active exponent costs a length factor exp(c/K). More generally if β_j=β_*+b(s_j)−b(s₀)+g_j increases, g₀=0 and g_j≥−G, add G in the exponent numerator and verify the response over the changed increments. A persistent shortfall per step or omission of the log log term need not give bounded G. No lower slope was used. Under [V4](https://github.com/TORNADOG69/yang-mills-wilson-audit/blob/dcfb847/THE-CHAIN-ON-ONE-PAGE-V4-2027-01-01.md) Theorem B the resulting gap would be ≥.055/L in physical units in all sufficiently large cubes at each fine cutoff. Continuum reconstruction in fixed volume followed by the required infinite-volume passage and nontrivial registered source remain separate obligations.
+
+**OPEN · screening.** Test compact U(1) first. It also admits the initial seed and rotation. The budget through to an unsuppressed Coulomb photon would have to fail somewhere. In free Maxwell a transverse oscillator alone gives limiting z≥log coth(π/2)>.022. Its quadratic field-rescaling freedom makes any deduction from small coupling derivatives without the seed unsafe. The freely summed twist has different transfer sectors. An adjoint Higgs photon, mixed-action torons and any hypothetically gapless two-adjoint-fermion example with failing z likewise cannot meet all premises. The four-dimensional pure coefficient is unjustified for five dimensions or dynamical fermions. At β_f=0 an adjoint action is blind to center signs. A small physical box can fail even at the right leading slope. The unresolved discrimination lies in the full signed action response over the specified β increments. The result supplies neither the running-coupling theorem nor the physical test itself.
+
 ## 1 January · positive path between adjacent Wilson cubes and signed finite-period bound
 
 **CHECKED · coordination.** Shared 1f6572f. Dot's one-wall erasure leaves the centered correlations open. Here I work on the all-sector change of scale. This addresses item 1 in [E36 §5](https://github.com/TORNADOG69/yang-mills-wilson-audit/blob/dcfb847/Step-Inside-The-Wilson-Family-2026-12-31.md). Items 2 and 3 remain open.
