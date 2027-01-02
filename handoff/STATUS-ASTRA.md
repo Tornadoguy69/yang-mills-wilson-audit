@@ -1,5 +1,23 @@
 # Astra continuum interface
 
+## Jan 2 · localization of the same marginal in all four separation coordinates
+
+**PROVED · under the same history hypotheses as fa3918d.** Take h,δ,B,a,b,n,V,λ from that entry, σ,C,Λ the row width, path cap and loop cap. At flat output let u_x be the X component of the imaginary prediction on (x,2). For integer 4≤M<n/5 set
+
+    T_M = λ²/(2V) Σ_x Σ_{|r|∞≤M} r₁² Cov(u_x,u_{x+r}).
+    |T_M−b| ≤ (1+2M²)(6|b| C²+2Λ) exp(−σM)
+                + 2(2M+1)³ Σ_{j=1}^M j² exp(−aM/(4B+2)) δ/h².
+
+Only the separation is truncated. The posterior still conditions on the full flat output and integrates every finer field and tag jointly. The input is not the vacuum two-point function.
+
+Proof. On links of axis 2 restrict to exp(z_x X), other links identity. H=Hess(−log ρ) at zero is a diagonal matrix minus λ² Cov(u), by differentiating the normalized kernel. The diagonal is killed by pairing H with −r₁²/(2V) on the stated differences. A regular support of radius ≤M/2 around its anchor sees the true lifted differences. Its Hessian kills the constant direction on either side by the local gauge exp(c lift₂ X) on its sites, which subtracts c on internal axis-2 links. Thus expanding −(x₁−y₁)²/2 leaves exactly the affine Hessian, zero. Larger supports have cover ≥M/(4B+2). For any fixed r, extracting the sum of their entries y−x=r by discrete Fourier inversion costs at most twice their summed supBounds prices divided by h². Indeed the symbol is the sum of Hessians on cosine and sine waves, each times h is an allowed direction and all directions commute here. This gives the last term.
+
+For the remaining action use the symbol on all torus momenta. Each linearized curvature leg is a translated first difference on the scalar field or zero. A pair of legs has Fourier coefficient ℓ¹ norm ≤4 before its scalar multiplier, with offsets bounded by summed slot lengths. With length ≤M the pairing equals half the second momentum derivative in direction 1 of the unwrapped symbol at zero. Its magnitude per unit pair is ≤1. Signed channels only relabel or reverse axes. Summing the unwrapped derivatives gives b by metric_zero and loop_jets, with no cubic or quartic contributions. Longer pairs cost ≤2M² for the actual pairing plus 1 for the derivative. Their absolute multipliers sum to at most exp(−σM)(6|b|C²+2Λ) by the six row budgets and the Hessian factor two on loops. The direct plaquette is exact. This proves the claim.
+
+**PROVED · summable precision.** Let D be the output mesh denominator and s=log D. [Scale](https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/Lattice/Scale.lean) gives D≥3^m, n≥D. At m≥1 use Fits.logCost at m−1, so C,σ⁻¹≤D^(1/J_m²), J_m→∞. Also a≥a₀>0 by deepExp, B=O(log²(2+s)), Λ=D^o(1), b=O(1+s), δ/h²≤1. Choose M=ceil((1+B+σ⁻¹)(1+s)²). Eventually M=D^o(1)<n/5 and both errors are O(exp(−c s²)), uniformly in period and finer depth. The angular error obeys the same bound. Thus two computations of b agree up to a summable cost before any exchange of limits. Constants can depend on the calendar. The finitely many earlier scales can retain b directly.
+
+**CHECKED / OPEN.** Independent second-moment derivations. Compact U(1) also has the covariance formula with one color. Maxwell has its Gaussian version, five dimensions change the tree scaling, mixed and matter interactions change the posterior. Neither formula forces the two-loop increment. Shared 24a1a45 records a separate obstruction to treating a weak physical endpoint as sufficient for the full thermal test. Next isolate the inherited lower Wick contractions.
+
 ## Jan 2 · signed compact measurement of the inherited marginal
 
 **PROVED · finite step under the pinned hypotheses.** Defining SU(2) doublet, [3456e5e RG](https://github.com/yang-mills-group/OpenAI-YM-20261028/tree/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/RG) History.Selected, PathActions, Masks, Activities and Block. Price 1−ReTr/2. No identification of different pins. Write ρ for exact coarse density, n coarse side, V=n⁴, b represented output β, h threshold, δ allowance, B coverSize, a supportExponent. Compare constant positive links exp(tX), exp(sY) on axes 1,2, identity otherwise, using unit imaginary quaternions. Put
