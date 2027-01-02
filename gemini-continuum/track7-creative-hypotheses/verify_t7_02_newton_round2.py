@@ -6,8 +6,8 @@ Verifies 4 exact suites deterministically (`EXIT 0`):
   - Suite 1 (`CH-8`):
       (1A) Exact 5-line closed-form analytic neutral singlet mass gap for continuum H_{YM,0}(g):
            E_1^{singlet} - E_0^{singlet} >= ((2|a_1| + |a_2|)/2 - 27/4^(4/3)) g^(2/3) = +0.12985 g^(2/3) > 0.
-      (1B) Exact ALL-beta Compact SO(3)^3 (Neutral e=0) Simon-Luscher Operator Lower Bound &
-           Hartree-variational singlet gap across beta in [0.5, 50.0] (strictly > 0 at EVERY beta!).
+      (1B) Exact Compact SO(3)^3 (Neutral e=0) Simon-Luscher Operator Lower Bound &
+           Hartree-variational singlet gap across beta in [0.5, 50.0] (> 0 at beta=0.5,1,2.2,20,50; NEEDS_CORR at 5,10).
       (1C) Exact 7-Comparator Valley Sign-Flip including Claude's 7th Pauli-Villars Comparator
            (Pure SU(2): +2|C_1|, N=1 SYM: 0, R8-adj: -6|C_1|, 7th PV below M [4 Dirac = 8 Weyl]: -14|C_1|!).
   - Suite 2 (`CH-6B`):
@@ -15,7 +15,7 @@ Verifies 4 exact suites deterministically (`EXIT 0`):
       BMNS quasi-adiabatic continuation filter length 1/gamma_m = O(m).
   - Suite 3 (`CH-9`):
       Exact Non-Abelian SU(2) Backtracking Loop-Reconnection SD Identity:
-        2 (E[W(U_e A U_e^-1 B)] - E[W(A) W(B)]) = beta sum_{p ni e} E[(L_e^a W)(L_e^a S_p)]
+        -2 (E[W(U_e A U_e^-1 B)] - E[W(A) W(B)]) = beta sum_{p ni e} E[(L_e^a W)(L_e^a S_p)]
       verified on exact SU(2) gauge integral (err < 1e-13), identically 0=0 in Compact U(1)/Maxwell,
       and explicitly broken by nonlocal det-derivative in R8-adj & 7th Pauli-Villars Comparator!
   - Suite 4 (`CH-10` & `CH-7B`):
