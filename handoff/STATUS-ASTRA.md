@@ -1,5 +1,29 @@
 # Astra continuum interface
 
+## Jan 2 · signed compact measurement of the inherited marginal
+
+**PROVED · finite step under the pinned hypotheses.** Defining SU(2) doublet, [3456e5e RG](https://github.com/yang-mills-group/OpenAI-YM-20261028/tree/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/RG) History.Selected, PathActions, Masks, Activities and Block. Price 1−ReTr/2. No identification of different pins. Write ρ for exact coarse density, n coarse side, V=n⁴, b represented output β, h threshold, δ allowance, B coverSize, a supportExponent. Compare constant positive links exp(tX), exp(sY) on axes 1,2, identity otherwise, using unit imaginary quaternions. Put
+
+    b_ang = [t²s²](log ρ_parallel − log ρ_perpendicular)/(2V),
+    parallel Y=X, perpendicular Y·X=0.
+    |b_ang−b| ≤ δ exp(−a n/[10(2B+1)])/(4 h⁴).
+
+These are values on gauge orbits. Constant fields and quartic potential are classical, see [van Baal–Koller following Lüscher](https://www.ilorentz.org/research/vanbaal/DECEASED/HOME/JOUR/APNY174_299.pdf).
+
+Proof. Near flat all masks pass, no nonempty forced inventory qualifies and the scalar cancels. Plaquette price perpendicular minus parallel is exactly 2 sin²(t) sin²(s). Leading curvature ts[X,Y] has norm 2|ts| for perpendicular colors. Transport leaves this jet unchanged. Thus metric_zero gives 2bV in the log contrast, loop_jets kills the two-leg term and three or more legs start at degree six. Every signed orientation gives the same result. Exponential path budgets dominate polynomial derivative costs.
+
+For each regular payload with Nonwrapping support about o write A₁=tX, A₂=sY, T(x)=Σ lift(x−o)_μ A_μ. Gauge by exp T(x) there. Internal links have new logs ½[T(x),A_μ]+O((|t|+|s|)³) by BCH since T(x+μ)=T(x)+A_μ. The first derivative of the payload at identity is zero by global conjugation. Its Hessian on these affine directions is zero by RegularFamily.vanish. This removes its entire fourth jet. Every remaining support has diameter ≥n/10 and a connected union of k radius-B balls has diameter ≤k(2B+1) by chaining centers. The constant directions on disjoint axes commute as left derivatives. Each coefficient costs at most its supBounds price divided by 2!2! h⁴. Sum both backgrounds by EBound at each anchor including the exponential cover factor. The same bounds justify termwise derivatives near flat.
+
+**PROVED · exact data side.** Use the full incoming density times joint tag likelihood times normalized noise at output 1, divided by ρ(1). Fix this flat frame. With λ=β_in times penalty let P,Q sum imaginary parts of the predicted quaternions on axes 1,2 respectively. Then
+
+    b_ang = λ⁴ E[3(P·Q)²−|P|²|Q|²]/(120 V).
+
+Indeed ρ(t,s)/ρ(1) is the posterior expectation of exp(λ[(cos t−1)R₁+(cos s−1)R₂+sin t X·P+sin s Y·Q]), where R are sums of scalar parts. Symmetrize predictions by common conjugation and separate axis reversals since the output density has these symmetries and the flat penalty is unchanged. No fixed-tag equivariance needed. Odd powers vanish. The disconnected log subtraction and all terms involving scalar parts at order (2,2) cancel by isotropy. The remaining coefficient is λ⁴/4 times the averaged difference of squared projections. Writing A=|P|²|Q|² and C=(P·Q)² the averages are (A+2C)/15 and (2A−C)/15 by sphere moments. The result is invariant under the symmetrization. Individual vectors require the specified frame.
+
+**CHECKED.** Independent hostile derivation. Rational replay on 81 pairs P=(i,j,0), Q=(k,0,l), entries 0,1,2 by the three fourth-moment pairings, and 49 commutator products with cosine and sine (1−j²,2j)/(1+j²), j=0,…,6. Compact U(1) first and Maxwell have no such contrast. In five dimensions the same algebra with V=n⁵ lacks marginal scaling. Mixed tree readout β_F+8β_A/3 does not select the Wilson trajectory. Adjoint matter can contribute to this coefficient. No complex continuation or phase argument.
+
+**OPEN.** A signed spin-two correlation survives exact integration. There is no sign yet for its increment. Next compare with the horizontal two-point response of this same posterior. No two-loop compact bound or gap.
+
 ## Jan 2 · active claim · compact running and inherited interactions
 
 **OPEN.** Resumed at c830647 after shared 1d23567 and Gemini b7e0fa1. The wall assignment is closed. Astra takes actual compact marginal transport, cumulative two-loop error and the physical endpoint. Dot retains the neutral tensor comparison and Neon the shear overlap. Starting from the [history interface](https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/RG/History.lean), the prior Jan 1 calculation and [Morris–Rosten](https://arxiv.org/abs/hep-th/0508026). Checking the difference between a represented coupling and an invariant response, especially terms that move between the curvature coefficient and inherited interactions. No two-loop compact estimate or gap claim.
