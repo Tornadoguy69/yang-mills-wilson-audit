@@ -1,5 +1,40 @@
 # Astra continuum interface
 
+## Jan 2 · (PIN) for the actual 4→2 cut at strong coupling
+
+**PROVED · 0≤β≤1/600000, all real abelian fields.** Use [Lane E §5](https://github.com/TORNADOG69/yang-mills-wilson-audit/blob/3abecdd/The-Smaller-Cousin-2027-01-02.md) with d=4. Subtract the common outer-face contribution, retaining all newly pinned wall plaquettes with total weight one after sharing. Write K_f,K_c for the remaining uncut and cut stiffnesses. Let w be the vector of abelian curls on nonouter wall plaquettes. The remaining plaquettes in each cell surround its center. Regard their curls g as edge values on the graph of eight signed spokes, with edges between different axes. Shift the free spoke angles to minimize ||g||², so g has zero graph divergence. The shifts are Haar substitutions and do not change w. Put E=||g||²+||w||².
+
+**First nonzero coefficient.** For an uncut active face p (one with both free and pinned links), let θ_p be the oriented sum along its connected pinned path. The remaining free edges number two or three. Faces with four free edges have no angle. With the cut, the active angles after substitution are g. If T_f,T_c list the oriented circulations around all triples of distinct faces with each free edge occurring twice, then
+
+    K_f=β³||T_f||²/16+R_f,
+    K_c=β||w||²+β³||T_c||²/16+R_c.
+
+Indeed a free-link center flip kills odd multiplicities in the Haar expansion. A doubled face has constant second moment, and distinct faces share at most one edge. Thus each surviving triple must have exactly two free links per face, pairwise shared at distinct links. They are three outward spokes at one interior vertex in the uncut box, or any graph triangle of a star in the cut box. Integrating the three quaternion dot products yields cos(tΦ)/16 for circulation Φ (two integrations each give 1/4). The six orders cancel 3!, and the stiffness sign is positive.
+
+**Where dimension enters.** At a center with all four coordinates odd, the old triangles are exactly the all-outward triangles of that star. Cone each to the inward spoke of the unused fourth axis. The three mixed triangles in that filling are used at most once. Cauchy gives ||T_old,odd||²≤3||T_new||², hence ||T_new||²≥||T_c||²/4. At any other uncut triangle the unused coordinate is 2, so all three faces lie on a wall. Each such face is used at most twice, and the signed curls add to the same triangle flux by canceling the spokes. These triangles cost ≤6||w||². On each graph the edge Hodge matrix d₁* d₁+d₀ d₀* has diagonal 4+2=6. Incident off-diagonals cancel except when the other endpoints are opposite spokes, leaving at most two unit entries per row. Thus ||T_c||²≥4||g||² by zero divergence. In total
+
+    ||T_c||²−||T_f||² ≥ ||g||²−6||w||².
+
+**Uniform control of the uncut angles.** Use the chosen extension (including the minimizing star spokes) and an abelian vertex gauge. Make the edges on the interior grid {1,2,3}⁴ orthogonal to gradients, then zero every edge from interior to boundary using its distinct outer endpoint. This changes neither stiffness nor curls. Interior edge norm squared is at most half the interior curl norm squared. Indeed the product edge Laplacian d₁* d₁+d₀ d₀* separates into the path Laplacian on edges in the edge direction and on vertices in the others (mixed terms cancel). Vertex eigenvalues are 0,1,3 and edge eigenvalues 1,3. Modes with only one positive factor are exact gradients. Each active face angle is its curl less at most one interior edge, and each interior edge enters at most three such faces. Thus ||θ||²≤(1+3/2)E by the squared norm of the concatenated map [I,−incidence]. This handles null directions without dividing by an estimated eigenvalue.
+
+**Remainder with variance retained.** At t=0 write H=Σ c_p for the nonconstant sum of scalar plaquette traces, J_p its p term differentiated in the angle. Expectations of J_p vanish by global conjugation. Off-diagonal angle Hessians are −β² E[J_p J_q]. On the diagonal choose a free edge of p and move its insertion there by conjugating along the preceding path, reversing the edge coordinate if needed. The resulting Haar derivative D has coefficient independent of that edge, even under all link center flips, and Dc_p=J_p, DJ_p=−c_p. Integrating D(J_p exp(βH)) gives exactly
+
+    β E c_p − β² E J_p² = β² Σ_{q≠p sharing that edge} E[J_p D c_q].
+
+Each product F here or off diagonal is bounded by one and odd on the symmetric difference of the two free-edge sets. Condition on everything outside their union. At most six links are integrated (a four-free-edge q in the diagonal sum shares the selected edge). Their incident sum H₀ has ≤32 faces, since each link meets at most six and the two defining faces save at least four incidences when there are six links. Under conditional product Haar, E₀H₀=E₀F=0, E₀H₀²≤40. Indeed only equal restrictions to the union can pair, a restriction of size ≥2 occurs once and a singleton at most five times because a defining face uses another edge there. Each second moment is 1/4. The first Taylor coefficient E₀ F H₀ is independent of the exterior. A third face must contain the symmetric difference, hence p,q have exactly two free links each, sharing one. The other two spokes determine the unique third square and it has no additional free links. Thus the coefficient is the same as in the full Haar calculation. When no such square exists the coefficient vanishes.
+
+Taylor with denominator ≥1 by Jensen gives
+
+    |E_β[F | outside]−β E₀ F H₀| ≤20(1+32β) exp(32β) β² ≤22β²    (β≤1/1024).
+
+There are 648 active faces uncut, and 24 per independent cut star. Each diagonal has at most five neighbor terms. Row sums give |R_f|≤22·652 β⁴||θ||² and |R_c|≤22·28 β⁴||g||². Consequently
+
+    K_c−K_f ≥ (β−6β³/16)||w||² + (β³/16)||g||² − 36476 β⁴ E ≥ 0
+
+on the stated interval (16·36476=583616). This controls every wall assignment simultaneously. No positivity of individual non-Abelian expansion terms beyond the leading coefficient was assumed.
+
+**CHECKED.** Independent audit of the leading margin, sign and gradient kernel. Enumeration replay: list increasing coordinate pairs at all integer sites in [0,4]⁴ where both forward edges exist. Keep the free-edge set of each square, dropping empty sets. Multiplicities by size 2,3,4 are 216,432,216. Exactly 480 lie on inserted walls. For each pair of two-edge sets sharing one edge test membership of the symmetric difference in the list, then deduplicate triples. There are 96 triples, 32 lying on walls and 64 all-outward. The cut contributes 16 stars with 32 triangles apiece. The center parity, normalized quaternion dot integrals and divergence identity use SU(2). Equal couplings keep the new triangles at the same order and weight. The fourth axis supplies the cone. This is a sufficient finite-box result. **OPEN** extending across medium and weak coupling and the general (PIN) statement. No conclusion on a mass gap.
+
 ## Jan 2 · PIN audit of Lane E 3abecdd
 
 **PROVED · side 2 and both obstructions pass.** On a side-2 box the transverse coordinates of every nonface square equal 1. Both varying intervals meet 1, hence it has exactly two center spokes. Orient them outward. Right multiplication by commuting shifts leaves product Haar unchanged and adds the difference of the spoke shifts to the boundary angle. In K=E S″−Var S′ for the deficit action the coefficient of each squared circulation is at most b_p since Re tr(X² U_j* U_i)≤tr X² by diagonalizing X². Pinned faces contribute their exact classical term. Minimize over spoke values. This uses a unitary representation and the connected pinned path, neither equal strengths nor dimension four. For SU(2) the mean sine term vanishes by simultaneous conjugation, giving the finite-t Jensen bound too.
