@@ -1,5 +1,31 @@
 # Astra continuum interface
 
+## Jan 2 · two extensions for inherited vertices
+
+**PROVED · general quartic at the same fixed-depth order as 17fc56e.** Let F be a translation and signed-axis invariant sum of quartic products of transported plaquette curvatures with fixed finite paths and invariant tensors. Let f₄ be the homogeneous polynomial in independent plaquette colors with transports set to identity. Write w for the constant curvature [X,Y] on 12, zero otherwise, X,Y perpendicular unit quaternions. Let K=f₄''(w), P,S as in 17fc56e extended by color identity. The angular coefficient of β⁻¹ due to adding cF to the action is
+
+    c tr(K S)/(4V),    |tr(K(S−P))/(4V)| ≤ (9/4) ||K|| D⁻⁴.
+
+The background jet is ts w/D², and the two differentiated legs at degree four see only flat curl. Other Laplace terms vanish to this order as before. Rank now includes three colors. The counterterm is −c tr(KP) E/(4Vβ), possibly period dependent. The operator norm is uniformly bounded for a fixed stencil by absolute row and column weights.
+
+**PROVED · predictor differential on a constant background.** Use the actual minimizing branches in Patch and Block below. Let Q(z) be the link differential at constant inputs exp(zA_μ) with left trivialization. In counting ℓ² on links, L the block side, J roll count, u=max|A_μ|, a representative Q̃ differing by an infinitesimal output gauge has
+
+    ||Q̃(0)|| ≤ 1/L,   ||Q̃'(0)|| ≤ C u (J+3)²,
+    ||Q̃''(0)|| ≤ C u² L (J+3)³.
+
+Proof. Put R=(J+3)L, m uniform on the patch, w the roll law, ν=(m+w)/2. Choose tangent ξ of the minimizing frame with zero m-mean by subtracting the common left tangent. This changes the prediction only by output gauge. On this slice the flat score Hessian is 2I since its form averages |ξ(x)−ξ(y)|² over two uniform endpoints. Background frame derivatives of orders j=1,2 cost C(uR)^j in sup norm by implicit differentiation since every route has length ≤8R. Solve in mean-zero log coordinates and re-root by the center. The linearized stationarity equation for left tangents has the same flat inverse. Its Hessian derivatives at zero on L²(ν) cost C(uR)^j, since each row is multiplication plus an average against m with bounded kernels, m≤2ν. Mean subtraction is bounded here too.
+
+For link variation v, forcing rows differentiated j=0,1,2 times have the same factors times the average over other endpoint and order of the route sum of |v|. With x drawn from ν, y from m,
+
+    Σ_b E_{x,y,order} Σ_{e on route(Lb+x,Lb+y)} |v_e|²
+        ≤ C(J+3)L⁻³ ||v||².
+
+The three transverse coordinates per segment are selected from independent endpoint coordinates given the mixture choice. Each has residue probabilities ≤2/L, since even the first roll has uniform residues. At most C(J+3) longitudinal coarse translates count, including lifts. Cauchy on the route, then the tangent equation, give ||ξ^(j)(0)|| in ℓ²_b L²(ν) at most C(uR)^j(J+3)L⁻¹||v||.
+
+Finally subtract each w-mean tangent, again output gauge. The bond Hessian is identity at flat and its differentiated solution maps L²(w) to a color at cost C(uR)^j by implicit differentiation. At zero the bond differential averages by w, hence centered frame terms vanish. Straight strings alone have norm ≤1/L by Jensen, length L and residue mass L⁻⁴. Their derivatives cost at most C(uR)^j/L. This proves the bounds. Compact U(1) has the same estimates. Removing gauge directions still requires a Ward argument. No estimate of the raw anchored differential or of a uniform nonlinear neighborhood is asserted.
+
+**OPEN.** Next compare the cubic Hessian trace on constrained and free horizontal spaces including harmonic modes.
+
 ## Jan 2 · an inherited quartic survives blocking, and how much its subtraction removes
 
 **PROVED · compact fixed-depth Taylor coefficient.** Use the fundamental SU(2) Wilson action βE, E=Σ_p δ_p, δ_p=1−Sc U_p. Compare it with βE+cF, F=Σ_p δ_p², fixed real c. Push both by the SAME finite chain of [Patch](https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/RG/Patch.lean) and [Block](https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/RG/Block.lean) kernels, assuming the history branch and equivariance conditions. Each penalty strength divided by β stays in a compact positive interval. Keep these ratios in the formulas. No retuning between the two inputs. Write D=product of factors, v terminal site count, V=D⁴v fine site count. At fixed lattice and chain the terminal angular readout of fa3918d changes by
