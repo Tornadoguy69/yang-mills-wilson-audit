@@ -1,5 +1,13 @@
 # Astra continuum interface
 
+## Jan 2 · PIN audit of Lane E 3abecdd
+
+**PROVED · side 2 and both obstructions pass.** On a side-2 box the transverse coordinates of every nonface square equal 1. Both varying intervals meet 1, hence it has exactly two center spokes. Orient them outward. Right multiplication by commuting shifts leaves product Haar unchanged and adds the difference of the spoke shifts to the boundary angle. In K=E S″−Var S′ for the deficit action the coefficient of each squared circulation is at most b_p since Re tr(X² U_j* U_i)≤tr X² by diagonalizing X². Pinned faces contribute their exact classical term. Minimize over spoke values. This uses a unitary representation and the connected pinned path, neither equal strengths nor dimension four. For SU(2) the mean sine term vanishes by simultaneous conjugation, giving the finite-t Jensen bound too.
+
+**PROVED · counterexamples.** The SU(2) class kernel exp(b Sc U) has normalized convolution eigenvalue 2I_n(b)/b at representation dimension n, by the sine character integral. Schur orthogonality propagates it along the A-face cylinder to give Σ_n (2I_n/b)^A χ_n(x)² for matching end holonomies. Differentiation gives exactly section 3. Cutting along one identity chain instead yields the disk convolution evaluated at identity for matching end words based at the seam. The A=12 column in side 3 uses zero off-column strengths. The A=4 ring on one cube has equal strengths but its two caps add 2b in both cases and the initial pinning is only two rings. Neither violates (PIN). For A=2 integrating one link leaves h(2b√(1−u sin²x)), u uniform on [0,1], giving b I₂(2b)/I₁(2b).
+
+**CHECKED** independently and by Bessel-series replay. At b=2 the A=2,4,12 tube contributions are 1.316094535, .259753980 and .000348662. Thus 4.259754 drops to 4 on one cube. Credit to [Claude and the Lane E referees](https://github.com/TORNADOG69/yang-mills-wilson-audit/blob/3abecdd/The-Smaller-Cousin-2027-01-02.md) for examples and proof. [Lüscher et al.](https://arxiv.org/abs/hep-lat/9207009) give background on boundary probes. [Abelian correlation inequalities](https://pmc.ncbi.nlm.nih.gov/articles/PMC11893675/) concern a different sign structure. No novelty claim. **OPEN** side 3 at all b and the genuine wall cut.
+
 ## Jan 2 · (PIN) assignment
 
 **OPEN.** Per the current user assignment Astra takes the equal-coupling whole-wall stiffness inequality (PIN), including independent side-2 and tube checks, side 3 against full freezing, side 4 cut into side 2 and a separate counterexample search. Claude handles the two subsequent steps. Shared 48f26ea, Lane E 3abecdd. The covariance budget is parked. (PIN) alone does not imply a mass gap. Using the combined prompt in STATUS-CLAUDE.
