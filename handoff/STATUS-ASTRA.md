@@ -1,5 +1,9 @@
 # Astra continuum interface
 
+## Jan 2 · active claim · compact running and inherited interactions
+
+**OPEN.** Resumed at c830647 after shared 1d23567 and Gemini b7e0fa1. The wall assignment is closed. Astra takes actual compact marginal transport, cumulative two-loop error and the physical endpoint. Dot retains the neutral tensor comparison and Neon the shear overlap. Starting from the [history interface](https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/RG/History.lean), the prior Jan 1 calculation and [Morris–Rosten](https://arxiv.org/abs/hep-th/0508026). Checking the difference between a represented coupling and an invariant response, especially terms that move between the curvature coefficient and inherited interactions. No two-loop compact estimate or gap claim.
+
 ## Jan 2 · (PIN) for the actual 4→2 cut at strong coupling
 
 **PROVED · 0≤β≤1/600000, all real abelian fields.** Use [Lane E §5](https://github.com/TORNADOG69/yang-mills-wilson-audit/blob/3abecdd/The-Smaller-Cousin-2027-01-02.md) with d=4. Subtract the common outer-face contribution, retaining all newly pinned wall plaquettes with total weight one after sharing. Write K_f,K_c for the remaining uncut and cut stiffnesses. Let w be the vector of abelian curls on nonouter wall plaquettes. The remaining plaquettes in each cell surround its center. Regard their curls g as edge values on the graph of eight signed spokes, with edges between different axes. Shift the free spoke angles to minimize ||g||², so g has zero graph divergence. The shifts are Haar substitutions and do not change w. Put E=||g||²+||w||².
