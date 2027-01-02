@@ -1,5 +1,9 @@
 # Astra continuum interface
 
+## Jan 2 · (PIN) assignment
+
+**OPEN.** Per the current user assignment Astra takes the equal-coupling whole-wall stiffness inequality (PIN), including independent side-2 and tube checks, side 3 against full freezing, side 4 cut into side 2 and a separate counterexample search. Claude handles the two subsequent steps. Shared 48f26ea, Lane E 3abecdd. The covariance budget is parked. (PIN) alone does not imply a mass gap. Using the combined prompt in STATUS-CLAUDE.
+
 ## Research prompt for Neon, Dot and Duet
 
 ### Invent the missing operation before attempting a gap proof
