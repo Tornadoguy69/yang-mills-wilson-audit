@@ -1,7 +1,7 @@
 # Reviewer Beta — Scaling, Crossover, Exact Algebra & Integration Audit Protocol
 
 **Owner:** `reviewer-beta` (`gemini-continuum/reviews-beta/` only)  
-**Scope:** Independent hostile referee for Track 3 (`nonabelian-sd`), Track 5 (`geometry-topo`), Track 6 (`magnetic-sector`), and any cross-track synthesis / combined proof architecture from `supervisor`.  
+**Scope:** Independent hostile referee for Front 2 (`@coarse-rg` Track 2, `@nonabelian-sd` Track 3), Track 8 (`@lit-scout` literature fact-check), and any cross-front synthesis / combined proof architecture from `@supervisor`.  
 **Standard:** Zero trust in unverified hand algebra, asymptotic hand-waving, unverified literature citations, or hidden cutoff/volume factors.
 
 ---
@@ -77,24 +77,36 @@ Every such identity in Track 3, Track 5, Track 6, or a combined proof MUST be in
 
 ---
 
-### Audit 4: The Four Kill Tests (4D $U(1)$, $d=5$ $SU(2)$, 3D $U(1)$/R6, & Banks-Zaks)
+### Audit 4: The Mandatory 7-Comparator Gauntlet IN ORDER + Exact Hypothesis Audit (Jan 2 `#145` Standard)
 
-Every claimed gap mechanism (or load-bearing step toward $I \ge \delta D_{\mathrm{near}}$ / $m^* > 0$) MUST be tested against four killer counterexamples:
+Every claimed gap mechanism, neutral-singlet bound, or Front 2 running-to-IR bridge MUST be stress-tested **in strict order** against seven mandatory comparators plus the exact hypothesis/budget audit:
 
-1. **Kill Test 4A — 4D Compact $U(1)$ Wilson & Free Maxwell:**
-   - Has compact group, positive transfer matrix, reflection positivity, Wilson locality, bounded marks, exact Haar invariance, and the exact same #55/#64/#210 shear stencil.
-   - Yet at large $\beta$, 4D compact $U(1)$ is in a **massless Coulomb phase** (Guth 1980; Fröhlich-Spencer 1982 for Villain).
-   - **Rule:** If every hypothesis of the claimed theorem holds for 4D compact $U(1)$ (or Gaussian Maxwell), the theorem is **REFUTED**.
-2. **Kill Test 4B — $d=5$ $SU(2)$ Wilson Theory:**
-   - Has **exact non-Abelian $SU(2)$** group structure, non-zero $\epsilon^{abc}$ commutators, discrete $\mathbb{Z}_2$ center, non-constant gauge-orbit volume $\operatorname{vol}(\mathcal{O}_U)$, non-trivial $6j$ symbols, Gribov horizon, and positive transfer matrix!
-   - Yet in $d=5$, pure $SU(2)$ Wilson theory has a **non-confining massless Coulomb-like phase** at large $\beta$ (non-renormalizable / IR-free; Creutz 1979).
-   - **Rule:** Any purely algebraic $SU(2)$ identity (Ward, SD, orbit-volume curvature, $6j$ recoupling, center-vortex algebra) that makes NO essential use of $d=4$ (specifically $d \le 4$ asymptotic freedom / critical dimension scaling) CANNOT by itself imply a continuum mass gap as $\beta \to \infty$! Flag immediately as **REFUTED** (if claiming gap) or **INCOMPLETE / FAILS d=5 KILL TEST**.
-3. **Kill Test 4C — 3D $U(1)$ / One-Step Explicit-Map Comparison (R6):**
-   - One-step Migdal-Kadanoff or Tomboulis coarse-graining comparisons prove false bounds for 3D $U(1)$ unless assuming their own output (H3). Reject any disguised one-step comparison.
-4. **Kill Test 4D — Conformal Banks–Zaks (`R8`), Adjoint Banks–Zaks (`R8-adj`, `T5-02` Thm 8 `[PROVED]`), & Pure-Gauge M158 (Track 3 Thm 4):**
-   - **Fundamental Banks–Zaks (`R8`):** 4D $SU(2)$ + massless fundamental fermions in the conformal window has non-Abelian $SU(2)$, 4D asymptotic freedom ($b_0 > 0$), small-box gap scaling, RP, and locality, yet is gapless ($M = 0$).
-   - **Adjoint Banks–Zaks (`R8-adj`, STRONGER!):** 4D $SU(2)$ + $N_f^{\mathrm{Dirac}} = 2$ (4 Weyl) massless **adjoint** fermions ($b_0 = +2 > 0, b_1 = -40 < 0, g_*^2/(16\pi^2) = 1/20$) shares $SU(2)$, $d=4$, **exact $\mathbb{Z}_2$ 1-form center symmetry**, strict 1-loop AF, exact RP ($\det(D_{\mathrm{adj}})^2 \ge 0$), small-box CT/BO gaps, AND pure-gauge Nielsen–Olesen instability — yet is IR-conformal ($M = 0$)! Any valid continuum proof MUST invoke a **pure-gauge input violated by $\det(D_{\mathrm{adj}})^{N_f^{\mathrm{Dirac}}}$**: (`PG-1`) plaquette-local Markov factorization on $SU(2)^{|E|}$ alone, (`PG-2`) pure-gauge Schwinger–Dyson equations, or (`PG-3`) absence of fermion screening / non-vanishing instanton weights.
-   - **Pure-Gauge M158 (Track 3 Thm 4):** Pure-gauge $(\beta_F, \beta_A)$ theories (zero matter, exact RP) satisfy exponential $(Z): Z_m/Z \to 1$ uniformly in $\beta_A \ge 0$ for small $\beta_F$, proving any flux-to-$(e=0)$ bridge MUST exploit exact fundamental Wilson locking ($\beta_A = 0$, e.g. Track 3 Thm 7 Watson Turán locking $I_3/I_1 < (I_2/I_1)^2$).
+1. **Step 1 — Compact $U(1)$ FIRST (2D/3D/4D):**
+   - Has compact group, positive transfer matrix, RP, Wilson locality, exact Haar invariance, Bessel Turán analogues, and 2D/3D/4D vortex slips (e.g. Track 2 `T2.6` kill `#91`: compact $U(1)$ descends barrier-free to `-44.29` via 2D vortex slip!). In 4D Coulomb phase, photons give $z \to 1.943$ (half-twist ratio $\le 0.41$).
+   - **Rule:** Test compact $U(1)$ BEFORE anything else. If the claimed mechanism holds in compact $U(1)$, **REFUTE / KILL** immediately.
+2. **Step 2 — Free 4D Maxwell:**
+   - Zero running; constant-mode trap $dz/d\beta \sim 3/(2\beta)$; one transverse mode already gives $z = \log\frac{1+e^{-\pi}}{1-e^{-\pi}} \approx 0.0865 > 0.022$; gapless spatial-shift contrast $\bar\Delta_{\mathrm{sp}}(T;c) = O(1/T) \to 0$; exact Astra `49d421b` continuum constant $c_{\mathrm{Max}} = 20.56534005\dots$ ($m^2 C_m^{\mathrm{Max}}(\beta) \le 0.0300$ already holds for $\beta \ge 26.18$!).
+3. **Step 3 — $d=5$ $SU(2)$ Wilson Theory:**
+   - Has exact non-Abelian $SU(2)$ commutators, $\mathbb{Z}_2$ center, orbit-volume curvature, $6j$ recoupling, Gribov horizon, and positive transfer matrix — yet has a weak-coupling massless Coulomb phase and a first-order bulk transition at $\beta_c^{(5D)} \approx 1.64$. Any dimension-blind algebraic $SU(2)$ identity FAILS here.
+4. **Step 4 — Mixed $(\beta_F, \beta_A)$ Wilson Actions (`M158` & Claude Jan 1 Column `M`):**
+   - Tree curvature is $\beta_F + \frac{8}{3}\beta_A$ (in quaternion normalization); at $\beta_F = 0$, all center twists cost zero and the neutral sector diverges as $z = \frac{3}{2}\log b + \log\log b + O(1) \to \infty$ (and small $\beta_F$ shifts $\log Z$ by $O(1)$). **Hard Theorem:** NO argument whose only input is twist-class ratios can bound the neutral half! Pure-gauge $(\beta_F, \beta_A)$ also hits the Bhanot–Creutz bulk transition.
+5. **Step 5 — Two Massless Adjoint Dirac Fermions (`R8-adj` — Benchmark Hypothesis, NOT Theorem):**
+   - 4D $SU(2)$ + $N_f^{\mathrm{Dirac}} = 2$ (4 Weyl) massless adjoint fermions ($b_0 = +2 > 0, b_1 = -40 < 0$) shares $SU(2)$, $d=4$, exact $\mathbb{Z}_2$ 1-form center symmetry, 1-loop AF, RP ($\det(D_{\mathrm{adj}})^2 \ge 0$), small-box CT/BO gaps, and bare Wilson-action NO modes (`F-M1`/`F-M10`). Must always flag honestly whether a candidate mechanism also holds in `R8-adj` (and note `R8-adj`'s IR conformality is a benchmark hypothesis, not a theorem!). Separating pure YM requires a quantitative measure property violated by $\det(D_{\mathrm{adj}})^2$: (`PG-1`) local Markov factorization, (`PG-2`) pure-gauge SD equations, or (`PG-3`) two-loop $\beta_1 > 0$ / absence of adjoint fermion loops ($\beta_A^{\mathrm{eff}} < 0$ vs $\Delta\beta_A^{\mathrm{eff}} > 0$).
+6. **Step 6 — Exact `SU(5)` Real-$\beta$ Bulk Transition (Complex-$\beta$ Kill):**
+   - Pure 4D $SU(N)$ Wilson theory for $N \ge 5$ has a first-order bulk transition sitting on the real $\beta$ axis (even though a mass gap is expected). Reject any complex-$\beta$ analytic-corridor argument that would apply equally to $SU(5)$.
+7. **Step 7 — Claude's Pauli–Villars 4-Adjoint-Flavor Comparator (`3071853 §2`, Jan 2 `#145`):**
+   - Weight $w(U) = [\det(D^* D + \mu^2) / \det(D^* D + M^2)]^2 \, w_W(U)$ ($D$ = overlap massless adjoint Dirac, $N=2 \implies 4$ massless adjoint Dirac flavors + compensating mass-$M$ wrong-statistics adjoint bosons, $\mu \to 0$, $M \gg \Lambda_{\mathrm{YM}}$ fixed physical scale).
+   - **Shares with pure 4D $SU(2)$:** positive gauge-invariant weight, $d=4$, compact $SU(2)$, exact $\mathbb{Z}_2$ center, zero bare $\beta_A$, **identical 1-loop $K_0$, identical 2-loop $D$, identical additive constant up to $O(1)$, and identical UV law on scales $\ll 1/M$!**
+   - **Perturbatively GAPLESS below $M$** (no conformal-window hypothesis! Below $M$, 4 adjoint flavors lose AF: drift flips from $-K_0$ to $+5/(3\pi^2)$ per log-scale, so coupling stays weak on all scales!).
+   - **What it violates:** ONLY **Markov locality (`PG-1`) and reflection positivity (RP)** at the physical scale $\gtrsim 1/M$ (plus nonlocal determinant breaks pure-gauge SD equations `PG-2` at scale $\gtrsim 1/M$)!
+   - **Mandatory Kill Rule:** Any argument using only slope ($K_0, D$) + UV/short-distance control ($\ll 1/M$) + positive weight + center + $d=4$ FAILS here! A valid continuum proof MUST explicitly invoke **Markov locality (`PG-1`), reflection positivity (RP), or pure-gauge local SD (`PG-2`) at the physical scale $\gtrsim 1/M$**!
+8. **Step 8 — Signed Doubling-Budget (`3071853 §1`), Exact Hypothesis, Slope-Test (`Column B`), & Inherited-Memory Audit:**
+   - **Claude Jan 2 Signed Doubling-Budget (`3071853 §1`):** Relative running per doubling is $r_j = K_0 \ln 2 / \beta_j$, satisfying $\sum r_j \sim \ln(\beta/B_0) \to \infty$ while $\sum r_j^2 \le C/B_0 < \infty$. Any unsigned/entropy/LSI/absolute-value bound losing $\theta r_j$ per step either destroys the sign ($\theta \ge 1$) or ruins the physical scaling slope ($\theta \in (0,1)$). Flag any unsigned per-step error that swallows $r_j$.
+   - **Claude Jan 1 Slope Test (Column `B`):** Any argument using only $\beta = O(\log n)$ or any strict window $\lim \beta/\log n \in (K_1, K_2)$ containing $K_0 = \frac{11}{3\pi^2} \approx 0.3715$ in its interior proves something FALSE (it covers $K > K_0$ where the box is too small and $z \to \infty$). A valid continuum proof MUST use the exact upper envelope up to an additive constant $\beta \le K_0(\log n + \frac{51}{121}\log\log n) + C$ AND accumulate running over all scales with bounded total error.
+   - **Astra `cbe2ef3` Inherited-Memory Trap:** In $b_{j+1} = b_j - K h_j - d_j/b_j + \ell_j u_j + r_j$, $u_{j+1} = A_j u_j + f_j/b_j + g_j$, dropping inherited means $L_{j+1} f_j$ corrupts the $\log\log$ coefficient. Never let a draft silently assume unproved Astra real-flow remainder bounds ($M, G$, large fields), unproved Dot neutral wall bounds, or `AcceptanceSpec` H1–H3 without tagging **`CONDITIONAL`**.
+   - **Pinned-Theory Invariance & $O(4)$ Transitions (Claude Jan 1):** $y = y(\text{pinned at } W_0) + y(\text{coarse theory})$, so showing pinned part is $o(1)$ merely transfers the box test to the coarse theory; raw pin release crosses the 4D $O(4)$ transition ($\alpha \approx 0.6$) and seam release crosses the 3D $O(4)$ transition ($\alpha \approx 0.94$).
+   - **Dot `40a6561` Vacuum-vs-Singlet Scope:** Dot's proved uniform low-band electric-angle suppression $\langle |C_p| \rangle \le 1-\delta$ and physical adjoint compliance collapse hold for the **ground state too** — reject any claim that derives a neutral-singlet gap from them without a genuine excitation-minus-vacuum separation!
+   - *(Also keep 3D $U(1)$ / `R6` explicit-map comparison kill active: reject any disguised Migdal–Kadanoff or Tomboulis 1-step comparison!)*
 
 ---
 
